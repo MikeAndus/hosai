@@ -30,11 +30,9 @@ buildExpired = false
 
   # Home page
   [params.homeInfoParams]
-    Title = "The Human OS"
+    Title = "Coming Soon"
     Content = """
-This is where I work through the Human OS problem in public.
-
-AI capability doesn't create value. The Human OS does.
+Something is brewing.
 
 *— Chris Perry*
 """
@@ -49,28 +47,28 @@ AI capability doesn't create value. The Human OS does.
   [params.editPost]
     disabled = true
 
-# Main navigation menu
-[menu]
-  [[menu.main]]
-    name = "The Human OS"
-    url = "/manifesto/"
-    weight = 1
-  [[menu.main]]
-    name = "Letters"
-    url = "/letters/"
-    weight = 2
-  [[menu.main]]
-    name = "Evidence"
-    url = "/evidence/"
-    weight = 3
-  [[menu.main]]
-    name = "Predictions"
-    url = "/predictions/"
-    weight = 4
-  [[menu.main]]
-    name = "About Perry"
-    url = "/about/"
-    weight = 5
+# Main navigation menu (hidden until launch)
+# [menu]
+#   [[menu.main]]
+#     name = "The Human OS"
+#     url = "/manifesto/"
+#     weight = 1
+#   [[menu.main]]
+#     name = "Letters"
+#     url = "/letters/"
+#     weight = 2
+#   [[menu.main]]
+#     name = "Evidence"
+#     url = "/evidence/"
+#     weight = 3
+#   [[menu.main]]
+#     name = "Predictions"
+#     url = "/predictions/"
+#     weight = 4
+#   [[menu.main]]
+#     name = "About Perry"
+#     url = "/about/"
+#     weight = 5
 
 # Output formats
 [outputs]
