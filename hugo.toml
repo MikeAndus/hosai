@@ -1,6 +1,6 @@
 baseURL = 'https://hosai.org/'
 languageCode = 'en-us'
-title = 'HOSAI'
+title = 'Human OS of AI'
 theme = 'PaperMod'
 
 # Build settings
