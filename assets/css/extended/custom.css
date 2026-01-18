@@ -1,0 +1,32 @@
+/* Source Serif Pro - Clean serif font */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+
+:root {
+  --font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family);
+  font-weight: 600;
+}
+
+.post-content {
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+/* Slightly larger line height for readability */
+p {
+  margin-bottom: 1.25em;
+}
+
+/* Code blocks stay monospace */
+code, pre {
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+}

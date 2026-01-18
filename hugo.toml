@@ -1,4 +1,4 @@
-baseURL = 'https://hosai.com/'
+baseURL = 'https://hosai.org/'
 languageCode = 'en-us'
 title = 'HOSAI'
 theme = 'PaperMod'
@@ -18,14 +18,15 @@ buildExpired = false
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
-  ShowCodeCopyButtons = true
+  ShowCodeCopyButtons = false
   ShowWordCount = false
-  ShowRssButtonInSectionTermList = true
+  ShowRssButtonInSectionTermList = false
+  ShowShareButtons = false
 
   # Appearance
   defaultTheme = "light"
-  disableThemeToggle = false
-  disableScrollToTop = false
+  disableThemeToggle = true
+  disableScrollToTop = true
 
   # Home page
   [params.homeInfoParams]
@@ -37,17 +38,6 @@ AI capability doesn't create value. The Human OS does.
 
 *— Chris Perry*
 """
-
-  # Social icons in footer
-  [[params.socialIcons]]
-    name = "twitter"
-    url = "https://twitter.com/cperry248"
-  [[params.socialIcons]]
-    name = "linkedin"
-    url = "https://linkedin.com/in/cperry248"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "/index.xml"
 
   # Cover image settings
   [params.cover]
@@ -78,7 +68,7 @@ AI capability doesn't create value. The Human OS does.
     url = "/predictions/"
     weight = 4
   [[menu.main]]
-    name = "About"
+    name = "About Perry"
     url = "/about/"
     weight = 5
 
