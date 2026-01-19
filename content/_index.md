@@ -29,7 +29,7 @@ The solution isn't more AI capability. It's ways of working with it that make ca
 
 I call it the Human OS for AI. It has six components. Organizations that build it will extract value. Organizations that don't, won't.
 
-This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately [24 months](/predictions/) before those with a functioning Human OS pull irreversibly ahead of those without one.
+This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately 24 months before those with a functioning Human OS pull irreversibly ahead of those without one.
 
 The claim underneath is a stance, not just a framework: *human agency over human automation*. The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
@@ -159,7 +159,7 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
-The forecasts I trust — synthesized from researchers, builders, and operators at the frontier — point to a window of roughly [24 months](/predictions/). Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
+The forecasts I trust — synthesized from researchers, builders, and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
 
 This isn't speculation. It's already in motion.
 
@@ -394,7 +394,7 @@ This paper makes three claims:
 
 **Claim 2:** Human readiness requires a system — the Human OS — with six specific components: Talent, Ownership, Interfaces, Rituals, Incentives, and Expectations. Organizations missing any component will experience predictable failure modes.
 
-**Claim 3:** Organizations have approximately [24 months](/predictions/) to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
+**Claim 3:** Organizations have approximately 24 months to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
 
 These claims are falsifiable. I invite scrutiny.
 
