@@ -30,3 +30,15 @@ p {
 code, pre {
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
 }
+
+/* Site tagline under header */
+.site-tagline {
+  font-size: 14px;
+  color: var(--secondary);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.site-tagline em {
+  font-style: italic;
+}

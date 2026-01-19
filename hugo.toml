@@ -29,13 +29,6 @@ buildExpired = false
   disableScrollToTop = true
 
   # Home page
-  [params.homeInfoParams]
-    Title = "Human Readiness Wins"
-    Content = """
-One person's accumulated thinking on the Human OS problem, built in public.
-
-*— Chris Perry, Founder, Andus Labs*
-"""
 
   # Cover image settings
   [params.cover]
