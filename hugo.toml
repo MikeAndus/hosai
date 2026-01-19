@@ -1,6 +1,6 @@
 baseURL = 'https://hosai.org/'
 languageCode = 'en-us'
-title = 'Human OS of AI'
+title = ''
 theme = 'PaperMod'
 
 # Build settings
@@ -47,28 +47,28 @@ Something is brewing.
   [params.editPost]
     disabled = true
 
-# Main navigation menu (hidden until launch)
-# [menu]
-#   [[menu.main]]
-#     name = "The Human OS"
-#     url = "/manifesto/"
-#     weight = 1
-#   [[menu.main]]
-#     name = "Letters"
-#     url = "/letters/"
-#     weight = 2
-#   [[menu.main]]
-#     name = "Evidence"
-#     url = "/evidence/"
-#     weight = 3
-#   [[menu.main]]
-#     name = "Predictions"
-#     url = "/predictions/"
-#     weight = 4
-#   [[menu.main]]
-#     name = "About Perry"
-#     url = "/about/"
-#     weight = 5
+# Main navigation menu
+[menu]
+  [[menu.main]]
+    name = "The Human OS"
+    url = "/manifesto/"
+    weight = 1
+  [[menu.main]]
+    name = "Letters"
+    url = "/letters/"
+    weight = 2
+  [[menu.main]]
+    name = "Evidence"
+    url = "/evidence/"
+    weight = 3
+  [[menu.main]]
+    name = "Predictions"
+    url = "/predictions/"
+    weight = 4
+  [[menu.main]]
+    name = "About Perry"
+    url = "/about/"
+    weight = 5
 
 # Output formats
 [outputs]
