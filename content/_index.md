@@ -362,7 +362,7 @@ The window isn't a metaphor. It's a prediction.
 
 ## A Final Declaration
 
-If you believe in the potential presented here you are Team Human.
+If you believe in the potential presented here you are [Team Human](https://teamhuman.fm).
 
 You believe that AI should elevate people, not eliminate them. That capability should enable human growth, not destroy it. That the measure of any technology is what it enables people to become.
 
