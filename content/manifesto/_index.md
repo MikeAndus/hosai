@@ -1,5 +1,5 @@
 ---
-title: "The Human OS for AI"
+title: "Human OS for AI"
 date: 2026-01-18
 lastmod: 2026-01-18
 draft: false
