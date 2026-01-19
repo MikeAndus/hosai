@@ -47,6 +47,16 @@ code, pre {
   gap: 15px;
 }
 
+.header .logo {
+  margin: 0;
+  padding: 0;
+}
+
+.header .logo a {
+  margin: 0;
+  padding: 0;
+}
+
 .header .nav #menu {
   display: flex;
   gap: 25px;
