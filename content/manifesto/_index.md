@@ -118,9 +118,9 @@ The relationship between AI capability and human readiness:
 **AI Capability Layer**
 - Models
 - Platforms
-- Infrastructure
-- Data
 - Compute
+- Data
+- Infrastructure
 
 </div>
 <div>
