@@ -1,6 +1,6 @@
 baseURL = 'https://hosai.org/'
 languageCode = 'en-us'
-title = ''
+title = 'Human Readiness Wins'
 theme = 'PaperMod'
 
 # Build settings
@@ -32,9 +32,7 @@ buildExpired = false
   [params.homeInfoParams]
     Title = ""
     Content = """
-**Human readiness — not AI capability — determines who wins.**
-
-This site is one person's accumulated thinking on the Human OS problem, built in public.
+One person's accumulated thinking on the Human OS problem, built in public.
 
 *— Chris Perry*
 """
