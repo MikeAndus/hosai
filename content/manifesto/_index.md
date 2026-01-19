@@ -20,7 +20,7 @@ Every corporate AI failure shares the same root cause: organizations invested in
 
 This is a falsifiable claim. Test it against any stalled pilot, any evaporating productivity gain, any tool your people avoid. The pattern holds. The AI works. The human system doesn't exist.
 
-"The solution isn't more AI capability. It's ways of working with it that make capability usable.
+The solution isn't more AI capability. It's ways of working with it that make capability usable.
 
 I call it the Human OS for AI. It has six components. Organizations that build it will extract value. Organizations that don't, won't.
 
@@ -346,7 +346,7 @@ The window isn't a metaphor. It's a prediction.
 
 ## A Final Declaration
 
-If you belive in the potential presented here you are Team Human.
+If you believe in the potential presented here you are Team Human.
 
 You believe that AI should elevate people, not eliminate them. That capability should enable human growth, not destroy it. That the measure of any technology is what it enables people to become.
 
@@ -360,7 +360,7 @@ You commit your talents and resources to building the Human OS. A new category o
 
 ## Scope and Limitations
 
-This paper argues that the Human OS is necessary for AI value realization. It does not claim the Human OS is sufficient — competitive dynamics, market conditions, and technical i'm stexecution still matter.
+This paper argues that the Human OS is necessary for AI value realization. It does not claim the Human OS is sufficient — competitive dynamics, market conditions, and technical execution still matter.
 
 It does not prescribe a universal implementation sequence — context determines approach.
 
@@ -402,19 +402,19 @@ I built and operated one of the first AI-native working labs in 2018 to serve co
 
 I built this while serving on ELT AI executive committees.  
 
-Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumlates. 
+Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumulates. 
 
-Things stall, divert, and hit walls in commmittees. Its where politics, posturing and pontificating on what might work (and won't) accumulates. 
+Things stall, divert, and hit walls in committees. It's where politics, posturing and pontificating on what might work (and won't) accumulates. 
 
 I've seen the patterns over three decades advising Fortune 500 leaders on technology transformation. 
 
 This paper synthesizes observations from 300+ executive engagements during the current AI transition.
 
-I've been wrong about plenty. I thought cameras in phones were a stupid. I didn't understand nor believe in crypto. I believed Vision Pro would change everything. Humility is earned.
+I've been wrong about plenty. I thought cameras in phones were stupid. I didn't understand nor believe in crypto. I believed Vision Pro would change everything. Humility is earned.
 
 But on the territories covered in this paper — how organizations absorb technology change, where adoption fails, what separates transformation theater from genuine capability building — I've been mostly right. And early.
 
-The Human OS is what I see now. I'm betting my future rk on it.
+The Human OS is what I see now. I'm betting my future work on it.
 
 **Chris Perry**
 Founder, Andus Labs
