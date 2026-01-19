@@ -25,9 +25,9 @@ This is a falsifiable claim. But test it against any stalled pilot, any evaporat
 
 **The human operating system doesn't exist.**
 
-The solution isn't more AI capability. It's ways of working with it that make capability usable.
+The solution isn't more AI capability. It's ways of working with it that make capability usable. What's missing from the equation?
 
-What's missing from the equation? **A Human OS for AI.**
+**A Human OS for AI.**
 
 It has six components. Organizations that build it will create value. Organizations that don't, won't.
 
