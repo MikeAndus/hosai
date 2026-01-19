@@ -31,32 +31,26 @@ code, pre {
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
 }
 
-/* Site tagline under header */
+/* Header layout */
+.header .nav {
+  flex-wrap: wrap;
+}
+
 .header .logo {
-  display: flex;
-  flex-direction: column !important;
-  align-items: flex-start !important;
+  display: inline;
 }
 
 .site-tagline {
-  display: block;
-  width: 100%;
+  flex-basis: 100%;
   font-size: 14px;
   color: var(--secondary);
-  margin-top: 4px;
+  margin-top: 8px;
   line-height: 1.5;
   font-weight: normal;
 }
 
 .site-tagline em {
   font-style: italic;
-}
-
-/* Keep nav items on the right */
-.header .nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
 }
 
 /* Space between header and content */
