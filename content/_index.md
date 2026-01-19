@@ -416,7 +416,7 @@ We choose to build the Human OS.
 
 I built and operated one of the first AI-native working labs in 2018 to serve corporate leaders, years before generative AI reached mainstream awareness. 
 
-I built this while serving on ELT AI executive committees.  
+I built this while serving on AI executive committees.  
 
 Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumulates. Things tend to stall, divert, and hit walls in committees. 
 
