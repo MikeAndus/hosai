@@ -19,7 +19,9 @@ ShowDate: false
 
 Every corporate AI failure shares the same root cause: organizations invested in capability but not in the human system to use it.
 
-This is a falsifiable claim. Test it against any stalled pilot, any evaporating productivity gain, any tool your people avoid. The pattern holds. The AI works. The human operating system doesn't exist.
+This is a falsifiable claim. Test it against any stalled pilot, any evaporating productivity gain, any tool your people avoid. The pattern holds. The AI works.
+
+**The human operating system doesn't exist.**
 
 The solution isn't more AI capability. It's ways of working with it that make capability usable.
 
