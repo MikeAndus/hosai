@@ -76,12 +76,12 @@ code, pre {
   font-size: 14px;
   color: var(--primary);
   line-height: 1.4;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .site-tagline em {
   font-style: italic;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .main {
