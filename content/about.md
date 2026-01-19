@@ -1,5 +1,5 @@
 ---
-title: "About Perry"
+title: "About"
 description: "Who I am and what I care about"
 date: 2026-01-18
 ShowReadingTime: false

@@ -14,6 +14,10 @@ buildExpired = false
   author = "Chris Perry"
   description = "One person's accumulated thinking on the Human OS problem, built in public."
 
+  [params.footer]
+    hideCopyright = true
+    text = "[Perspective Agents](https://cperry248.substack.com) · [Andus Labs](https://www.anduslabs.com)"
+
   # Reading time and metadata
   ShowReadingTime = false
   ShowPostNavLinks = true
