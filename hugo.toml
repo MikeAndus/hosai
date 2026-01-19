@@ -30,9 +30,11 @@ buildExpired = false
 
   # Home page
   [params.homeInfoParams]
-    Title = "Coming Soon"
+    Title = ""
     Content = """
-Something is brewing.
+**Human readiness — not AI capability — determines who wins.**
+
+This site is one person's accumulated thinking on the Human OS problem, built in public.
 
 *— Chris Perry*
 """
