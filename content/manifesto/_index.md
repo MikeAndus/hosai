@@ -135,7 +135,7 @@ The relationship between AI capability and human readiness:
 </div>
 </div>
 
-**Both layers point to VALUE. Without the Human OS, the arrow breaks.**
+**Both layers must connect to create VALUE. Without the Human OS, the connection breaks.**
 
 Capability without the Human OS idles. The Human OS without capability has nothing to operate. Both are required. The sequence matters: Human OS first, then capability. Not the reverse.
 
