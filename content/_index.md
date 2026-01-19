@@ -3,8 +3,10 @@ title: "The Human OS"
 date: 2026-01-18
 lastmod: 2026-01-18
 draft: false
-ShowReadingTime: true
+ShowReadingTime: false
 ShowWordCount: false
+ShowAuthor: false
+ShowDate: false
 layout: "single"
 ---
 
