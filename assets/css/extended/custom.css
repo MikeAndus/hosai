@@ -31,7 +31,7 @@ code, pre {
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
 }
 
-/* Header layout - grid for precise control */
+/* Header layout - flexbox for better wrapping */
 .header {
   text-align: left !important;
   padding-left: 20px;
@@ -39,31 +39,19 @@ code, pre {
 }
 
 .header .nav {
-  display: grid !important;
-  grid-template-columns: auto 1fr;
-  grid-template-rows: auto auto;
+  display: flex !important;
+  flex-wrap: wrap;
   align-items: center;
-  column-gap: 40px;
-  row-gap: 0;
-  text-align: left !important;
+  justify-content: space-between;
+  gap: 10px 40px;
+}
+
+.header .logo {
+  flex-shrink: 0;
 }
 
 .header .logo a {
   white-space: nowrap;
-}
-
-.header .logo {
-  grid-column: 1;
-  grid-row: 1;
-  padding: 0 !important;
-  margin: 0 !important;
-  text-align: left !important;
-}
-
-.header .logo a {
-  padding: 0 !important;
-  margin: 0 !important;
-  text-align: left !important;
 }
 
 .header .logo .logo-switches {
@@ -71,19 +59,15 @@ code, pre {
 }
 
 .header .nav #menu {
-  grid-column: 2;
-  grid-row: 1;
-  justify-self: end;
   display: flex;
   flex-wrap: wrap;
   margin: 0 !important;
   padding: 0 !important;
-  gap: 8px;
+  gap: 8px 20px;
 }
 
 .site-tagline {
-  grid-column: 1;
-  grid-row: 2;
+  flex-basis: 100%;
   font-size: 14px;
   color: var(--secondary);
   margin-top: 10px;
@@ -109,25 +93,11 @@ code, pre {
 /* Responsive: stack header on small screens */
 @media (max-width: 768px) {
   .header .nav {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto auto;
-  }
-
-  .header .logo {
-    grid-column: 1;
-    grid-row: 1;
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .header .nav #menu {
-    grid-column: 1;
-    grid-row: 2;
-    justify-self: start;
-    margin-top: 10px;
-    flex-wrap: wrap;
-  }
-
-  .site-tagline {
-    grid-column: 1;
-    grid-row: 3;
+    justify-content: flex-start;
   }
 }
