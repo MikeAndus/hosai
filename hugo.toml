@@ -15,13 +15,14 @@ buildExpired = false
   description = "One person's accumulated thinking on the Human OS problem, built in public."
 
   # Reading time and metadata
-  ShowReadingTime = true
+  ShowReadingTime = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
   ShowCodeCopyButtons = false
   ShowWordCount = false
   ShowRssButtonInSectionTermList = false
   ShowShareButtons = false
+  hideMeta = true
 
   # Appearance
   defaultTheme = "light"
