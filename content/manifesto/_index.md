@@ -120,6 +120,7 @@ The relationship between AI capability and human readiness:
 - Platforms
 - Infrastructure
 - Data
+- Compute
 
 </div>
 <div>
