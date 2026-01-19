@@ -99,3 +99,29 @@ code, pre {
 .main {
   padding-top: 2rem;
 }
+
+/* Responsive: stack header on small screens */
+@media (max-width: 768px) {
+  .header .nav {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+  }
+
+  .header .logo {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .header .nav #menu {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+
+  .site-tagline {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}
