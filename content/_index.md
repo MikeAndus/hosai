@@ -7,6 +7,7 @@ ShowReadingTime: false
 ShowWordCount: false
 ShowAuthor: false
 ShowDate: false
+hideMeta: true
 layout: "single"
 ---
 
