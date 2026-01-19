@@ -59,7 +59,7 @@ Knowledge displacement was real but quieter than anticipated. Junior roles didn'
 
 Time compression happened in pockets. Some teams accomplished quarterly goals in weeks. Others spent quarters debating whether to start. The variance was more striking than the average.
 
-Public backlash exceeded predictions. Pause AI protests, labor organizing, regulatory pressure — all arrived faster and louder than expected. The psychological toll showed up in surveys: 38% of workers stressed about AI threat to income. The immune response was real.
+Public backlash exceeded predictions. Pause AI protests, labor organizing, regulatory pressure — all arrived faster and louder than expected. The psychological toll showed up in surveys: 38% of workers stressed about AI threat to income. "Slop" was Webster's word of the year. The immune response was real.
 
 **Scorecard:**
 - Agent embedding: ✓ Happened, slower than predicted
