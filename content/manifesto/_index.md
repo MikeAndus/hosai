@@ -122,7 +122,7 @@ The relationship between AI capability and human readiness can be visualized sim
 │    • Infrastructure             • Expert Interfaces         │
 │    • Data                       • Rituals & Cadence         │
 │                                 • Incentives & Identity     │
-│                                 • Guardrails & Measurement  │
+│                                 • Expectations & Air Cover  │
 │                                                             │
 │              ─────────► VALUE ◄─────────                    │
 │                                                             │
@@ -258,7 +258,7 @@ Capability without rhythm decays. The Human OS requires operating cadence — we
 
 These aren't bureaucratic overhead. They're the heartbeat that keeps the system alive.
 
-The Entropy Archetype. A pharmaceutical company achieved impressive efficiency gains in a regulatory writing pilot. No operating rhythm was established to spread the learning. Within six months, the gains  fell off a cliff as the original champion moved to a new role and no cadence existed to maintain momentum.
+The Entropy Archetype: A pharmaceutical company achieved impressive efficiency gains in a regulatory writing pilot. No operating rhythm was established to spread the learning. Within six months, the gains fell off a cliff as the original champion moved to a new role and no cadence existed to maintain momentum.
 
 Organizations that treat AI as a one-time deployment will watch their gains evaporate. The Human OS runs on rhythm, not heroics.
 
@@ -272,9 +272,9 @@ The Opt-Out Archetype: A consulting firm mandated AI-assisted research for all p
 
 The organizations extracting AI value have figured out how to make their people *want* to use it.
 
-**6. Guardrails and Measurement**
+**6. Expectations and Air Cover**
 
- The Human OS runs on clear expectations — what's allowed, what's not, and what success looks like. Guardrails define the boundaries. Measurement proves the value. Without both, you can't govern risk or defend the investment.
+The Human OS runs on clear expectations — what's allowed, what's not, and what success looks like. Guardrails define the boundaries. Measurement proves the value. Without both, you can't govern risk or defend the investment.
 
 The Rudderless Archetype: A media company launched AI content tools with no measurement framework. When the CFO asked for ROI justification at budget review, the team could only offer anecdotes. The initiative lost funding despite genuine productivity impact that was never captured.
 
@@ -292,7 +292,7 @@ Missing any one creates predictable failure modes:
 - No interfaces → shadow AI, fragmented adoption
 - No rituals → initial gains decay, capability doesn't compound
 - No incentives → resistance, talent attrition, passive non-compliance
-- No expectations → ungoverned risk, unmeasured value, CFO skepticism
+- No expectations/exec support → ungoverned risk, unmeasured value, CFO skepticism
 
 The components reinforce each other. Talent without ownership means capable people with no accountability. Ownership without rituals burns out champions. Interfaces without incentives go unused. Guardrails without ownership become bureaucratic obstruction.
 
@@ -310,7 +310,7 @@ To test whether the Human OS explains AI ROI failure in your organization:
 4. **Document where users interact with AI** — in workflow or outside it (Interfaces)
 5. **Identify the operating rhythm** — weekly cadence or ad hoc (Rituals)
 6. **Assess whether participation is rewarded or threatened** — career risk or career advantage (Incentives)
-7. **Confirm measurement systems exist** — tracked ROI or anecdotes (Guardrails)
+7. **Confirm expectations and air cover exist** — tracked ROI or anecdotes (Expectations)
 
 Initiatives missing two or more components will show predictable underperformance.
 
@@ -376,7 +376,7 @@ This paper makes three claims:
 
 **Claim 1:** AI capability isn't the bottleneck. Human readiness is. Test this against any failed AI initiative. The pattern holds.
 
-**Claim 2:** Human readiness requires a system — the Human OS — with six specific components: Talent, Ownership, Interfaces, Rituals, Incentives, and Guardrails. Organizations missing any component will experience predictable failure modes.
+**Claim 2:** Human readiness requires a system — the Human OS — with six specific components: Talent, Ownership, Interfaces, Rituals, Incentives, and Expectations. Organizations missing any component will experience predictable failure modes.
 
 **Claim 3:** Organizations have approximately 24 months to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
 
@@ -402,19 +402,15 @@ I built and operated one of the first AI-native working labs in 2018 to serve co
 
 I built this while serving on ELT AI executive committees.  
 
-Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumulates. 
+Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumulates. Things tend to stall, divert, and hit walls in committees. 
 
-Things stall, divert, and hit walls in committees. It's where politics, posturing and pontificating on what might work (and won't) accumulates. 
-
-I've seen the patterns over three decades advising Fortune 500 leaders on technology transformation. 
-
-This paper synthesizes observations from 300+ executive engagements during the current AI transition.
+I've seen the patterns over three decades advising Fortune 500 leaders on technology transformation. This paper synthesizes observations from 300+ executive engagements during the current AI transition.
 
 I've been wrong about plenty. I thought cameras in phones were stupid. I didn't understand nor believe in crypto. I believed Vision Pro would change everything. Humility is earned.
 
 But on the territories covered in this paper — how organizations absorb technology change, where adoption fails, what separates transformation theater from genuine capability building — I've been mostly right. And early.
 
-The Human OS is what I see now. I'm betting my future work on it.
+The Human OS is what I see now. I'm betting my career on it.
 
 **Chris Perry**
 Founder, Andus Labs
