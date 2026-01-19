@@ -196,9 +196,9 @@ We need to build them.
 
 ## The Commitment
 
-I believe in humans.
+I believe in people.
 
-Not as resources to optimize. As people.
+Not as resources to optimize. As humans.
 
 People who have fears about what AI means for their work, their expertise, their identity. People with questions no one is answering. People with curiosity they're not sure they're allowed to follow. People with habits upended. People with ways of seeing the world — and themselves — that this technology disrupts in ways we're only beginning to understand.
 
