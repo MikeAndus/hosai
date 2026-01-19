@@ -42,28 +42,29 @@ code, pre {
   display: none;
 }
 
-/* First row: title left, menu right */
-.header .nav {
-  position: relative;
+/* Row 1: logo and menu side by side */
+.header .nav .logo,
+.header .nav #menu {
+  display: inline-block;
+  vertical-align: middle;
 }
 
 .header .nav #menu {
-  position: absolute;
-  top: 0;
-  right: 0;
-  display: flex;
-  gap: 25px;
+  float: right;
   margin: 0;
   padding: 0;
 }
 
 .header .nav #menu li {
+  display: inline-block;
+  margin-left: 25px;
   list-style: none;
 }
 
-/* Tagline below */
+/* Tagline: clear the float */
 .site-tagline {
-  margin-top: 15px;
+  clear: both;
+  padding-top: 15px;
   font-size: 14px;
   color: var(--secondary);
   line-height: 1.4;
@@ -77,11 +78,16 @@ code, pre {
   padding-top: 2rem;
 }
 
-/* Small screens: stack */
+/* Small screens */
 @media (max-width: 700px) {
   .header .nav #menu {
-    position: static;
+    float: none;
+    display: block;
     margin-top: 15px;
-    flex-wrap: wrap;
+  }
+
+  .header .nav #menu li {
+    margin-left: 0;
+    margin-right: 20px;
   }
 }
