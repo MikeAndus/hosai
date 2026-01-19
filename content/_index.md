@@ -232,7 +232,7 @@ This is the **Human OS**.
 
 You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Co-Pilot license that cost millions while employees use ChatGPT on their phones — because the Co-Pilot premise didn't match reality. 
 
-The Human OS is not training. Training is a feature. The Human OS is the system.
+The Human OS is not training. Training is a feature. The Human OS is the system of work.
 
 ---
 
