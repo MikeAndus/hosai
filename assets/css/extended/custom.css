@@ -43,6 +43,13 @@ code, pre {
 .header .logo {
   grid-column: 1;
   grid-row: 1;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.header .logo a {
+  padding-left: 0;
+  margin-left: 0;
 }
 
 .header .logo .logo-switches {
@@ -65,8 +72,11 @@ code, pre {
   font-size: 14px;
   color: var(--secondary);
   margin-top: 10px;
+  margin-left: 0;
+  padding-left: 0;
   line-height: 1.4;
   font-weight: normal;
+  text-align: left;
 }
 
 .site-tagline em {
