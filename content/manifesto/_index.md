@@ -420,7 +420,7 @@ Things happen in labs where work gets done. It's where working intelligence on w
 
 I've seen the patterns over three decades advising Fortune 500 leaders on technology transformation. This paper synthesizes observations from 300+ executive engagements during the current AI transition.
 
-I've been wrong about plenty. I thought cameras in phones were stupid. I didn't understand nor believe in crypto. I believed Vision Pro would change everything. Humility is earned.
+I've been wrong about plenty. I thought cameras in phones were stupid. I didn't understand nor believe in crypto. I believed Apple Vision Pro would change everything. Humility is earned.
 
 But on the territories covered in this paper — how organizations absorb technology change, where adoption fails, what separates transformation theater from genuine capability building — I've been mostly right. And early.
 
