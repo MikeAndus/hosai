@@ -27,7 +27,7 @@ This is a falsifiable claim. But test it against any stalled pilot, any evaporat
 
 The solution isn't more AI capability. It's ways of working with it that make capability usable.
 
-I call it the Human OS for AI. It has six components. Organizations that build it will extract value. Organizations that don't, won't.
+**I call it the Human OS for AI. It has six components. Organizations that build it will extract value. Organizations that don't, won't.**
 
 This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately 24 months before those with a functioning Human OS pull irreversibly ahead of those without one.
 
