@@ -23,17 +23,52 @@ The pattern isn't prediction. It's recognition — identifying what's already in
 
 ---
 
+## Beyond Application: The Human Blowback
+
+The Human OS can't just account for applying AI at work. It needs to anticipate what happens when anything changes dramatically in a short time.
+
+Technology doesn't arrive in a vacuum. It lands on people — their identities, their sense of purpose, their social structures, their cultural assumptions about what humans are for. When the change is fast enough, the human system pushes back. Not rationally. Viscerally.
+
+A 2025 American Psychological Association survey found that 38% of workers feel stressed due to the threat AI poses to their income. But income is just the surface. Underneath is something deeper: an identity crisis. What happens when the thing you spent decades getting good at can be done by a machine in seconds? What happens when intelligence stops being a human monopoly?
+
+The World Economic Forum projects 92 million jobs displaced globally by 2030, even as new roles emerge. But the transition isn't smooth. It's turbulent. And the turbulence isn't just economic — it's psychological, social, cultural.
+
+We're already seeing the immune response:
+- **Public protests** — The Pause AI movement staged coordinated protests across 13 countries, targeting both corporations and governments
+- **Labor organizing** — The 2024 Hollywood writers' strike set the template; workers organizing against automation more broadly
+- **Linguistic softening** — Corporations rebrand AI as "co-pilots" and "assistants" rather than replacements, acknowledging deep public unease
+- **Anticipatory resistance** — Human pushback rising before full displacement occurs, not after
+
+Organizations building the Human OS need to account for this. Not just "how do we deploy AI?" but "how do we help people navigate a world where AI exists?" The technical implementation is the easy part. The human adaptation is where it breaks.
+
+---
+
 ## 2025: Agents Everywhere (And Nowhere)
 
-The displacement has already begun. You just might not have noticed.
+*Prediction made in early 2025. Assessment from January 2026.*
 
-AI agents are embedding quietly into workplace systems — email management, document review, workflow automation. Microsoft Copilot agents. Custom GPTs. Automated research assistants. They don't announce themselves. They just appear in the workflow, like termites in society's woodwork.
+**What I predicted:**
 
-Knowledge work is experiencing silent displacement. Junior roles are hollowing out. The tasks that used to take a new analyst two weeks now take an AI two hours — and the analyst wonders what they're supposed to learn.
+AI agents would embed quietly into workplace systems — email management, document review, workflow automation. Knowledge work would experience silent displacement. Junior roles would hollow out. Organizations using AI effectively would experience time compression. Public backlash would emerge.
 
-Organizations using AI effectively are experiencing time compression. Quarterly goals accomplished in days. Strategy cycles that used to take months collapsing into weeks. For those inside, it feels like the kitchen has been rearranged overnight.
+**What happened:**
 
-Meanwhile, public backlash is emerging. Pause AI protests. Policy pressure mounting as job displacement becomes tangible, not theoretical. The conversation is shifting from "AI will change things someday" to "AI is changing things now and I don't know what to do about it."
+The agent prediction was largely right, but slower and messier than expected. Microsoft Copilot agents rolled out widely but adoption was uneven — many organizations bought licenses that sat unused. Custom GPTs proliferated but most were toys, not tools. The embedding happened, but it was more like termites in some buildings and not others.
+
+Knowledge displacement was real but quieter than anticipated. Junior roles didn't disappear — they transformed. The analyst who used to spend two weeks on research now spends two hours with AI and the rest of the time on synthesis and client work. Whether that's displacement or elevation depends on the organization.
+
+Time compression happened in pockets. Some teams accomplished quarterly goals in weeks. Others spent quarters debating whether to start. The variance was more striking than the average.
+
+Public backlash exceeded predictions. Pause AI protests, labor organizing, regulatory pressure — all arrived faster and louder than expected. The psychological toll showed up in surveys: 38% of workers stressed about AI threat to income. The immune response was real.
+
+**Scorecard:**
+- Agent embedding: ✓ Happened, slower than predicted
+- Knowledge displacement: ◐ Partial — transformation more than elimination
+- Time compression: ◐ Real but highly variable by organization
+- Public backlash: ✓ Exceeded predictions
+- Policy pressure: ✓ Mounting faster than expected
+
+**What I got wrong:** The speed and uniformity. Change is happening in lurches, not a smooth acceleration. Some organizations are two years ahead; others haven't started. The story of 2025 wasn't "agents everywhere" — it was "agents somewhere, and growing confusion about what to do about it."
 
 ---
 
