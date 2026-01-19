@@ -74,12 +74,14 @@ code, pre {
 .site-tagline {
   margin-top: 15px;
   font-size: 14px;
-  color: var(--secondary);
+  color: var(--primary);
   line-height: 1.4;
+  font-weight: 600;
 }
 
 .site-tagline em {
   font-style: italic;
+  font-weight: 600;
 }
 
 .main {
