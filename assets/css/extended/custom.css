@@ -32,24 +32,31 @@ code, pre {
 }
 
 /* Header layout - grid for precise control */
+.header {
+  text-align: left !important;
+}
+
 .header .nav {
   display: grid !important;
   grid-template-columns: auto 1fr;
   grid-template-rows: auto auto;
   align-items: center;
   gap: 0;
+  text-align: left !important;
 }
 
 .header .logo {
   grid-column: 1;
   grid-row: 1;
-  padding-left: 0;
-  margin-left: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: left !important;
 }
 
 .header .logo a {
-  padding-left: 0;
-  margin-left: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: left !important;
 }
 
 .header .logo .logo-switches {
@@ -72,11 +79,17 @@ code, pre {
   font-size: 14px;
   color: var(--secondary);
   margin-top: 10px;
-  margin-left: 0;
-  padding-left: 0;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
   line-height: 1.4;
   font-weight: normal;
-  text-align: left;
+  text-align: left !important;
+}
+
+/* Ensure consistent left alignment */
+.header, .header .nav, .header .logo, .site-tagline {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
 }
 
 .site-tagline em {
