@@ -112,16 +112,30 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 The relationship between AI capability and human readiness:
 
-| AI Capability Layer | Human OS Layer |
-|---------------------|----------------|
-| Models | Talent & Development |
-| Platforms | Workflow Ownership |
-| Infrastructure | Expert Interfaces |
-| Data | Rituals & Cadence |
-| | Incentives & Identity |
-| | Expectations & Air Cover |
+<div style="display: flex; gap: 4rem; margin: 2rem 0;">
+<div>
 
-**Both layers point to VALUE. Without Human OS, the arrow breaks.**
+**AI Capability Layer**
+- Models
+- Platforms
+- Infrastructure
+- Data
+
+</div>
+<div>
+
+**Human OS Layer**
+- Talent & Development
+- Workflow Ownership
+- Expert Interfaces
+- Rituals & Cadence
+- Incentives & Identity
+- Expectations & Air Cover
+
+</div>
+</div>
+
+**Both layers point to VALUE. Without the Human OS, the arrow breaks.**
 
 Capability without the Human OS idles. The Human OS without capability has nothing to operate. Both are required. The sequence matters: Human OS first, then capability. Not the reverse.
 
