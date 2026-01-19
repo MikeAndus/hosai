@@ -74,22 +74,13 @@ code, pre {
 }
 
 .site-tagline {
-  grid-column: 1 / -1;
+  grid-column: 1;
   grid-row: 2;
   font-size: 14px;
   color: var(--secondary);
   margin-top: 10px;
-  margin-left: 0 !important;
-  padding-left: 0 !important;
   line-height: 1.4;
   font-weight: normal;
-  text-align: left !important;
-}
-
-/* Ensure consistent left alignment */
-.header, .header .nav, .header .logo, .site-tagline {
-  margin-left: 0 !important;
-  padding-left: 0 !important;
 }
 
 .site-tagline em {
