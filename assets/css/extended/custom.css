@@ -35,17 +35,30 @@ code, pre {
 .header .nav {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
 }
 
 .header .logo {
-  display: inline;
+  display: flex;
+  align-items: center;
 }
 
-#menu {
+.header .logo .logo-switches {
+  display: none;
+}
+
+.header .nav #menu {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.header .nav #menu li {
   margin: 0;
+  padding: 0 15px;
 }
 
 .site-tagline {
