@@ -10,8 +10,7 @@ layout: "single"
 
 *Human Readiness — Not AI Capability — Determines Who Wins*
 
-**Chris Perry**
-**January 2026**
+**Chris Perry, January 2026**
 
 ---
 
