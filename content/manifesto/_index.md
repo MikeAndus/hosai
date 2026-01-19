@@ -29,7 +29,7 @@ I call it the Human OS for AI. It has six components. Organizations that build i
 
 This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately 24 months before those with a functioning Human OS pull irreversibly ahead of those without one.
 
-The claim underneath is a stance, not just a framework: **agency over automation**. The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
+The claim underneath is a stance, not just a framework: *agency over automation*. The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
 ---
 
@@ -202,7 +202,7 @@ The organizations that will win the AI era aren't the ones with the most sophist
 
 The winners will be the organizations that figured out how to make humans and AI genuinely better together. Not humans replaced by AI. Not humans competing with AI. Humans elevated by AI, doing work that neither could do alone.
 
-This requires a fundamental commitment: **agency over automation**.
+This requires a fundamental commitment: *agency over automation*.
 
 The belief that humans should direct AI, not be displaced by it. That expertise should be amplified, not eliminated. That the goal isn't efficiency at the cost of humanity — it's capability at the service of it.
 
