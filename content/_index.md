@@ -13,6 +13,8 @@ layout: "single"
 
 *Human Readiness — Not AI Capability — Determines Who Wins*
 
+**Chris Perry, January 2026**
+
 ---
 
 ## The Thesis
@@ -425,15 +427,3 @@ I've been wrong about plenty. I thought cameras in phones were stupid. I didn't 
 But on the territories covered in this paper — how organizations absorb technology change, where adoption fails, what separates transformation theater from genuine capability building — I've been mostly right. And early.
 
 The Human OS is what I see now. I'm betting my career on it.
-
-**Chris Perry**
-Founder, Andus Labs
-Author, *Perspective Agents: A Human Guide to Navigating the Age of Artificial Intelligence*
-
-*January 2026*
-
----
-
-*Chris Perry is the founder of [Andus Labs](https://www.anduslabs.com) and writes [Perspective Agents](https://cperry248.substack.com).*
-
-*For organizations ready to build: [anduslabs.com](https://www.anduslabs.com)*
