@@ -47,7 +47,7 @@ buildExpired = false
     url = "/manifesto/"
     weight = 1
   [[menu.main]]
-    name = "24 Month Countdown"
+    name = "Borrowed Time"
     url = "/predictions/"
     weight = 2
   [[menu.main]]

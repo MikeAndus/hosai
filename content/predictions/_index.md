@@ -1,15 +1,9 @@
 ---
-title: "Predictions"
+title: "Borrowed Time"
 description: "A 24-month window with honest tracking"
 date: 2026-01-18
 lastmod: 2026-01-18
 ---
-
-*What I believe will happen — and how I'll know if I'm wrong*
-
----
-
-## Borrowed Time
 
 We are operating on borrowed time.
 
