@@ -5,6 +5,8 @@ date: 2026-01-18
 lastmod: 2026-01-18
 ---
 
+---
+
 We are operating on borrowed time.
 
 Not because AI will suddenly "take over" — that framing misses the point. But because the window to build human readiness is closing faster than most leaders realize, and the consequences of missing it aren't theoretical anymore.
