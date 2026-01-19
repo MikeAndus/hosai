@@ -43,8 +43,13 @@ code, pre {
   grid-template-columns: auto 1fr;
   grid-template-rows: auto auto;
   align-items: center;
-  gap: 0;
+  column-gap: 40px;
+  row-gap: 0;
   text-align: left !important;
+}
+
+.header .logo a {
+  white-space: nowrap;
 }
 
 .header .logo {
@@ -70,6 +75,7 @@ code, pre {
   grid-row: 1;
   justify-self: end;
   display: flex;
+  flex-wrap: wrap;
   margin: 0 !important;
   padding: 0 !important;
   gap: 8px;
