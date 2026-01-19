@@ -30,11 +30,11 @@ buildExpired = false
 
   # Home page
   [params.homeInfoParams]
-    Title = ""
+    Title = "Human Readiness Wins"
     Content = """
 One person's accumulated thinking on the Human OS problem, built in public.
 
-*— Chris Perry*
+*— Chris Perry, Founder, Andus Labs*
 """
 
   # Cover image settings
