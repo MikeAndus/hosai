@@ -47,19 +47,19 @@ buildExpired = false
     url = "/manifesto/"
     weight = 1
   [[menu.main]]
-    name = "Letters"
-    url = "/letters/"
+    name = "24 Month Countdown"
+    url = "/predictions/"
     weight = 2
   [[menu.main]]
-    name = "Evidence"
-    url = "/evidence/"
+    name = "Letters"
+    url = "/letters/"
     weight = 3
   [[menu.main]]
-    name = "Predictions"
-    url = "/predictions/"
+    name = "Evidence & Research"
+    url = "/evidence/"
     weight = 4
   [[menu.main]]
-    name = "About Perry"
+    name = "About"
     url = "/about/"
     weight = 5
 
