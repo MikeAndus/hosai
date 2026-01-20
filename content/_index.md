@@ -173,7 +173,7 @@ AI capability without the Human OS idles. The Human OS without AI capability has
 
 ## The Window
 
-We are on borrowed time.
+We're working on borrowed time.
 
 Not because AI will suddenly stop working. But because the window to build human readiness is closing faster than most leaders realize.
 
