@@ -115,6 +115,26 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
+## The Potential
+
+When human readiness matches AI capability, the math changes.
+
+The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means. The operations lead who fought spreadsheets now sees patterns across entire supply chains. The product manager who spent weeks on specs now tests ideas in days. The engineer who documented code now ships features.
+
+This isn't automation replacing work. It's amplification creating new categories of it. Every role becomes more strategic. Every person becomes more capable. Every hour yields more value than it did before.
+
+The organizations that have figured this out aren't theoretical. They exist. The gap between them and everyone else is already measurable — and widening.
+
+Realizing this potential requires capacity building at three levels:
+
+1. **Use it** — Individual adoption and skill building. Everyone learns to work with AI as a daily tool.
+2. **Architect with it** — Design workflows and systems integration. Teams redesign how work gets done.
+3. **Build it** — Create AI solutions for your specific business problems. The organization develops what it needs.
+
+This is not like previous technology rollouts. You didn't need everyone to learn to code for cloud migration. You didn't redesign workflows for a new ERP. AI demands all three — and most organizations aren't building capacity at any of them.
+
+---
+
 ## The Architecture
 
 The relationship between AI capability and human readiness:
