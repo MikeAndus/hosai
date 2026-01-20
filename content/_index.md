@@ -105,7 +105,7 @@ The formula is simple:
 
 **Value = AI Capability × Human Readiness**
 
-This isn't metaphor. It's observable. Organizations with 10x AI capability and near-zero human readiness produce less value than organizations with 2x capability and a functioning Human OS. The multiplier dominates the equation.
+This isn't metaphor. It's observable. Organizations with 10x AI capability and near-zero human readiness produce less value than organizations with 2x capability and people working with them. The multiplier dominates the equation.
 
 When human readiness is near zero, it doesn't matter how powerful the AI is. The multiplier kills the equation.
 
