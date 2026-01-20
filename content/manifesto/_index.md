@@ -333,7 +333,7 @@ These organizations will:
 - Face mounting pressure to explain where the AI investment went
 - Lose their best people to organizations that let them move
 
-This is falsifiable. These outcomes are measurable. Track them.
+These outcomes are measurable. Track them.
 
 The window isn't a metaphor. It's a prediction.
 
