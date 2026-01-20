@@ -306,7 +306,7 @@ Who owns your AI workflows? If the answer is unclear, you don't have a Human OS.
 
 **3. Expert Interfaces**
 
-AI must fit how experts actually work. Not generic chatbots. Tools built for specific jobs. Contextual prompts. Purpose-built agents. Templates shaped to real tasks.
+AI tools must fit the work, not the other way around. Not generic chatbots. Tools built for specific jobs. Contextual prompts. Purpose-built agents. Templates shaped to real tasks.
 
 When your enterprise AI requires people to leave their workflow to use it, they won't use it. Full stop.
 
