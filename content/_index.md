@@ -195,7 +195,7 @@ The forecasts I trust — synthesized from researchers, builders, and operators 
 
 ## The Commitment
 
-Everything in this paper rests on a singular conviction: belief in people.
+Everything in this paper rests on a singular conviction: care for people.
 
 Not as resources to optimize. As humans.
 
