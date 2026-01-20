@@ -207,7 +207,7 @@ What's needed is a new operating system. Not for the machines. For the people.
 
 An operating layer that sits between AI capability and organizational value. The infrastructure that makes powerful tools usable. The architecture that turns investment into returns.
 
-This is the **Human OS**.
+This is the **Human OS for AI**.
 
 You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Co-Pilot license that cost millions while employees use ChatGPT on their phones — because the Co-Pilot premise didn't match reality. 
 
