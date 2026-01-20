@@ -31,9 +31,9 @@ What's missing?
 
 **A Human OS for AI.**
 
-This paper names the problem, defines a working architecture, and makes a prediction: the organizations that build a Human OS in the next [24 months](/predictions/) will pull irreversibly ahead of those that don't.
+This paper names the problem, defines a working architecture, and takes a position: AI should elevate people, not eliminate them from org charts.
 
-This paper takes a position: AI should elevate people, not eliminate them from org charts.
+The prediction: organizations that build a Human OS in the next [24 months](/predictions/) will pull irreversibly ahead of those that don't.
 
 ---
 
