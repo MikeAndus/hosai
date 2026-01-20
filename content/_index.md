@@ -196,7 +196,7 @@ This tempo mismatch creates fractures. Teams that surge ahead while leadership h
 
 The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly two years to build human readiness before competitive separation locks in.
 
-This points beyond exponential compute — it suggests radical implications as compute continues to scale.
+This curve points beyond exponential compute — it suggests radical implications as compute continues to scale.
 
 <figure style="margin: 2rem 0;">
 <img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
