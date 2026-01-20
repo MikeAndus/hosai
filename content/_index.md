@@ -129,7 +129,7 @@ The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/f
 - AI-supported teams were three times more likely to produce top-10% quality solutions
 - People using AI reported higher positive emotions (excitement, energy, enthusiasm) and lower negative emotions (anxiety, frustration)
 
-The pattern confirms the multiplier. AI capability without human readiness produced the weakest results. AI capability with human readiness outperformed teams that had neither.
+The pattern confirms the multiplier.
 
 The gap isn't about the AI. It's about who's ready to use it.
 
