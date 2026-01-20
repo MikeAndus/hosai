@@ -79,22 +79,6 @@ Every previous technology wave asked one question: *Can we build it?*
 
 ---
 
-## The Pattern
-
-Here's what I've observed across 300+ executive engagements:
-
-Organizations invested in AI infrastructure. They bought the platforms. They trained the models. They hired the data scientists. They announced partnerships.
-
-What they didn't invest in: the people who now have to use it.
-
-No workflows, ownership, rituals, or incentives. No guardrails. No measurement that proves value.
-
-Companies bought the engines. They didn't build capability to deploy and measure returns from them.
-
-And without an operating system, the engine just idles.
-
----
-
 ## The Deficit
 
 Consider the **AI ROI Deficit**.
