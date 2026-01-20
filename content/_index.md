@@ -155,7 +155,7 @@ If human readiness is the multiplier, what does it actually require? An architec
   </tbody>
 </table>
 
-**Both layers must connect to create VALUE. Without the Human OS, the connection breaks.**
+**Both systems must connect to create VALUE. Without the Human OS, the connection breaks.**
 
 The sequence matters: Human OS first, then capability. Not the reverse.
 
