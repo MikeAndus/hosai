@@ -131,8 +131,6 @@ The engineer who documented code now ships features.
 
 This isn't automation replacing work. It's amplification creating new categories of it. Every role becomes more strategic. Every person becomes more capable. Every hour yields more value than it did before.
 
-The organizations that have figured this out aren't theoretical. They exist. The gap between them and everyone else is already measurable — and widening.
-
 Realizing this potential requires capacity building at three levels:
 
 1. **Use it** — Individual adoption and skill building. Everyone learns to work with AI as a daily tool.
