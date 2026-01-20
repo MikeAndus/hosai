@@ -178,7 +178,7 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
-The forecasts I trust — synthesized from researchers, builders, and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
+The forecasts I trust — including the [AI 2027](https://ai-2027.com/) scenario from researchers and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
 
 ---
 
