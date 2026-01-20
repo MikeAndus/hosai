@@ -202,7 +202,7 @@ The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators 
 
 ## ◆ Commitment
 
-Everything in this paper rests on a singular conviction: care for people.
+Everything here rests on a singular conviction: care for people.
 
 Not as resources to optimize. As humans.
 
