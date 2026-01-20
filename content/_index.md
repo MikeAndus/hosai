@@ -135,7 +135,7 @@ Realizing this potential requires capacity building at three levels:
 2. **Architect with it** — Design workflows and systems integration. Teams redesign how work gets done.
 3. **Build it** — Create AI solutions for your specific business problems. The organization develops what it needs.
 
-This is not like previous technology rollouts. You didn't need everyone to learn to code for cloud migration. You didn't redesign workflows for a new ERP. AI demands all three — and most organizations aren't building capacity at any of them.
+Cloud was an infrastructure project. Mobile was a channel extension. AI is different. It touches every role, every workflow, every decision — and demands capacity at all three levels simultaneously.
 
 ---
 
