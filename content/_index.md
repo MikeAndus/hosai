@@ -131,7 +131,7 @@ The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/f
 
 The pattern confirms the multiplier.
 
-The gap isn't about the AI. It's about who's ready to use it.
+The gap isn't about the AI. It's about who's best ready to use it.
 
 ---
 
