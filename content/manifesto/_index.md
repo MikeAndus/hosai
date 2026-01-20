@@ -111,7 +111,7 @@ This is what's happening at scale. Everywhere. Right now.
 
 Billions in capability. Near-zero in readiness. Predictable disappointment.
 
-The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one.
+The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one. And yet the potential is real: everybody can make a difference with AI in their hands.
 
 ---
 
