@@ -73,7 +73,7 @@ Every previous technology wave asked one question: *Can we build it?*
 
   Right now, the core question is *can our people use it?*
 
-  And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because no one built the human systems and processes that make it possible.
+  And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because they haven't built the human systems and processes that make it possible.
 
 ---
 
