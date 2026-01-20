@@ -355,11 +355,11 @@ You commit your talents and resources to building the Human OS. A new way of thi
 
 ## Scope and Limitations
 
-This paper argues that the Human OS is necessary for AI value realization. It does not claim the Human OS is sufficient — competitive dynamics, market conditions, and technical execution still matter.
+This paper argues that the Human OS is necessary for AI value realization. It doesn't claim the Human OS is sufficient — competitive dynamics, market conditions, and technical execution still matter.
 
-It does not prescribe a universal implementation sequence — context determines approach.
+It doesn't prescribe a universal implementation sequence — context determines approach.
 
-It does not address AI safety or alignment concerns beyond organizational governance.
+It doesn't address AI safety or alignment concerns beyond organizational governance.
 
 The claim is specific: without the Human OS, AI capability fails to convert to value. That claim is testable and, I believe, will prove correct.
 
