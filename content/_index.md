@@ -39,7 +39,7 @@ This paper takes a position: AI should elevate people, not eliminate them from o
 
 Something is wrong.
 
-You can feel it in the executive briefings where the slides say "transformation" but the room says "stall." You can see it in the gap between the AI partnerships announced and the AI value realized. You can hear it in the questions that don't get asked — because few know how to ask them yet.
+You can feel it in the executive briefings. The slides say "transformation" but the room says "stall." You can see it in the gap between the AI partnerships announced and the AI value realized. You can hear it in the questions that don't get asked — because few know how to ask them yet.
 
 Nearly three hundred billion dollars. That's what enterprises spent on AI last year. The infrastructure is built. The models are deployed. The licenses are signed.
 
