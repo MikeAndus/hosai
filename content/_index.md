@@ -186,7 +186,7 @@ AI capability without human readiness is waste. Human readiness without AI capab
 
 ## ⧖ Window
 
-The window to build human readiness is closing faster than most leaders realize.
+The window to build a synchronous system is closing faster than most leaders realize.
 
 Every month, the capability gap widens. AI systems compound — each output becomes feedback, each update makes the next one smarter. Inside the machine, speed builds on itself.
 
