@@ -29,7 +29,7 @@ The solution isn't more AI capability. It's the human capacity to use it. What's
 
 **A Human OS for AI.**
 
-This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately [24 months](/predictions/) before those with a functioning Human OS pull irreversibly ahead of those without one.
+This paper names the problem, defines the architecture, and issues a prediction: [24 months](/predictions/) before those with a functioning Human OS pull irreversibly ahead of those without one.
 
 The claim underneath is a stance, not just a framework: AI should elevate people, not eliminate them from org charts. The measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
