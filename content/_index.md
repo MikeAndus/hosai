@@ -165,7 +165,7 @@ AI capability without the Human OS idles. The Human OS without AI capability has
 
 ## The Window
 
-The window to build human readiness is closing faster than most leaders realize.
+The window to construct human readiness is closing faster than most leaders realize.
 
 Every month, the capability gap widens. AI systems compound — each output becomes feedback, each update makes the next one smarter. Inside the machine, speed builds on itself.
 
