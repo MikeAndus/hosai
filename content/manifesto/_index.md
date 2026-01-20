@@ -85,7 +85,7 @@ Organizations invested in AI infrastructure. They bought the platforms. They tra
 
 What they didn't invest in: the people who now have to use it.
 
-No new workflows. No clear ownership. No rituals that build capability over time. No incentives that make participation rewarding. No models that fit how teams do the work. No guardrails that make experimentation safe. No measurement that proves value.
+No workflows, ownership, rituals, or incentives. No guardrails. No measurement that proves value.
 
 Companies bought the engines. They didn't build capability to deploy them.
 
