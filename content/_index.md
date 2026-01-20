@@ -147,7 +147,7 @@ First, capability without integration is still waste. Even if AI can do the work
 
 Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation lose more than efficiency — they lose the people who know why the system was built that way, who read between the lines with customers, who sense when something's wrong before the dashboard turns red. Automate around them and you lose the organization's immune system.
 
-Third, the organizations building human readiness now are developing the judgment to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
+Third, the organizations building human readiness develop the judgement to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
 
 Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend this window learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
 
