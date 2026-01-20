@@ -387,7 +387,7 @@ We choose to direct it. We choose agency over automation. We choose to build the
 
 ## Where I'm Coming From
 
-I built and operated one of the first AI-native working labs in 2018 to serve corporate leaders, years before generative AI reached mainstream awareness. 
+In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. 
 
 I built this while serving on AI executive committees.  
 
