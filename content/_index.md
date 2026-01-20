@@ -150,7 +150,7 @@ Second, the objection ignores what gets destroyed along the way. Organizations t
 
 Third, the organizations building human readiness now are developing the judgment to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
 
-Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend the next 24 months learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
+Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend this window learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
 
 The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
 
@@ -195,7 +195,7 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
-The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly 24 months to build human readiness before competitive separation locks in.
+The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly two years to build human readiness before competitive separation locks in.
 
 This points beyond exponential compute — it suggests radical implications as compute continues to scale.
 
@@ -438,7 +438,7 @@ This paper makes three claims:
 
 **Claim 2:** Human readiness requires a system — the Human OS — with six specific components: Talent, Ownership, Interfaces, Rituals, Incentives, and Expectations. Organizations missing any component will experience predictable failure modes.
 
-**Claim 3:** Organizations have approximately 24 months to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
+**Claim 3:** Organizations have a narrow window to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
 
 These claims are falsifiable. I invite scrutiny.
 
