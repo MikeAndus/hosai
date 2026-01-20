@@ -239,7 +239,7 @@ This is the **Human OS for AI**.
 
 You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Copilot license that cost millions while employees use ChatGPT on their phones — because the Copilot premise didn't match reality. 
 
-The Human OS is not training. Training is a feature. The Human OS is the system of work.
+<mark>**The Human OS is not training. The Human OS is the system of work.**</mark>
 
 What makes this different from [Kotter's 8 Step change method](https://www.kotterinc.com/methodology/8-steps/), [Rogers' Diffusion of innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations), or any change management framework? Those frameworks address adoption — they assume the technology works and the challenge is getting humans to accept it. Train people. Communicate the vision. Overcome resistance.
 
