@@ -451,3 +451,9 @@ I've spent three decades advising Fortune 500 leaders on technology transformati
 This paper synthesizes observations from 300+ executive engagements and assignments over the past three years. I now work with others who share a similar vision at [Andus Labs](https://www.anduslabs.com), exploring the intersection of humans, machines, and work.
 
 The Human OS is what I see now.
+
+---
+
+**Chris Perry**
+Andus Labs
+cperry@anduslabs.com
