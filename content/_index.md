@@ -239,7 +239,7 @@ This is the **Human OS for AI**.
 
 You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Copilot license that cost millions while employees use ChatGPT on their phones — because the Copilot premise didn't match reality. 
 
-<mark>**The Human OS is not training. The Human OS is the system of work.**</mark>
+<mark>**The Human OS isn't training. The Human OS is the system of work.**</mark>
 
 What makes this different from [Kotter's 8 Step change method](https://www.kotterinc.com/methodology/8-steps/), [Rogers' Diffusion of innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations), or any change management framework? Those frameworks address adoption — they assume the technology works and the challenge is getting humans to accept it. Train people. Communicate the vision. Overcome resistance.
 
@@ -249,7 +249,7 @@ The Human OS isn't about adoption. It's about building a new operating layer des
 
 ## ⬢ Six Components
 
-A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
+The Human OS is a flywheel of six components. Each builds momentum for the others. Miss one, the wheel stops. What follows aren't case studies. They're archetypes.
 
 <div style="max-width: 600px; margin: 2rem auto;">
 <svg width="100%" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
