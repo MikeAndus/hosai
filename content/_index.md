@@ -71,7 +71,7 @@ The question is *can our people use it?*
 
 The bottleneck is human. Can we reskill, redesign work, realign incentives? Different investment is required: not more compute — more readiness.
 
-And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because they haven't built the human systems and processes that make it possible.
+And the answer, in most organizations, is no. Not because they lack intelligence. Not because they resist change. But because they haven't built the human systems and processes that make it possible.
 
 ---
 
