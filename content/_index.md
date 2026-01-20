@@ -344,11 +344,9 @@ If you can't measure the value, you can't defend the investment. If you can't go
 
 ---
 
-## ⚙ System Failure
+## ⚠ System Failure
 
-These six components are the Human OS architecture.
-
-Missing any one creates predictable failure modes:
+The flywheel slows without all six in motion. Here's how risk re-enters the picture:
 
 <table class="architecture-table failure-table">
   <thead>
