@@ -11,7 +11,7 @@ hideMeta: true
 layout: "single"
 ---
 
-*Human Readiness Determines Who Wins*
+Human Readiness Determines Who Wins
 
 <span class="essay-date">January 2026</span>
 
