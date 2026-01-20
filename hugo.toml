@@ -48,6 +48,10 @@ buildExpired = false
 # Main navigation menu
 [menu]
   [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 0
+  [[menu.main]]
     name = "Borrowed Time"
     url = "/predictions/"
     weight = 1
