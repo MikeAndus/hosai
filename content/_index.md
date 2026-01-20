@@ -336,7 +336,7 @@ The organizations extracting AI value have figured out how to make their people 
 
 **6. Expectations and Air Cover**
 
-The Human OS runs on clear expectations — what's allowed, what's not, and what success looks like. Guardrails define the boundaries. Measurement proves the value. Without both, you can't govern risk or defend the investment.
+The Human OS runs on clear expectations — what's allowed, what's not, and what success looks like — and air cover from leadership while teams figure it out. Guardrails define the boundaries. Measurement proves the value. Without all three, you can't govern risk or defend the investment.
 
 <div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Rudderless Archetype:</strong> A media company launched AI content tools with no measurement framework. When the CFO asked for ROI justification at budget review, the team could only offer anecdotes. The initiative lost funding despite genuine productivity impact that was never captured.</div>
 
