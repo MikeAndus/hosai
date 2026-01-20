@@ -17,7 +17,7 @@ layout: "single"
 
 ---
 
-## The Thesis
+## Thesis
 
 Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it.
 
@@ -37,7 +37,7 @@ The claim underneath is a stance, not just a framework: AI should elevate people
 
 ---
 
-## The Signal
+## Signal
 
 Something is wrong.
 
@@ -55,7 +55,7 @@ This is a human problem. Few are treating it like one.
 
 ---
 
-## The Inversion
+## Inversion
 
 I've spent three decades in rooms where big decisions get made. Fortune 500 boardrooms. Executive committees. Strategy sessions where billions move on a PowerPoint presentation. I've watched organizations navigate every major technology transition of the modern era — web, social, mobile, cloud.
 
@@ -77,7 +77,7 @@ And the answer, for most organizations, is no. Not because they lack intelligenc
 
 ---
 
-## The Deficit
+## Deficit
 
 Consider the **AI ROI Deficit**.
 
@@ -95,7 +95,7 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
-## The Evidence
+## Evidence
 
 The math isn't theoretical. Procter & Gamble and Harvard Business School tested it.
 
@@ -112,7 +112,7 @@ The gap isn't about the AI. It's about who's ready to use it.
 
 ---
 
-## The Potential
+## Potential
 
 When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
 
@@ -136,7 +136,7 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 ---
 
-## The Architecture
+## Architecture
 
 If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
 
@@ -163,7 +163,7 @@ The sequence matters: Human OS first, then capability. Not the reverse.
 
 ---
 
-## The Window
+## Window
 
 The window to construct human readiness is closing faster than most leaders realize.
 
@@ -176,13 +176,13 @@ This tempo mismatch creates fractures. Teams that surge ahead while leadership h
 The forecasts I trust — including the [AI 2027](https://ai-2027.com/) scenario from researchers and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
 
 <figure style="margin: 2rem 0;">
-<img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="max-width: 500px; width: 100%;">
-<figcaption style="font-size: 0.85rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
+<img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
+<figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
 </figure>
 
 ---
 
-## The Counterargument
+## Counterargument
 
 The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
 
@@ -202,7 +202,7 @@ The counterargument assumes a discontinuity: AI leaps to full autonomy, humans b
 
 ---
 
-## The Commitment
+## Commitment
 
 Everything in this paper rests on a singular conviction: care for people.
 
@@ -226,7 +226,7 @@ The choice is being made right now, in every organization, whether they realize 
 
 ---
 
-## The OS—Explained
+## OS—Explained
 
 What's needed is a new operating system. Not for the machines. For the people.
 
@@ -244,7 +244,7 @@ The Human OS isn't about adoption. It's about capability. AI doesn't need change
 
 ---
 
-## The Six Components
+## Six Components
 
 A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
 
@@ -341,7 +341,7 @@ If you can't measure the value, you can't defend the investment. If you can't go
 
 ---
 
-## The System
+## System
 
 These six components are the Human OS architecture.
 
@@ -388,7 +388,7 @@ This is the diagnostic. Run it against your portfolio. The pattern will hold.
 
 ---
 
-## The Prediction
+## Prediction
 
 Organizations will diverge into two categories:
 

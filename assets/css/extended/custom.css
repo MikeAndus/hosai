@@ -70,11 +70,12 @@ code, pre {
 /* Tagline */
 .site-tagline {
   margin-top: 8px;
-  font-size: 15px;
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 14px;
   color: var(--primary);
   line-height: 1.3;
   font-weight: 400;
-  font-style: italic;
+  font-style: normal;
 }
 
 /* Hamburger menu button */
@@ -256,6 +257,12 @@ code, pre {
 
 .architecture-table td:empty {
   background-color: transparent;
+}
+
+/* Footer styling */
+.footer {
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.85rem;
 }
 
 /* Failure modes table variant */
