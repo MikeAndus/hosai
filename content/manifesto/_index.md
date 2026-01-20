@@ -134,13 +134,13 @@ The gap isn't about the AI. It's about who's ready to use it.
 
 ## ⬡ Architecture
 
-If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
+If human readiness is the multiplier, what does it actually require? An architecture — two systems that must work together.
 
 <table class="architecture-table">
   <thead>
     <tr>
-      <th>AI Capability Layer</th>
-      <th>Human OS Layer</th>
+      <th>AI Capability System</th>
+      <th>Human OS System</th>
     </tr>
   </thead>
   <tbody>
