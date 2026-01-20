@@ -1,4 +1,4 @@
-<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
   <style>
     .label { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; fill: #1a1a1a; }
     .label-sub { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; fill: #666; }
