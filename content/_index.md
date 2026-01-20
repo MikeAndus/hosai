@@ -328,7 +328,7 @@ Organizations that treat AI as a one-time deployment will watch their gains evap
 
 People don't engage with systems that diminish them. If AI threatens expertise rather than amplifying it, resistance is rational.
 
-The Human OS must make participation rewarding. Not through mandates — through genuine value creation. Expertise becomes leverage, not liability. Status is preserved. Identity is enhanced.
+The Human OS must make participation rewarding and exciting. Not through mandates — through genuine value creation. Expertise becomes leverage, not liability. Status is preserved. Identity is enhanced.
 
 <div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Opt-Out Archetype:</strong> A consulting firm mandated AI-assisted research for all partners and analysts. Senior consultants quietly circumvented the requirement, viewing it as a threat to their judgment and client relationships. Adoption plateaued despite executive pressure. The incentives were misaligned with identity.</div>
 
