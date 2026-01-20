@@ -377,15 +377,9 @@ These claims are falsifiable. I invite scrutiny.
 
 The AI ROI Deficit is the defining challenge of our time. The Human OS is the architecture that solves it. The window to build is now.
 
-The question isn't whether AI will transform organizations. It will.
+The question isn't whether AI will transform organizations. It will. The question is whether humans will direct that transformation — or be subject to it.
 
-The question is whether humans will direct that transformation — or be subject to it.
-
-We choose to direct it.
-
-We choose agency over automation.
-
-We choose to build the Human OS.
+We choose to direct it. We choose agency over automation. We choose to build the Human OS.
 
 ---
 
