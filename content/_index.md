@@ -33,9 +33,7 @@ I founded Andus Labs to solve this. Our research led to six components. Organiza
 
 This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately [24 months](/predictions/) before those with a functioning Human OS pull irreversibly ahead of those without one.
 
-The claim underneath is a stance, not just a framework: *human agency over human automation*.
-
-It's the belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
+The claim underneath is a stance, not just a framework: AI should elevate people, not eliminate them from org charts. The measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
 ---
 
@@ -59,7 +57,7 @@ This is a human problem. Few are treating it like one.
 
 ## The Inversion
 
-I've spent three decades in rooms where big decisions get made. Fortune 500 boardrooms. Executive committees. Strategy sessions where billions move on a power point presentation. I've watched organizations navigate every major technology transition of the modern era — web, social, mobile, cloud.
+I've spent three decades in rooms where big decisions get made. Fortune 500 boardrooms. Executive committees. Strategy sessions where billions move on a PowerPoint presentation. I've watched organizations navigate every major technology transition of the modern era — web, social, mobile, cloud.
 
 This one is different.
 
@@ -69,13 +67,13 @@ It's human capacity.
 
 Every previous technology wave asked one question: *Can we build it?*
 
-  The bottleneck was technical. Could we write the code, deploy the servers, scale the systems? Investment followed: more engineers, more infrastructure, more capability.
+The bottleneck was technical. Could we write the code, deploy the servers, scale the systems? Investment followed: more engineers, more infrastructure, more capability.
 
-  AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The fundamental question isn't if we can build with it?
+AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The question is no longer *can we build it?*
 
-  Right now, the core question is *can our people use it?*
+The question is *can our people use it?*
 
-  And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because they haven't built the human systems and processes that make it possible.
+And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because they haven't built the human systems and processes that make it possible.
 
 ---
 
@@ -97,15 +95,13 @@ This is what's happening at scale. Everywhere. Right now.
 
 Billions in capability. Near-zero in readiness. Predictable disappointment.
 
-The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one. And yet the potential is real.
-
-**Everybody can make a difference with AI in their hands.**
+The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one.
 
 ---
 
 ## The Potential
 
-When human readiness matches AI capability, the math changes.
+When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
 
 The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means.
 
@@ -205,7 +201,7 @@ The choice is being made right now, in every organization, whether they realize 
 
 What's needed is a new operating system. Not for the machines. For the people.
 
-An operating layer that sits between AI capability and organizational value. The infrastructure that makes powerful tools usable. The architecture that turns investment into returns.
+The infrastructure that sits between AI capability and organizational value — the layer that turns investment into returns.
 
 This is the **Human OS for AI**.
 
@@ -225,7 +221,7 @@ The Human OS starts with people. Hiring, reskilling, and role redesign for human
 
 Organizations that ignore AI talent needs will find themselves unable to staff AI programs, unable to retain people who want to work at the frontier, and unable to evolve as capability advances.
 
-*The Flight Archetype:* A technology company launched an ambitious AI transformation. Eighteen months in, they couldn't hire fast enough, couldn't reskill effectively, and watched their best people leave for competitors who had built AI-native cultures. The AI worked. The workforce strategy didn't exist.
+*The Flight Archetype:* A technology company launched an ambitious AI transformation. Two years in, they couldn't hire fast enough, couldn't reskill effectively, and watched their best people leave for competitors who had built AI-native cultures. The AI worked. The workforce strategy didn't exist.
 
 The first question for any organization: what's your AI talent strategy? If the answer is "we're working on it," you're already behind.
 
@@ -303,7 +299,7 @@ To test whether the Human OS explains AI ROI failure in your organization:
 
 1. **List your active AI initiatives** — pilots, deployments, tools in use
 2. **Assess your AI talent strategy** — hiring, reskilling, role redesign in place or absent (Talent)
-3. **For each initiative, identify the named owner** — a person with authority to iterate (Ownership)
+3. **For each initiative, identify the named owner** — a person with authority to evolve it (Ownership)
 4. **Document where users interact with AI** — in workflow or outside it (Interfaces)
 5. **Identify the operating rhythm** — weekly cadence or ad hoc (Rituals)
 6. **Assess whether participation is rewarded or threatened** — career risk or career advantage (Incentives)
@@ -341,27 +337,15 @@ These outcomes are measurable. Track them.
 
 ## A Final Declaration
 
-If you believe in the potential presented here you are on [Team Human](https://teamhuman.fm).
+If you believe in the potential presented here, you are on [Team Human](https://teamhuman.fm).
 
 You believe that AI should elevate people, not eliminate them. That capability should enable human growth, not destroy it. That the measure of any technology is what it enables people to become.
 
 You know the AI ROI Deficit is a solvable problem — not through better models, but through better systems for people to operate.
 
-You see the ticking clock as an opportunity. A window to build what's needed. A chance to get this right before the divergence becomes irreversible.
+You see the ticking clock as an opportunity — a window to build what's needed before the divergence becomes irreversible.
 
 You commit your talents and resources to building the Human OS. A new way of thinking about what humans and machines can accomplish together.
-
----
-
-## Scope and Limitations
-
-This paper argues that the Human OS is necessary for AI value realization. It doesn't claim the Human OS is sufficient — competitive dynamics, market conditions, and technical execution still matter.
-
-It doesn't prescribe a universal implementation sequence — context determines approach.
-
-It doesn't address AI safety or alignment concerns beyond organizational governance.
-
-The claim is specific: without the Human OS, AI capability fails to convert to value. That claim is testable and, I believe, will prove correct.
 
 ---
 
@@ -387,16 +371,10 @@ We choose to direct it. We choose agency over automation. We choose to build the
 
 ## Where I'm Coming From
 
-In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. 
+In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. I did this while serving on AI executive committees. Labs build working intelligence. Committees build consensus. Both matter. Labs move faster.
 
-I built this while serving on AI executive committees.  
+I've spent three decades advising Fortune 500 leaders on technology transformation. This paper synthesizes observations from 300+ executive engagements during the current AI transition.
 
-Things happen in labs where work gets done. It's where working intelligence on what works (and doesn't) accumulates. Things tend to stall, divert, and hit walls in committees. 
-
-I've seen the patterns over three decades advising Fortune 500 leaders on technology transformation. This paper synthesizes observations from 300+ executive engagements during the current AI transition.
-
-I've been wrong about plenty. I thought cameras in phones were stupid. I didn't understand nor believe in crypto. I believed Apple Vision Pro would change everything. Humility is earned.
-
-But on the territories covered in this paper — how organizations absorb technology change, where adoption fails, what separates transformation theater from genuine capability building — I've been mostly right. And early.
+On how organizations absorb technology change, where adoption fails, and what separates transformation theater from genuine capability building — I've been mostly right. And early.
 
 The Human OS is what I see now. I'm betting my career on it.
