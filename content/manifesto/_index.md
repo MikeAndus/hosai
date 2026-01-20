@@ -63,7 +63,7 @@ Every previous technology wave asked one question: *Can we build it?*
 
 The bottleneck was technical. Could we write the code, deploy the servers, scale the systems? Investment followed: more engineers, more infrastructure, more capability.
 
-AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The question is no longer *can we build it?*
+AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The question is no longer can we build it?
 
 The question is *can our people use it?*
 
