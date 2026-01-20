@@ -71,9 +71,9 @@ Every previous technology wave asked one question: *Can we build it?*
 
   The bottleneck was technical. Could we write the code, deploy the servers, scale the systems? Investment followed: more engineers, more infrastructure, more capability.
 
-  AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The question is no longer can we build it?
+  AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The fundamental question isn't if we can build with it?
 
-  The question is: *Can our people use it?*
+  Right now, the core question is *can our people use it?*
 
   And the answer, for most organizations, is no. Not because they lack intelligence. Not because they resist change. But because no one built the human systems and processes that make it possible.
 
