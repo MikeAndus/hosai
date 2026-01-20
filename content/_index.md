@@ -337,8 +337,6 @@ These organizations will:
 
 These outcomes are measurable. Track them.
 
-The window isn't a metaphor. It's a prediction.
-
 ---
 
 ## A Final Declaration
