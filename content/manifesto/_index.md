@@ -75,7 +75,7 @@ And the answer, in most organizations, is no. Not because they haven't invested.
 
 ## △ Deficit
 
-[Only 25% of AI initiatives](https://fortune.com/article/ceos-ai-initiatves-fraction-deliver-return-on-investment-roi-study/) delivered expected returns over the past three years (IBM, 2025). Not because the technology failed — because organizations weren't ready.
+Only 25% of AI initiatives delivered expected returns over the past three years (IBM, 2025). Not because the technology failed — because organizations weren't ready.
 
 This is the **AI ROI Deficit**.
 
