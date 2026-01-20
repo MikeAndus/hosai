@@ -123,7 +123,13 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 When human readiness matches AI capability, the math changes.
 
-The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means. The operations lead who fought spreadsheets now sees patterns across entire supply chains. The product manager who spent weeks on specs now tests ideas in days. The engineer who documented code now ships features.
+The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means.
+
+The operations lead who fought spreadsheets now sees patterns across entire supply chains.
+
+The product manager who spent weeks on specs now tests ideas in days.
+
+The engineer who documented code now ships features.
 
 This isn't automation replacing work. It's amplification creating new categories of it. Every role becomes more strategic. Every person becomes more capable. Every hour yields more value than it did before.
 
