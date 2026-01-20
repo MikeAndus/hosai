@@ -33,9 +33,15 @@ code, pre {
 
 /* Header */
 .header {
-  padding: 20px;
+  padding: 20px 0;
   margin-bottom: 1rem;
   border-bottom: none;
+}
+
+.header .nav {
+  max-width: calc(var(--main-width) + var(--gap) * 2);
+  margin: 0 auto;
+  padding: 0 var(--gap);
 }
 
 .header .nav {
@@ -83,7 +89,7 @@ code, pre {
 }
 
 .site-name {
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .site-separator {
