@@ -25,7 +25,7 @@ It's a debatable claim. But test it against any stalled pilot, any evaporating p
 
 <mark>**The AI works. A human operating system doesn't exist.**</mark>
 
-The solution isn't more compute, models, or agents. It's the human capacity and comfort using them.
+The solution isn't more compute, models, or agents. It's the human capacity to use them.
 
 What's missing?
 
