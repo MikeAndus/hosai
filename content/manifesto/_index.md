@@ -53,8 +53,6 @@ This is a human problem. Few are treating it like one.
 
 ## ⟲ Inversion
 
-I've spent three decades in rooms where big decisions get made. Fortune 500 boardrooms. Executive committees. Strategy sessions where billions move on a PowerPoint presentation. I've watched organizations navigate every major technology transition of the modern era — web, social, mobile, cloud.
-
 This one is different.
 
 Not because AI is more powerful. It is. Not because it moves faster. It does. But because for the first time, the bottleneck isn't technical capacity.
