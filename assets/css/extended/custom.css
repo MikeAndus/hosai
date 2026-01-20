@@ -206,3 +206,52 @@ code, pre {
   }
 }
 
+/* Architecture table - minimal design */
+.architecture-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.95rem;
+  background-color: #f8f7f4;
+  border-radius: 4px;
+}
+
+.architecture-table th,
+.architecture-table td {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  width: 50%;
+  border: none;
+  border-bottom: 1px solid #e8e7e4;
+}
+
+.architecture-table th {
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  color: #1a1a1a;
+  border-bottom: 2px solid #d0d0c8;
+}
+
+.architecture-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.architecture-table td {
+  color: #333;
+}
+
+.architecture-table td:first-child {
+  color: #666;
+}
+
+.architecture-table td:last-child {
+  color: #2d5a3d;
+  font-weight: 500;
+}
+
+.architecture-table td:empty {
+  background-color: transparent;
+}
+

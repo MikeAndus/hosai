@@ -138,14 +138,22 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
 
-| AI Capability Layer | Human OS Layer |
-|---------------------|----------------|
-| Models | Talent & Development |
-| Platforms | Workflow Ownership |
-| Compute | Expert Interfaces |
-| Data | Rituals & Cadence |
-| Infrastructure | Incentives & Identity |
-| | Expectations & Air Cover |
+<table class="architecture-table">
+  <thead>
+    <tr>
+      <th>AI Capability Layer</th>
+      <th>Human OS Layer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Models</td><td>Talent & Development</td></tr>
+    <tr><td>Platforms</td><td>Workflow Ownership</td></tr>
+    <tr><td>Compute</td><td>Expert Interfaces</td></tr>
+    <tr><td>Data</td><td>Rituals & Cadence</td></tr>
+    <tr><td>Infrastructure</td><td>Incentives & Identity</td></tr>
+    <tr><td></td><td>Expectations & Air Cover</td></tr>
+  </tbody>
+</table>
 
 **Both layers must connect to create VALUE. Without the Human OS, the connection breaks.**
 
@@ -298,12 +306,15 @@ If you can't measure the value, you can't defend the investment. If you can't go
 These six components are the Human OS architecture.
 
 Missing any one creates predictable failure modes:
-- No talent strategy → skills gap widens, can't hire for frontier, workforce becomes liability
-- No ownership → diffusion of responsibility, nothing improves
-- No interfaces → shadow AI, fragmented adoption
-- No rituals → initial gains decay, capability doesn't compound
-- No incentives → resistance, talent attrition, passive non-compliance
-- No expectations/exec support → ungoverned risk, unmeasured value, CFO skepticism
+
+| Missing Component | Failure Mode |
+|-------------------|--------------|
+| No talent strategy | Skills gap widens, can't hire for frontier, workforce becomes liability |
+| No ownership | Diffusion of responsibility, nothing improves |
+| No interfaces | Shadow AI, fragmented adoption |
+| No rituals | Initial gains decay, capability doesn't compound |
+| No incentives | Resistance, talent attrition, passive non-compliance |
+| No expectations/exec support | Ungoverned risk, unmeasured value, CFO skepticism |
 
 The components reinforce each other. Talent without ownership means capable people with no accountability. Ownership without rituals burns out champions. Interfaces without incentives go unused. Guardrails without ownership become bureaucratic obstruction.
 
