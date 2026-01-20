@@ -34,7 +34,7 @@ code, pre {
 /* Header */
 .header {
   padding: 20px;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
   border-bottom: none;
 }
 
@@ -166,7 +166,7 @@ code, pre {
 }
 
 .main {
-  padding-top: 2rem;
+  padding-top: 0;
 }
 
 /* Manifesto title styling */
