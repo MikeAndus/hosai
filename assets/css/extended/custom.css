@@ -38,6 +38,10 @@ code, pre {
   border-bottom: 1px solid var(--border);
 }
 
+.header .nav {
+  position: relative;
+}
+
 .nav-row {
   display: flex;
   justify-content: space-between;
@@ -124,24 +128,23 @@ code, pre {
 }
 
 /* Dropdown menu */
-.menu-dropdown {
-  display: none;
+#menu.menu-dropdown {
+  display: none !important;
   list-style: none;
   margin: 0;
   padding: 20px 0 0 0;
-  flex-direction: column;
-  gap: 12px;
 }
 
-.menu-dropdown.open {
-  display: flex;
+#menu.menu-dropdown.open {
+  display: block !important;
 }
 
-.menu-dropdown li {
+#menu.menu-dropdown li {
   list-style: none;
+  margin-bottom: 12px;
 }
 
-.menu-dropdown a {
+#menu.menu-dropdown a {
   font-size: 1.1rem;
 }
 
