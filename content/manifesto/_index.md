@@ -212,7 +212,7 @@ Before we talk about strategy, we have to acknowledge what's on people's minds.
 
 The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
 
-The organizations that win the AI era won't have the most sophisticated models. Models commoditize. They'll have figured out how to make humans and AI genuinely better together.
+The organizations that pull ahead won't have the most sophisticated models. Models commoditize. They'll have figured out how to make humans and AI genuinely better together.
 
 This requires a commitment: *human agency over human automation*.
 
