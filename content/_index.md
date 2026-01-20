@@ -245,7 +245,38 @@ The Human OS isn't about adoption. It's about capability. AI doesn't need change
 
 A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
 
-<img src="/images/human-os-flywheel.svg" alt="Human OS Flywheel" style="max-width: 100%; height: auto; margin: 2rem 0;">
+<div style="max-width: 600px; margin: 2rem auto;">
+<svg width="100%" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#f8f7f4"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 300 80 A 220 220 0 0 1 490 195"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 510 235 A 220 220 0 0 1 510 365"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 490 405 A 220 220 0 0 1 300 520"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 260 520 A 220 220 0 0 1 90 405"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 90 365 A 220 220 0 0 1 90 235"/>
+  <path fill="none" stroke="#ccc" stroke-width="2" d="M 110 195 A 220 220 0 0 1 260 80"/>
+  <circle cx="300" cy="300" r="80" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="300" y="292" text-anchor="middle" font-family="monospace" font-size="16" font-weight="600" fill="#1a1a1a">Human OS</text>
+  <text x="300" y="312" text-anchor="middle" font-family="monospace" font-size="11" fill="#666">for AI</text>
+  <rect x="215" y="40" width="170" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="300" y="62" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Talent &amp;</text>
+  <text x="300" y="78" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Development</text>
+  <rect x="440" y="155" width="140" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="510" y="177" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Workflow</text>
+  <text x="510" y="193" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Ownership</text>
+  <rect x="440" y="395" width="140" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="510" y="417" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Expert</text>
+  <text x="510" y="433" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Interfaces</text>
+  <rect x="215" y="510" width="170" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="300" y="532" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Rituals &amp;</text>
+  <text x="300" y="548" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Cadence</text>
+  <rect x="20" y="395" width="140" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="90" y="417" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Incentives &amp;</text>
+  <text x="90" y="433" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Identity</text>
+  <rect x="10" y="155" width="160" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="90" y="177" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Expectations &amp;</text>
+  <text x="90" y="193" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Air Cover</text>
+</svg>
+</div>
 
 **1. Talent & Development**
 
