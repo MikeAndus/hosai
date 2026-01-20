@@ -45,7 +45,7 @@ You feel it in the executive briefings. The slides say "transformation" but the 
 
 Roughly $300 billion. That's what enterprises spent on AI last year. The compute is in place. The models are deployed. The licenses are signed.
 
-And still, the returns are missing.
+And still, the returns aren't there.
 
 Pilots that never scale. Productivity gains that evaporate. Tools that people avoid. ROI that never materializes.
 
