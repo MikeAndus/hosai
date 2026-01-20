@@ -21,7 +21,7 @@ Corporate AI failures share the same root cause: investment in technical capabil
 
 Yes, this is a debatable claim. But test it against any stalled pilot, any evaporating productivity gain, any AI tool your people avoid. The pattern holds. The AI works.
 
-**The human operating system doesn't exist.**
+**A human operating system doesn't exist.**
 
 The solution isn't more AI capability. It's the human capacity to use it. What's missing?
 
