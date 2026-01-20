@@ -41,10 +41,15 @@ code, pre {
 .header .nav {
   max-width: var(--main-width);
   margin: 0 auto;
-  padding: 0 var(--gap);
+  padding: 0;
   position: relative;
   display: block;
   line-height: normal;
+}
+
+.logo-block {
+  padding: 0;
+  margin: 0;
 }
 
 .nav-row {
