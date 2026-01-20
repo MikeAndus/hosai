@@ -1,17 +1,22 @@
 <header class="header">
     <nav class="nav">
-        <div class="logo-block">
-            <div class="logo">
-                {{- $label_text := (site.Params.label.text | default site.Title) }}
-                {{- if site.Title }}
-                <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
-                    {{- $label_text -}}
-                </a>
-                {{- end }}
+        <div class="nav-row">
+            <div class="logo-block">
+                <div class="logo">
+                    {{- $label_text := (site.Params.label.text | default site.Title) }}
+                    {{- if site.Title }}
+                    <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
+                        {{- $label_text -}}
+                    </a>
+                    {{- end }}
+                </div>
+                <div class="site-tagline">The Human OS for AI. Explored.</div>
             </div>
-            <div class="site-tagline">The Human OS for AI. Explored.<br><em>Chris Perry — Andus Labs</em></div>
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu-dropdown">
             {{- $currentPage := . }}
             {{- range site.Menus.main }}
             {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
@@ -27,3 +32,17 @@
         </ul>
     </nav>
 </header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.menu-dropdown');
+
+    toggle.addEventListener('click', function() {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', !expanded);
+        menu.classList.toggle('open');
+        toggle.classList.toggle('open');
+    });
+});
+</script>

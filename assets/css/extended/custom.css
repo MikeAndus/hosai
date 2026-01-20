@@ -38,12 +38,10 @@ code, pre {
   border-bottom: 1px solid var(--border);
 }
 
-.header .nav {
+.nav-row {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 20px;
+  align-items: center;
 }
 
 .logo-block {
@@ -58,35 +56,93 @@ code, pre {
 .header .logo a {
   margin: 0;
   padding: 0;
-}
-
-.header .nav #menu {
-  display: flex;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  flex-wrap: wrap;
-}
-
-.header .nav #menu li {
-  list-style: none;
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 
 /* Tagline */
 .site-tagline {
-  margin-top: 8px;
+  margin-top: 4px;
   font-size: 14px;
   color: var(--primary);
   line-height: 1.4;
   font-weight: 400;
 }
 
-.site-tagline em {
-  display: inline-block;
-  margin-top: 6px;
-  font-style: italic;
-  font-weight: 400;
+/* Hamburger menu button */
+.menu-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hamburger {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--primary);
+  position: relative;
+  transition: background 0.2s;
+}
+
+.hamburger::before,
+.hamburger::after {
+  content: '';
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  background: var(--primary);
+  left: 0;
+  transition: transform 0.2s;
+}
+
+.hamburger::before {
+  top: -7px;
+}
+
+.hamburger::after {
+  top: 7px;
+}
+
+/* Hamburger animation when open */
+.menu-toggle.open .hamburger {
+  background: transparent;
+}
+
+.menu-toggle.open .hamburger::before {
+  transform: rotate(45deg);
+  top: 0;
+}
+
+.menu-toggle.open .hamburger::after {
+  transform: rotate(-45deg);
+  top: 0;
+}
+
+/* Dropdown menu */
+.menu-dropdown {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 20px 0 0 0;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-dropdown.open {
+  display: flex;
+}
+
+.menu-dropdown li {
+  list-style: none;
+}
+
+.menu-dropdown a {
+  font-size: 1.1rem;
 }
 
 .main {
@@ -119,22 +175,3 @@ code, pre {
   }
 }
 
-/* Mobile responsive header */
-@media (max-width: 768px) {
-  .header .nav {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .header .nav #menu {
-    margin-top: 12px;
-    gap: 12px;
-  }
-}
-
-@media (max-width: 480px) {
-  .header .nav #menu {
-    gap: 10px;
-    font-size: 14px;
-  }
-}
