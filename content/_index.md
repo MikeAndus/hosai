@@ -286,7 +286,7 @@ The Human OS is a flywheel of six components. Each builds momentum for the other
 
 **1. Talent & Development**
 
-The Human OS starts with people. Hiring, reskilling, and role redesign for human-AI collaboration. Without a talent strategy, the other five components have no foundation.
+The flywheel starts with people. Hiring, reskilling, and role redesign for human-AI collaboration. Without a talent strategy, the other five components have no foundation.
 
 Organizations that ignore AI talent needs will find themselves unable to staff AI programs, unable to retain people who want to work at the frontier, and unable to evolve as capability advances.
 
