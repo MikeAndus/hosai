@@ -33,7 +33,7 @@ This paper names the problem, defines the architecture, and issues a prediction:
 
 The claim underneath is a stance, not just a framework: *human agency over human automation*.
 
-The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
+It's the belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
 ---
 
