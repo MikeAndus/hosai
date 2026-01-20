@@ -41,7 +41,7 @@ Something is wrong.
 
 You can feel it in the executive briefings. The slides say "transformation" but the room says "stall." You can see it in the gap between the AI partnerships announced and the AI value realized. You can hear it in the questions that don't get asked — because few know how to ask them yet.
 
-$300 billion. That's what enterprises spent on AI last year. The infrastructure is built. The models are deployed. The licenses are signed.
+Roughly $300 billion. That's what enterprises spent on AI last year. The infrastructure is built. The models are deployed. The licenses are signed.
 
 And still, the returns are missing.
 
