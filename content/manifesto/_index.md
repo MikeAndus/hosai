@@ -193,7 +193,7 @@ The forecasts I trust — synthesized from researchers, builders, and operators 
 
 ## The Commitment
 
-I believe in people.
+Everything in this paper rests on a singular conviction: belief in people.
 
 Not as resources to optimize. As humans.
 
