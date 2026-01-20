@@ -127,6 +127,7 @@ The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/f
 - AI-assisted teams were 12% faster — but individuals with AI were 16% faster
 - Employees with AI reported 37% higher individual performance and 39% better team outcomes
 - AI-supported teams were three times more likely to produce top-10% quality solutions
+- People using AI reported higher positive emotions (excitement, energy, enthusiasm) and lower negative emotions (anxiety, frustration)
 
 The pattern confirms the multiplier. AI capability without human readiness produced the weakest results. AI capability with human readiness outperformed teams that had neither.
 
