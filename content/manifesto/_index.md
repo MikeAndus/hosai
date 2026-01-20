@@ -454,6 +454,4 @@ The Human OS is what I see now.
 
 ---
 
-**Chris Perry**
-Andus Labs
-cperry@anduslabs.com
+**Chris Perry** // Andus Labs // cperry@anduslabs.com
