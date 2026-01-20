@@ -253,8 +253,8 @@ A Human OS has six components. Each is necessary. None is sufficient alone. What
   <path fill="none" stroke="#ccc" stroke-width="2" d="M 90 365 A 220 220 0 0 1 90 235"/>
   <path fill="none" stroke="#ccc" stroke-width="2" d="M 110 195 A 220 220 0 0 1 260 80"/>
   <circle cx="300" cy="300" r="80" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
-  <text x="300" y="292" text-anchor="middle" font-family="monospace" font-size="16" font-weight="600" fill="#1a1a1a">Human OS</text>
-  <text x="300" y="312" text-anchor="middle" font-family="monospace" font-size="11" fill="#666">for AI</text>
+  <text x="300" y="296" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#1a1a1a">Human OS</text>
+  <text x="300" y="312" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#1a1a1a">for AI</text>
   <rect x="215" y="40" width="170" height="50" rx="4" fill="#f8f7f4" stroke="#1a1a1a" stroke-width="2"/>
   <text x="300" y="62" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Talent &amp;</text>
   <text x="300" y="78" text-anchor="middle" font-family="monospace" font-size="13" fill="#1a1a1a">Development</text>
