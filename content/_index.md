@@ -178,7 +178,7 @@ An architecture — two systems that work together.
   </tbody>
 </table>
 
-**Both systems must connect to create <mark>VALUE</mark>. Without the Human OS, the connection breaks.**
+<mark>**Both systems must connect to create VALUE. Without the Human OS, the connection breaks.**</mark>
 
 AI capability without human readiness is waste. Human readiness without AI capability has nothing to multiply.
 
