@@ -40,6 +40,9 @@ code, pre {
 
 .header .nav {
   position: relative;
+  display: block;
+  max-width: none;
+  line-height: normal;
 }
 
 .nav-row {
@@ -127,24 +130,37 @@ code, pre {
   top: 0;
 }
 
-/* Dropdown menu */
-#menu.menu-dropdown {
+/* Dropdown menu - override PaperMod defaults */
+.header .nav #menu,
+.header .nav #menu.menu-dropdown,
+.nav #menu,
+#menu {
   display: none !important;
   list-style: none;
   margin: 0;
   padding: 20px 0 0 0;
+  flex-direction: column;
+  overflow: visible;
+  white-space: normal;
 }
 
-#menu.menu-dropdown.open {
+.header .nav #menu.open,
+.nav #menu.open,
+#menu.open {
   display: block !important;
 }
 
-#menu.menu-dropdown li {
+#menu li {
   list-style: none;
   margin-bottom: 12px;
+  margin-inline-start: 0;
 }
 
-#menu.menu-dropdown a {
+#menu li + li {
+  margin-inline-start: 0;
+}
+
+#menu a {
   font-size: 1.1rem;
 }
 
