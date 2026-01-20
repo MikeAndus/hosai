@@ -1,6 +1,6 @@
 baseURL = 'https://hosai.org/'
 languageCode = 'en-us'
-title = 'Chris Perry | Human Readiness Wins'
+title = 'Chris Perry'
 theme = 'PaperMod'
 
 # Build settings
