@@ -87,7 +87,7 @@ The formula is simple:
 
 **Value = AI Capability × Human Readiness**
 
-This isn't metaphor. It's observable. Organizations with 10x AI capability and near-zero human readiness produce less value than organizations with 2x capability and people working with them. The multiplier dominates the equation.
+This isn't metaphor. It's observable. Organizations with 10x AI capability and near-zero human readiness produce less value than organizations with 2x capability and high human readiness. The multiplier dominates the equation.
 
 When human readiness is near zero, it doesn't matter how powerful the AI is. The multiplier kills the equation.
 
@@ -236,7 +236,7 @@ The infrastructure that sits between AI capability and organizational value — 
 
 This is the **Human OS for AI**.
 
-You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Co-Pilot license that cost millions while employees use ChatGPT on their phones — because the Co-Pilot premise didn't match reality. 
+You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Copilot license that cost millions while employees use ChatGPT on their phones — because the Copilot premise didn't match reality. 
 
 The Human OS is not training. Training is a feature. The Human OS is the system of work.
 
