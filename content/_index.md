@@ -193,7 +193,9 @@ People with habits upended.
 
 People with ways of seeing the world — and themselves — that this technology disrupts in ways we're only beginning to understand.
 
-This isn't sentimentality. It's recognition. Before we talk about strategy, we have to acknowledge what's on people's minds. The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
+This isn't sentimentality. It's recognition. Before we talk about strategy, we have to acknowledge what's on people's minds.
+
+The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
 
 The organizations that will win the AI era aren't the ones with the most sophisticated models. Models commoditize. Capability converges. Today's breakthrough is tomorrow's baseline.
 
