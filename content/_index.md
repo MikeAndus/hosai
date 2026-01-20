@@ -69,7 +69,7 @@ The bottleneck was technical. Could we write the code, deploy the servers, scale
 
 AI inverts this. The capability arrives fully formed — models that reason, generate, analyze, create, available to anyone with an API key. The question is no longer can we build it?
 
-The question is *can our people use it?*
+It's *can our people use it?*
 
 The bottleneck is human. Can we reskill, redesign work, realign incentives? Different investment is required: not more compute — more readiness.
 
