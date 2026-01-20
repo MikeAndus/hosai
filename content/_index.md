@@ -33,7 +33,9 @@ I founded Andus Labs to solve this. Our research led to six components. Organiza
 
 This paper names the problem, defines the architecture, and issues a prediction: organizations have approximately [24 months](/predictions/) before those with a functioning Human OS pull irreversibly ahead of those without one.
 
-The claim underneath is a stance, not just a framework: *human agency over human automation*. The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
+The claim underneath is a stance, not just a framework: *human agency over human automation*.
+
+The belief that AI should elevate people, not eliminate them from org charts. That the measure of any technology is what it enables people to become. This isn't idealism. It's the only path to sustainable value.
 
 ---
 
