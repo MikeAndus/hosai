@@ -105,8 +105,6 @@ The operations lead who fought spreadsheets now sees patterns across entire supp
 
 The product manager who spent weeks on specs now tests ideas in days.
 
-The engineer who documented code now ships features.
-
 This isn't automation replacing work. It's amplification creating new categories of it.
 
 Realizing this potential requires capacity building at three levels:
