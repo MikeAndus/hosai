@@ -47,7 +47,7 @@ Roughly $300 billion. That's what enterprises spent on AI last year. The compute
 
 And still, the returns aren't there.
 
-Pilots that never scale. Productivity gains that evaporate. Tools that people avoid. ROI that never materializes.
+Pilots that don't scale. Productivity gains that evaporate. Tools people avoid. ROI never materializes.
 
 This isn't a technology problem. The technology works.
 
