@@ -344,7 +344,7 @@ If you can't measure the value, you can't defend the investment. If you can't go
 
 ---
 
-## ⚙ System
+## ⚙ System Failure
 
 These six components are the Human OS architecture.
 
