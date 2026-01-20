@@ -197,19 +197,15 @@ This isn't sentimentality. It's recognition. Before we talk about strategy, we h
 
 The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
 
-The organizations that will win the AI era aren't the ones with the most sophisticated models. Models commoditize. Capability converges. Today's breakthrough is tomorrow's baseline.
+The organizations that win the AI era won't have the most sophisticated models. Models commoditize. They'll have figured out how to make humans and AI genuinely better together.
 
-The winners will be the organizations that figured out how to make humans and AI genuinely better together. Not humans replaced by AI. Not humans competing with AI. Humans elevated by AI, doing work that neither could do alone.
+This requires a commitment: *human agency over human automation*.
 
-This requires a fundamental commitment: *human agency over human automation*.
+Humans directing AI, not displaced by it. Expertise amplified, not eliminated. Capability at the service of humanity, not efficiency at its cost.
 
-The belief that humans should direct AI, not be displaced by it. That expertise should be amplified, not eliminated. That the goal isn't efficiency at the cost of humanity — it's capability at the service of it.
+Automation without agency creates fragility — systems that work until they don't, with no one who understands why. Agency with automation creates resilience — people who understand the tools they wield, organizations that adapt because their people can think.
 
-Automation without agency creates fragility. Systems that work until they don't, with no one who understands why. Cost reduction that creates cultural destruction. Efficiency gains that evaporate when conditions change.
-
-Agency with automation creates resilience. People who understand the tools they wield. Organizations that can adapt because their people can think. Value that compounds because capability compounds.
-
-The choice is stark. And it's being made right now, in every organization, whether they realize it or not.
+The choice is being made right now, in every organization, whether they realize it or not.
 
 ---
 
