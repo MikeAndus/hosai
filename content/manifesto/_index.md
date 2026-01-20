@@ -291,7 +291,7 @@ Missing any one creates predictable failure modes:
 
 The components reinforce each other. Talent without ownership means capable people with no accountability. Ownership without rituals burns out champions. Interfaces without incentives go unused. Guardrails without ownership become bureaucratic obstruction.
 
-This is a system. It must be built as a system.
+This is a system. It must be designed and built as one.
 
 ---
 
