@@ -215,7 +215,7 @@ The Human OS is not training. Training is a feature. The Human OS is the system 
 
 ## The Six Components
 
-The Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
+A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
 
 **1. Talent & Development**
 
