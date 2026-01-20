@@ -139,8 +139,8 @@ If human readiness is the multiplier, what does it actually require? An architec
 <table class="architecture-table">
   <thead>
     <tr>
-      <th>AI Capability System</th>
-      <th>Human OS System</th>
+      <th>AI System</th>
+      <th>Human System</th>
     </tr>
   </thead>
   <tbody>
