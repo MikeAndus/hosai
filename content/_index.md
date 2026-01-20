@@ -313,14 +313,22 @@ These six components are the Human OS architecture.
 
 Missing any one creates predictable failure modes:
 
-| Missing Component | Failure Mode |
-|-------------------|--------------|
-| No talent strategy | Skills gap widens, can't hire for frontier, workforce becomes liability |
-| No ownership | Diffusion of responsibility, nothing improves |
-| No interfaces | Shadow AI, fragmented adoption |
-| No rituals | Initial gains decay, capability doesn't compound |
-| No incentives | Resistance, talent attrition, passive non-compliance |
-| No expectations/exec support | Ungoverned risk, unmeasured value, CFO skepticism |
+<table class="architecture-table">
+  <thead>
+    <tr>
+      <th>Missing Component</th>
+      <th>Failure Mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>No talent strategy</td><td>Skills gap widens, can't hire for frontier, workforce becomes liability</td></tr>
+    <tr><td>No ownership</td><td>Diffusion of responsibility, nothing improves</td></tr>
+    <tr><td>No interfaces</td><td>Shadow AI, fragmented adoption</td></tr>
+    <tr><td>No rituals</td><td>Initial gains decay, capability doesn't compound</td></tr>
+    <tr><td>No incentives</td><td>Resistance, talent attrition, passive non-compliance</td></tr>
+    <tr><td>No expectations/exec support</td><td>Ungoverned risk, unmeasured value, CFO skepticism</td></tr>
+  </tbody>
+</table>
 
 The components reinforce each other. Talent without ownership means capable people with no accountability. Ownership without rituals burns out champions. Interfaces without incentives go unused. Guardrails without ownership become bureaucratic obstruction.
 
