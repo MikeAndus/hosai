@@ -19,7 +19,7 @@ layout: "single"
 
 ## The Thesis
 
-Every corporate AI failure shares the same root cause: organizations invested in technical capability but not in the human system to use it.
+Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it.
 
 This is a debatable claim. But test it against any stalled pilot, any evaporating productivity gain, any tool your people avoid. The pattern holds. The AI works.
 
