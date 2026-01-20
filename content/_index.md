@@ -292,7 +292,7 @@ Organizations that ignore AI talent needs will find themselves unable to staff A
 
 <div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Flight Archetype:</strong> A technology company launched an ambitious AI transformation. Two years in, they couldn't hire fast enough, couldn't reskill effectively, and watched their best people leave for competitors who had built AI-native cultures. The AI worked. The workforce strategy didn't exist.</div>
 
-The first question for any organization: what's your AI talent strategy? If the answer is "we're working on it," you're already behind.
+What's your AI talent strategy? If the answer is "we're working on it," you're already behind.
 
 **2. Workflow Ownership**
 
@@ -302,7 +302,7 @@ Without ownership, AI tools become everyone's job and no one's responsibility.
 
 <div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Orphan Archetype:</strong> A global retailer launches dozens of AI pilots across business units. None had a named owner with authority and budget to evolve it. Eighteen months later, zero had scaled beyond the pilot team.</div>
 
-The first question for any organization: who owns your AI workflows? If the answer is unclear, you don't have a Human OS.
+Who owns your AI workflows? If the answer is unclear, you don't have a Human OS.
 
 **3. Expert Interfaces**
 
