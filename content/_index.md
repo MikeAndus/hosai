@@ -41,7 +41,7 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 
 Something is wrong.
 
-You can feel it in the executive briefings. The slides say "transformation" but the room says "stall." You can see it in the gap between the AI partnerships announced and the AI value realized. You can hear it in the questions that don't get asked — because few know how to ask them yet.
+You feel it in the executive briefings. The slides say "transformation" but the room says "stall." You see it in the gap between the AI partnerships announced and the AI value realized. You hear it in the questions that don't get asked — because few know how to ask them yet.
 
 Roughly $300 billion. That's what enterprises spent on AI last year. The compute is in place. The models are deployed. The licenses are signed.
 
