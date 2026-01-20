@@ -81,7 +81,7 @@ Every previous technology wave asked one question: *Can we build it?*
 
 Here's what I've observed across 300+ executive engagements:
 
-Organizations invested in AI infrastructure. They bought the platforms. They trained the models. They hired the data scientists. They announced the initiatives.
+Organizations invested in AI infrastructure. They bought the platforms. They trained the models. They hired the data scientists. They announced partnerships.
 
 What they didn't invest in: the people who now have to use it.
 
