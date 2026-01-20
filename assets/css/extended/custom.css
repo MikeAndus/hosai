@@ -258,3 +258,15 @@ code, pre {
   background-color: transparent;
 }
 
+/* Failure modes table variant */
+.architecture-table.failure-table th:first-child,
+.architecture-table.failure-table td:first-child {
+  width: 35%;
+}
+
+.architecture-table.failure-table th:last-child,
+.architecture-table.failure-table td:last-child {
+  width: 65%;
+  color: #333;
+}
+

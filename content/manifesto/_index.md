@@ -311,7 +311,7 @@ These six components are the Human OS architecture.
 
 Missing any one creates predictable failure modes:
 
-<table class="architecture-table">
+<table class="architecture-table failure-table">
   <thead>
     <tr>
       <th>Missing Component</th>
