@@ -75,7 +75,9 @@ And the answer, in most organizations, is no. Not because they haven't invested.
 
 ## △ Deficit
 
-Consider the **AI ROI Deficit**.
+[Only 25% of AI initiatives](https://fortune.com/article/ceos-ai-initiatves-fraction-deliver-return-on-investment-roi-study/) have delivered expected returns over the past three years, according to IBM's 2025 CEO survey. Three-quarters of AI investments underperforming — not because the technology failed, but because the organizations weren't ready.
+
+This is the **AI ROI Deficit**.
 
 It's the gap between AI investment and AI returns. The quantifiable cost of running powerful technology through unprepared organizations. The missing multiplier that explains why capability doesn't convert to value.
 
