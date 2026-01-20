@@ -173,7 +173,10 @@ This tempo mismatch creates fractures. Teams that surge ahead while leadership h
 
 The forecasts I trust — including the [AI 2027](https://ai-2027.com/) scenario from researchers and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
 
-![AI 2027 Timeline](/images/ai-2027-timeline.png)
+<figure style="margin: 2rem 0;">
+<img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="max-width: 500px; width: 100%;">
+<figcaption style="font-size: 0.85rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
+</figure>
 
 ---
 
