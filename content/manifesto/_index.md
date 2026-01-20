@@ -208,7 +208,7 @@ Not as resources to optimize. As humans.
 
 People who fear what AI means for their work and identity. People with questions no one is answering. People with habits upended and curiosity they're afraid to follow.
 
-This isn't sentimentality. It's recognition. Before we talk about strategy, we have to acknowledge what's on people's minds.
+Before we talk about strategy, we have to acknowledge what's on people's minds.
 
 The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
 
