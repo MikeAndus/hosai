@@ -443,10 +443,8 @@ We choose to direct it. We choose agency over automation. We choose to build the
 
 ## Where I'm Coming From
 
-In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. I did this while serving on AI executive committees. Labs build working intelligence. Committees build consensus. Both matter. Labs move faster.
+I've spent three decades advising Fortune 500 leaders on technology transformation. In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. In 2024, I published [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821), anticipating how generative AI and agent proliferation would reshape the workplace, media, and culture.
 
-I've spent three decades advising Fortune 500 leaders on technology transformation. This paper synthesizes observations from 300+ executive engagements during the current AI transition.
+This paper synthesizes observations from 300+ executive engagements and assignments over the past three years. I now work with others who share a similar vision at [Andus Labs](https://www.anduslabs.com), exploring the intersection of humans, machines, and work.
 
-On how organizations absorb technology change, where adoption fails, and what separates transformation theater from genuine capability building — I've been mostly right. And early.
-
-The Human OS is what I see now. I'm betting my career on it.
+The Human OS is what I see now.
