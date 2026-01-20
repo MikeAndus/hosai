@@ -373,24 +373,6 @@ This is a system. It must be designed and built as one.
 
 ---
 
-## ☑ Testing the Framework
-
-To test whether the Human OS explains AI ROI failure in your organization:
-
-1. **List your active AI initiatives** — pilots, deployments, tools in use
-2. **Assess your AI talent strategy** — hiring, reskilling, role redesign in place or absent (Talent)
-3. **For each initiative, identify the named owner** — a person with authority to evolve it (Ownership)
-4. **Document where users interact with AI** — in workflow or outside it (Interfaces)
-5. **Identify the operating rhythm** — weekly cadence or ad hoc (Rituals)
-6. **Assess whether participation is rewarded or threatened** — career risk or career advantage (Incentives)
-7. **Confirm expectations and air cover exist** — tracked ROI or anecdotes (Expectations)
-
-Initiatives missing two or more components will show predictable underperformance.
-
-This is the diagnostic. Run it against your portfolio. The pattern will hold.
-
----
-
 ## ◎ Prediction
 
 Organizations will diverge into two categories:
