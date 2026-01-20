@@ -221,7 +221,7 @@ The organizations that pull ahead won't have the most sophisticated models. Mode
 
 This requires a commitment: <u>human agency over human automation</u>.
 
-Humans directing AI, not displaced by it. Expertise amplified, not eliminated. Capability at the service of humanity, not efficiency at its cost.
+Humans directing AI, not displaced by it. Expertise amplified, not eliminated.
 
 Automation without agency creates fragility — systems that work until they don't, with no one who understands why. Agency with automation creates resilience — people who understand the tools they wield, organizations that adapt because their people can think.
 
