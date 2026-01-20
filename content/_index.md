@@ -121,7 +121,7 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 Research is beginning to quantify what practitioners already know: when human readiness matches AI capability, value multiplies.
 
-The most rigorous evidence comes from a [2024 field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197) by Procter & Gamble and Harvard Business School. They put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
+The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197) by Procter & Gamble and Harvard Business School. They put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
 
 - Individuals with AI matched the performance of two-person teams without AI
 - AI-assisted teams were 12% faster — but individuals with AI were 16% faster
