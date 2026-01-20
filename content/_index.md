@@ -17,7 +17,7 @@ layout: "single"
 
 ---
 
-## Thesis
+## ◈ Thesis
 
 Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it.
 
@@ -37,7 +37,7 @@ The claim underneath is a stance, not just a framework: AI should elevate people
 
 ---
 
-## Signal
+## ◉ Signal
 
 Something is wrong.
 
@@ -55,7 +55,7 @@ This is a human problem. Few are treating it like one.
 
 ---
 
-## Inversion
+## ⟲ Inversion
 
 I've spent three decades in rooms where big decisions get made. Fortune 500 boardrooms. Executive committees. Strategy sessions where billions move on a PowerPoint presentation. I've watched organizations navigate every major technology transition of the modern era — web, social, mobile, cloud.
 
@@ -77,7 +77,7 @@ And the answer, for most organizations, is no. Not because they lack intelligenc
 
 ---
 
-## Deficit
+## △ Deficit
 
 Consider the **AI ROI Deficit**.
 
@@ -95,7 +95,7 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
-## Evidence
+## ▣ Evidence
 
 The math isn't theoretical. Procter & Gamble and Harvard Business School tested it.
 
@@ -112,7 +112,7 @@ The gap isn't about the AI. It's about who's ready to use it.
 
 ---
 
-## Potential
+## ↗ Potential
 
 When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
 
@@ -136,7 +136,7 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 ---
 
-## Architecture
+## ⬡ Architecture
 
 If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
 
@@ -163,7 +163,7 @@ The sequence matters: Human OS first, then capability. Not the reverse.
 
 ---
 
-## Window
+## ⧖ Window
 
 The window to construct human readiness is closing faster than most leaders realize.
 
@@ -182,7 +182,7 @@ The forecasts I trust — including the [AI 2027](https://ai-2027.com/) scenario
 
 ---
 
-## Counterargument
+## ⇋ Counterargument
 
 The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
 
@@ -202,7 +202,7 @@ The counterargument assumes a discontinuity: AI leaps to full autonomy, humans b
 
 ---
 
-## Commitment
+## ◆ Commitment
 
 Everything in this paper rests on a singular conviction: care for people.
 
@@ -226,7 +226,7 @@ The choice is being made right now, in every organization, whether they realize 
 
 ---
 
-## OS—Explained
+## ⌘ OS—Explained
 
 What's needed is a new operating system. Not for the machines. For the people.
 
@@ -244,7 +244,7 @@ The Human OS isn't about adoption. It's about capability. AI doesn't need change
 
 ---
 
-## Six Components
+## ⬢ Six Components
 
 A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
 
@@ -341,7 +341,7 @@ If you can't measure the value, you can't defend the investment. If you can't go
 
 ---
 
-## System
+## ⚙ System
 
 These six components are the Human OS architecture.
 
@@ -370,7 +370,7 @@ This is a system. It must be designed and built as one.
 
 ---
 
-## Testing the Framework
+## ☑ Testing the Framework
 
 To test whether the Human OS explains AI ROI failure in your organization:
 
@@ -388,7 +388,7 @@ This is the diagnostic. Run it against your portfolio. The pattern will hold.
 
 ---
 
-## Prediction
+## ◎ Prediction
 
 Organizations will diverge into two categories:
 
@@ -412,7 +412,7 @@ These outcomes are measurable. Track them.
 
 ---
 
-## A Final Declaration
+## ▶ A Final Declaration
 
 If you believe in the potential presented here, you are on [Team Human](https://teamhuman.fm).
 
@@ -426,7 +426,7 @@ You commit your talents and resources to building the Human OS. A new way of thi
 
 ---
 
-## In Summary
+## ≡ In Summary
 
 This paper makes three claims:
 
@@ -446,7 +446,7 @@ We choose to direct it. We choose agency over automation. We choose to build the
 
 ---
 
-## Where I'm Coming From
+## → Where I'm Coming From
 
 I've spent three decades advising Fortune 500 leaders on technology transformation. In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. In 2024, I published [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821), anticipating how generative AI and agent proliferation would reshape the workplace, media, and culture.
 
