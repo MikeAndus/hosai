@@ -93,23 +93,6 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
-## ▣ Evidence
-
-The math isn't theoretical. Procter & Gamble and Harvard Business School tested it.
-
-In a [2024 field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197), P&G put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
-
-- Individuals with AI matched the performance of two-person teams without AI
-- AI-assisted teams were 12% faster — but individuals with AI were 16% faster
-- Employees with AI reported 37% higher individual performance and 39% better team outcomes
-- AI-supported teams were three times more likely to produce top-10% quality solutions
-
-The pattern confirms the multiplier. AI capability without human readiness produced the weakest results. AI capability with human readiness outperformed teams that had neither.
-
-The gap isn't about the AI. It's about who's ready to use it.
-
----
-
 ## ↗ Potential
 
 When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
@@ -131,6 +114,23 @@ Realizing this potential requires capacity building at three levels:
 3. **Build it** — Create AI solutions for your specific business problems. The organization develops what it needs.
 
 Cloud was an infrastructure project. Mobile was a channel extension. AI is different. It touches every role, every workflow, every decision — and demands capacity at all three levels simultaneously.
+
+---
+
+## ▣ Evidence
+
+The math isn't theoretical. Procter & Gamble and Harvard Business School tested it.
+
+In a [2024 field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197), P&G put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
+
+- Individuals with AI matched the performance of two-person teams without AI
+- AI-assisted teams were 12% faster — but individuals with AI were 16% faster
+- Employees with AI reported 37% higher individual performance and 39% better team outcomes
+- AI-supported teams were three times more likely to produce top-10% quality solutions
+
+The pattern confirms the multiplier. AI capability without human readiness produced the weakest results. AI capability with human readiness outperformed teams that had neither.
+
+The gap isn't about the AI. It's about who's ready to use it.
 
 ---
 
