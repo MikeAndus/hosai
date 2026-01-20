@@ -243,7 +243,7 @@ The Human OS is not training. Training is a feature. The Human OS is the system 
 
 What makes this different from [Kotter's 8 Steps](https://www.kotterinc.com/methodology/8-steps/), [Rogers' Diffusion](https://en.wikipedia.org/wiki/Diffusion_of_innovations), or any change management framework? Those frameworks address adoption — they assume the technology works and the challenge is getting humans to accept it. Train people. Communicate the vision. Overcome resistance.
 
-The Human OS isn't about adoption. It's about capability. AI doesn't need change management. It needs a new operating layer — workflows, ownership, interfaces, rituals, incentives, governance — designed specifically for human-AI collaboration. No prior management thesis integrates AI capability and human systems into a single architecture. This is new territory.
+The Human OS isn't about adoption. It's about building a new operating layer designed specifically for human-AI collaboration. No prior framework integrates AI capability and human systems into a single architecture. This is new territory.
 
 ---
 
