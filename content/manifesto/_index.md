@@ -138,29 +138,14 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
 
-<div style="display: flex; gap: 4rem; margin: 2rem 0;">
-<div>
-
-**AI Capability Layer**
-- Models
-- Platforms
-- Compute
-- Data
-- Infrastructure
-
-</div>
-<div>
-
-**Human OS Layer**
-- Talent & Development
-- Workflow Ownership
-- Expert Interfaces
-- Rituals & Cadence
-- Incentives & Identity
-- Expectations & Air Cover
-
-</div>
-</div>
+| AI Capability Layer | Human OS Layer |
+|---------------------|----------------|
+| Models | Talent & Development |
+| Platforms | Workflow Ownership |
+| Compute | Expert Interfaces |
+| Data | Rituals & Cadence |
+| Infrastructure | Incentives & Identity |
+| | Expectations & Air Cover |
 
 **Both layers must connect to create VALUE. Without the Human OS, the connection breaks.**
 
