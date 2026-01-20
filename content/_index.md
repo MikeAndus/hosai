@@ -375,23 +375,26 @@ This is a system. It must be designed and built as one.
 
 ## ◎ Prediction
 
-Organizations will diverge into two categories:
+The intelligence is compounding. It's available to everyone. The gap isn't access — it's absorption.
 
-**Human OS Native** — organizations that built the six-component system, achieved genuine human-AI collaboration, and began compounding value.
+Organizations that build the Human OS will integrate wave after wave of capability, each one multiplying the last. Those that don't will watch the same waves crash against unprepared systems. The divergence has already begun.
 
-These organizations will:
-- Show 3-5x AI ROI compared to industry benchmarks
-- Have 40% lower AI-related talent attrition
-- Ship AI-enabled products and processes in weeks, not quarters
-- Attract talent that wants to work at the frontier
+Two categories are emerging:
 
-**Human OS Deficit** — organizations that continued investing in capability without building the human system to use it.
-
-These organizations will:
-- Cycle through failed pilots with no systemic learning
-- Watch productivity gains evaporate within two quarters
-- Face mounting pressure to explain where the AI investment went
-- Lose their best people to organizations that let them move
+<table class="architecture-table">
+  <thead>
+    <tr>
+      <th>Human OS Native</th>
+      <th>Human OS Deficit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>3-5x AI ROI vs. benchmarks</td><td>Failed pilots, no systemic learning</td></tr>
+    <tr><td>40% lower AI talent attrition</td><td>Productivity gains evaporate in two quarters</td></tr>
+    <tr><td>Ship AI products in weeks, not quarters</td><td>Mounting pressure to explain AI spend</td></tr>
+    <tr><td>Attract frontier talent</td><td>Lose best people to orgs that let them move</td></tr>
+  </tbody>
+</table>
 
 These outcomes are measurable. Track them.
 
@@ -401,7 +404,9 @@ These outcomes are measurable. Track them.
 
 If you believe in the potential presented here, you are on [Team Human](https://teamhuman.fm).
 
-You believe that AI should elevate people, not eliminate them. That capability should enable human growth, not destroy it. That the measure of any technology is what it enables people to become.
+<mark>**You believe that AI should elevate people, not eliminate them.**</mark>
+
+That capability should enable human growth, not destroy it. That the measure of any technology is what it enables people to become.
 
 You know the AI ROI Deficit is a solvable problem — not through better models, but through better systems for people to operate.
 
@@ -421,8 +426,6 @@ This paper makes three claims:
 
 **Claim 3:** Organizations have a narrow window to build the Human OS before competitive divergence becomes irreversible. Those that build will compound value. Those that don't will compound deficit.
 
-These claims are falsifiable. I invite scrutiny.
-
 The AI ROI Deficit is the defining challenge of our time. The Human OS is the architecture that solves it. The window to build is now.
 
 The question isn't whether AI will transform organizations. It will. The question is whether humans will direct that transformation — or be subject to it.
@@ -431,13 +434,11 @@ We choose to direct it. We choose agency over automation. We choose to build the
 
 ---
 
-## → Where I'm Coming From
+## → My Lens
 
 I've spent three decades advising Fortune 500 leaders on technology transformation. In 2018, I built one of the first AI-native labs for corporate leaders — years before generative AI went mainstream. In 2024, I published [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821), anticipating how generative AI and agent proliferation would reshape the workplace, media, and culture.
 
 This paper synthesizes observations from 300+ executive engagements and assignments over the past three years. I now work with others who share a similar vision at [Andus Labs](https://www.anduslabs.com), exploring the intersection of humans, machines, and work.
-
-The Human OS is what I see now.
 
 ---
 
