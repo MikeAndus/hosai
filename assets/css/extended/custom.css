@@ -289,6 +289,21 @@ code, pre {
   font-size: 0.85rem;
 }
 
+/* Archetype styling */
+.archetype {
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  background-color: #f8f7f4;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  border-left: 3px solid #1a1a1a;
+}
+
+.archetype strong {
+  font-weight: 700;
+}
+
 /* Failure modes table variant */
 .architecture-table.failure-table th:first-child,
 .architecture-table.failure-table td:first-child {
