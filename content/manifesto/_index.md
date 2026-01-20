@@ -285,7 +285,7 @@ The Human OS starts with people. Hiring, reskilling, and role redesign for human
 
 Organizations that ignore AI talent needs will find themselves unable to staff AI programs, unable to retain people who want to work at the frontier, and unable to evolve as capability advances.
 
-<div class="archetype"><strong>The Flight Archetype:</strong> A technology company launched an ambitious AI transformation. Two years in, they couldn't hire fast enough, couldn't reskill effectively, and watched their best people leave for competitors who had built AI-native cultures. The AI worked. The workforce strategy didn't exist.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Flight Archetype:</strong> A technology company launched an ambitious AI transformation. Two years in, they couldn't hire fast enough, couldn't reskill effectively, and watched their best people leave for competitors who had built AI-native cultures. The AI worked. The workforce strategy didn't exist.</div>
 
 The first question for any organization: what's your AI talent strategy? If the answer is "we're working on it," you're already behind.
 
@@ -295,7 +295,7 @@ Every AI-integrated workflow needs a named owner with authority to build it. Not
 
 Without ownership, AI tools become everyone's job and no one's responsibility.
 
-<div class="archetype"><strong>The Orphan Archetype:</strong> A global retailer launches dozens of AI pilots across business units. None had a named owner with authority and budget to evolve it. Eighteen months later, zero had scaled beyond the pilot team.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Orphan Archetype:</strong> A global retailer launches dozens of AI pilots across business units. None had a named owner with authority and budget to evolve it. Eighteen months later, zero had scaled beyond the pilot team.</div>
 
 The first question for any organization: who owns your AI workflows? If the answer is unclear, you don't have a Human OS.
 
@@ -305,7 +305,7 @@ AI must fit how experts actually work. Not generic chatbots. Tools built for spe
 
 When your enterprise AI requires people to leave their workflow to use it, they won't use it. Full stop.
 
-<div class="archetype"><strong>The Mismatch Archetype:</strong> A global bank spent $12M on enterprise Copilot licenses. Usage data showed a vast majority of workers continued using personal ChatGPT accounts for actual work. The enterprise tool didn't fit their workflow. The shadow tools did. But the employees didn't tell anybody.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Mismatch Archetype:</strong> A global bank spent $12M on enterprise Copilot licenses. Usage data showed a vast majority of workers continued using personal ChatGPT accounts for actual work. The enterprise tool didn't fit their workflow. The shadow tools did. But the employees didn't tell anybody.</div>
 
 Interface design is operating system design.
 
@@ -315,7 +315,7 @@ Capability without rhythm decays. The Human OS requires operating cadence — we
 
 These aren't bureaucratic overhead. They're the heartbeat that keeps the system alive.
 
-<div class="archetype"><strong>The Entropy Archetype:</strong> A pharmaceutical company achieved impressive efficiency gains in a regulatory writing pilot. No operating rhythm was established to spread the learning. Within six months, the gains fell off a cliff as the original champion moved to a new role and no cadence existed to maintain momentum.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Entropy Archetype:</strong> A pharmaceutical company achieved impressive efficiency gains in a regulatory writing pilot. No operating rhythm was established to spread the learning. Within six months, the gains fell off a cliff as the original champion moved to a new role and no cadence existed to maintain momentum.</div>
 
 Organizations that treat AI as a one-time deployment will watch their gains evaporate. The Human OS runs on rhythm, not heroics.
 
@@ -325,7 +325,7 @@ People don't engage with systems that diminish them. If AI threatens expertise r
 
 The Human OS must make participation rewarding. Not through mandates — through genuine value creation. Expertise becomes leverage, not liability. Status is preserved. Identity is enhanced.
 
-<div class="archetype"><strong>The Opt-Out Archetype:</strong> A consulting firm mandated AI-assisted research for all partners and analysts. Senior consultants quietly circumvented the requirement, viewing it as a threat to their judgment and client relationships. Adoption plateaued despite executive pressure. The incentives were misaligned with identity.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Opt-Out Archetype:</strong> A consulting firm mandated AI-assisted research for all partners and analysts. Senior consultants quietly circumvented the requirement, viewing it as a threat to their judgment and client relationships. Adoption plateaued despite executive pressure. The incentives were misaligned with identity.</div>
 
 The organizations extracting AI value have figured out how to make their people *want* to use it.
 
@@ -333,7 +333,7 @@ The organizations extracting AI value have figured out how to make their people 
 
 The Human OS runs on clear expectations — what's allowed, what's not, and what success looks like. Guardrails define the boundaries. Measurement proves the value. Without both, you can't govern risk or defend the investment.
 
-<div class="archetype"><strong>The Rudderless Archetype:</strong> A media company launched AI content tools with no measurement framework. When the CFO asked for ROI justification at budget review, the team could only offer anecdotes. The initiative lost funding despite genuine productivity impact that was never captured.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Rudderless Archetype:</strong> A media company launched AI content tools with no measurement framework. When the CFO asked for ROI justification at budget review, the team could only offer anecdotes. The initiative lost funding despite genuine productivity impact that was never captured.</div>
 
 If you can't measure the value, you can't defend the investment. If you can't govern the risk, you can't scale the deployment.
 
