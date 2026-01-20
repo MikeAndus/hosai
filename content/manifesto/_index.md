@@ -143,6 +143,8 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 
 ## The Architecture
 
+If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
+
 The relationship between AI capability and human readiness:
 
 <div style="display: flex; gap: 4rem; margin: 2rem 0;">
