@@ -171,23 +171,34 @@ code, pre {
 
 /* Manifesto title styling */
 .post-single .post-title {
-  font-size: 3rem;
+  font-size: 2.8rem;
   font-weight: 700;
-  line-height: 1.1;
-  margin-bottom: 0.5rem;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
 }
 
+/* Subtitle - italic */
 .post-content > p:first-child em {
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-style: italic;
   line-height: 1.4;
   display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Date - light gray */
+.essay-date {
+  display: block;
+  font-size: 1.1rem;
+  color: #999;
+  font-weight: 400;
+  margin-top: 1rem;
   margin-bottom: 1.5rem;
 }
 
 @media (max-width: 768px) {
   .post-single .post-title {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   .post-content > p:first-child em {

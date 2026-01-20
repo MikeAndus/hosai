@@ -11,7 +11,7 @@ ShowDate: false
 
 *Human Readiness — Not AI Capability — Determines Who Wins*
 
-**Chris Perry, January 2026**
+<span class="essay-date">January 2026</span>
 
 ---
 
