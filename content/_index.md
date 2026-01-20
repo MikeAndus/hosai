@@ -193,35 +193,6 @@ The forecasts I trust — synthesized from researchers, builders, and operators 
 
 ---
 
-## The Wrong Conversation
-
-The conversation we're having about AI is the wrong conversation.
-
-We talk about models. Parameters. Benchmarks.
-
-We talk about automation. Efficiency. Headcount.
-
-We talk about risk. Hallucination. Alignment.
-
-All necessary. All insufficient.
-
-Because the real question isn't what AI can do. It's what humans can do *with* AI. And that requires a different frame entirely.
-
-Not: How do we deploy AI?
-But: How do we build the human capacity to use it?
-
-Not: How do we automate work?
-But: How do we elevate the people who do it?
-
-Not: How do we reduce cost?
-But: How do we create new categories of value that only human-AI collaboration can produce?
-
-This is a new management science problem. An organizational design problem. A human development problem. And we don't yet have the language, the frameworks, or the discipline to solve it.
-
-We need to build them.
-
----
-
 ## The Commitment
 
 I believe in people.
