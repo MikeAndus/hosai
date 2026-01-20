@@ -310,7 +310,7 @@ AI tools must fit the work, not the other way around. Not generic chatbots. Tool
 
 When your enterprise AI requires people to leave their workflow to use it, they won't use it. Full stop.
 
-<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Mismatch Archetype:</strong> A global bank spent $12M on enterprise Copilot licenses. Usage data showed a vast majority of workers continued using personal ChatGPT accounts for actual work. The enterprise tool didn't fit their workflow. The shadow tools did. But the employees didn't tell anybody.</div>
+<div style="font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem; line-height: 1.6; background-color: #f8f7f4; padding: 1rem 1.25rem; margin: 1rem 0; border-left: 3px solid #1a1a1a;"><strong>The Mismatch Archetype:</strong> A global bank spent $12M on enterprise Copilot licenses. The data shows a vast majority of workers continued using personal ChatGPT accounts for actual work. The enterprise tool didn't fit their workflow. The shadow tools did. But the employees didn't tell anybody.</div>
 
 Interface design is operating system design.
 
