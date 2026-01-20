@@ -110,7 +110,7 @@ This isn't automation replacing work. It's amplification creating new categories
 Realizing this potential requires capacity building at three levels:
 
 1. *Use it* — Individual adoption and skill building. AI becomes part of the muscle memory of work.
-2. *Architect with it* — Design workflows and systems integration. Teams redesign how work gets done.
+2. *Architect with it* — Design workflows and systems. Teams redesign how work gets done.
 3. *Build it* — Create AI solutions for your specific business problems. The organization develops what it needs.
 
 Cloud was an infrastructure project. Mobile was a channel extension. AI is different. It touches every role, every workflow, every decision — and demands capacity at all three levels simultaneously.
