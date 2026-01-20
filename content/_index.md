@@ -347,7 +347,7 @@ You believe that AI should elevate people, not eliminate them. That capability s
 
 You know the AI ROI Deficit is a solvable problem — not through better models, but through better systems for people to operate.
 
-You see the ticking clock as an opportunity to get it right. A window to build what's needed. A chance to get this right before the divergence becomes irreversible.
+You see the ticking clock as an opportunity. A window to build what's needed. A chance to get this right before the divergence becomes irreversible.
 
 You commit your talents and resources to building the Human OS. A new category of organizational infrastructure. A new discipline of management science. A new way of thinking about what humans and machines can accomplish together.
 
