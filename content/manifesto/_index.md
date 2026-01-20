@@ -207,7 +207,7 @@ The choice is being made right now, in every organization, whether they realize 
 
 ---
 
-## The Human OS
+## The OS—Explained
 
 What's needed is a new operating system. Not for the machines. For the people.
 
