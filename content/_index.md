@@ -89,7 +89,7 @@ It's the gap between AI investment and AI returns. The quantifiable cost of runn
 
 The formula is simple:
 
-**Value = AI Capability × Human Readiness**
+<mark>**Value = AI Capability × Human Readiness**</mark>
 
 This isn't metaphor. It's observable. Organizations with 10x AI capability and near-zero human readiness produce less value than organizations with 2x capability and high human readiness. The multiplier dominates the equation.
 
