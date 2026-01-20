@@ -2,15 +2,11 @@
     <nav class="nav">
         <div class="nav-row">
             <div class="logo-block">
-                <div class="logo">
-                    {{- $label_text := (site.Params.label.text | default site.Title) }}
-                    {{- if site.Title }}
-                    <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
-                        {{- $label_text -}}
+                <div class="site-header-text">
+                    <a href="{{ "" | absLangURL }}" accesskey="h" title="Chris Perry (Alt + H)">
+                        <span class="site-name">Chris Perry</span> <span class="site-separator">//</span> <span class="site-tagline">The Human OS for AI. Explored.</span>
                     </a>
-                    {{- end }}
                 </div>
-                <div class="site-tagline">The Human OS for AI. Explored.</div>
             </div>
             <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
                 <span class="hamburger"></span>
