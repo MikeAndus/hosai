@@ -89,11 +89,24 @@ This isn't metaphor. It's observable. Organizations with 10x AI capability and n
 
 When human readiness is near zero, it doesn't matter how powerful the AI is. The multiplier kills the equation.
 
-This is what's happening at scale. Everywhere. Right now.
-
-Billions in capability. Near-zero in readiness. Predictable disappointment.
-
 The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one.
+
+---
+
+## The Evidence
+
+The math isn't theoretical. Procter & Gamble and Harvard Business School tested it.
+
+In a [2024 field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197), P&G put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
+
+- Individuals with AI matched the performance of two-person teams without AI
+- AI-assisted teams were 12% faster — but individuals with AI were 16% faster
+- Employees with AI reported 37% higher individual performance and 39% better team outcomes
+- AI-supported teams were three times more likely to produce top-10% quality solutions
+
+The pattern confirms the multiplier. AI capability without human readiness produced the weakest results. AI capability with human readiness outperformed teams that had neither.
+
+The gap isn't about the AI. It's about who's ready to use it.
 
 ---
 
@@ -109,7 +122,7 @@ The product manager who spent weeks on specs now tests ideas in days.
 
 The engineer who documented code now ships features.
 
-This isn't automation replacing work. It's amplification creating new categories of it. Every role becomes more strategic. Every person becomes more capable. Every hour yields more value than it did before.
+This isn't automation replacing work. It's amplification creating new categories of it.
 
 Realizing this potential requires capacity building at three levels:
 
@@ -124,8 +137,6 @@ Cloud was an infrastructure project. Mobile was a channel extension. AI is diffe
 ## The Architecture
 
 If human readiness is the multiplier, what does it actually require? An architecture — two layers that must work together.
-
-The relationship between AI capability and human readiness:
 
 <div style="display: flex; gap: 4rem; margin: 2rem 0;">
 <div>
@@ -153,7 +164,7 @@ The relationship between AI capability and human readiness:
 
 **Both layers must connect to create VALUE. Without the Human OS, the connection breaks.**
 
-AI capability without the Human OS idles. The Human OS without AI capability has nothing to operate. Both are required. The sequence matters: Human OS first, then capability. Not the reverse.
+The sequence matters: Human OS first, then capability. Not the reverse.
 
 ---
 
@@ -168,6 +179,26 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
 The forecasts I trust — synthesized from researchers, builders, and operators at the frontier — point to a window of roughly 24 months. Not before AI "takes over." Before the organizations that built human readiness pull irreversibly ahead of those that didn't.
+
+---
+
+## The Counterargument
+
+The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
+
+If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
+
+This objection deserves a direct answer.
+
+First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
+
+Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation don't just lose efficiency — they lose institutional memory, culture, and judgment. The senior engineer who knows why the system was built that way. The account manager who understands the client's unspoken concerns. The operator who can feel when something's wrong before the dashboard turns red. Automate around these people and you don't just lose headcount. You lose the organization's immune system.
+
+Third, the organizations building human readiness now are developing the judgment to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
+
+Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend the next 24 months learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
+
+The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
 
 ---
 
@@ -206,6 +237,10 @@ This is the **Human OS for AI**.
 You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Co-Pilot license that cost millions while employees use ChatGPT on their phones — because the Co-Pilot premise didn't match reality. 
 
 The Human OS is not training. Training is a feature. The Human OS is the system of work.
+
+What makes this different from Kotter, Rogers, or any change management framework? Those frameworks address adoption — they assume the technology works and the challenge is getting humans to accept it. Train people. Communicate the vision. Overcome resistance.
+
+The Human OS isn't about adoption. It's about capability. AI doesn't need change management. It needs a new operating layer — workflows, ownership, interfaces, rituals, incentives, governance — designed specifically for human-AI collaboration. No prior management thesis integrates AI capability and human systems into a single architecture. This is new territory.
 
 ---
 
