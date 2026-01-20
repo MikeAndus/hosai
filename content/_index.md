@@ -317,7 +317,7 @@ This is the diagnostic. Run it against your portfolio. The pattern will hold.
 
 ## The Prediction
 
-Within [24 months](/predictions/), organizations will diverge into two categories:
+Organizations will diverge into two categories:
 
 **Human OS Native** — organizations that built the six-component system, achieved genuine human-AI collaboration, and began compounding value.
 
