@@ -93,6 +93,32 @@ code, pre {
   padding-top: 2rem;
 }
 
+/* Manifesto title styling */
+.post-single .post-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.post-content > p:first-child em {
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.4;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .post-single .post-title {
+    font-size: 2.2rem;
+  }
+
+  .post-content > p:first-child em {
+    font-size: 1.1rem;
+  }
+}
+
 /* Mobile responsive header */
 @media (max-width: 768px) {
   .header .nav {
