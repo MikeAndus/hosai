@@ -155,7 +155,7 @@ If human readiness is the multiplier, what does it actually require? An architec
 
 **Both systems must connect to create VALUE. Without the Human OS, the connection breaks.**
 
-The sequence matters: Human OS first, then capability. Not the reverse.
+Capability without readiness is waste. Readiness without capability has nothing to multiply.
 
 ---
 
