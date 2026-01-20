@@ -195,6 +195,8 @@ This tempo mismatch creates fractures. Teams that surge ahead while leadership h
 
 The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly 24 months to build human readiness before competitive separation locks in.
 
+This points beyond exponential compute — it suggests radical implications as compute continues to scale.
+
 <figure style="margin: 2rem 0;">
 <img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
 <figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
