@@ -1,0 +1,66 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .label { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; fill: #1a1a1a; }
+    .label-sub { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; fill: #666; }
+    .center-text { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 16px; font-weight: 600; fill: #1a1a1a; }
+    .center-sub { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; fill: #666; }
+    .node { fill: #f8f7f4; stroke: #1a1a1a; stroke-width: 2; }
+    .node-green { fill: #f8f7f4; stroke: #2d5a3d; stroke-width: 2; }
+    .arrow { fill: none; stroke: #ccc; stroke-width: 2; }
+    .center-circle { fill: #f8f7f4; stroke: #1a1a1a; stroke-width: 2; }
+  </style>
+
+  <!-- Background -->
+  <rect width="600" height="600" fill="#f8f7f4"/>
+
+  <!-- Circular arrow path -->
+  <path class="arrow" d="M 300 80 A 220 220 0 0 1 490 195" marker-end="url(#arrowhead)"/>
+  <path class="arrow" d="M 510 235 A 220 220 0 0 1 510 365"/>
+  <path class="arrow" d="M 490 405 A 220 220 0 0 1 300 520"/>
+  <path class="arrow" d="M 260 520 A 220 220 0 0 1 90 405"/>
+  <path class="arrow" d="M 90 365 A 220 220 0 0 1 90 235"/>
+  <path class="arrow" d="M 110 195 A 220 220 0 0 1 260 80"/>
+
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ccc"/>
+    </marker>
+  </defs>
+
+  <!-- Center circle -->
+  <circle cx="300" cy="300" r="80" class="center-circle"/>
+  <text x="300" y="292" text-anchor="middle" class="center-text">Human OS</text>
+  <text x="300" y="312" text-anchor="middle" class="center-sub">for AI</text>
+
+  <!-- Node 1: Talent & Development (top) -->
+  <rect x="215" y="40" width="170" height="50" rx="4" class="node"/>
+  <text x="300" y="62" text-anchor="middle" class="label">Talent &</text>
+  <text x="300" y="78" text-anchor="middle" class="label">Development</text>
+
+  <!-- Node 2: Workflow Ownership (top right) -->
+  <rect x="440" y="155" width="140" height="50" rx="4" class="node"/>
+  <text x="510" y="177" text-anchor="middle" class="label">Workflow</text>
+  <text x="510" y="193" text-anchor="middle" class="label">Ownership</text>
+
+  <!-- Node 3: Expert Interfaces (bottom right) -->
+  <rect x="440" y="395" width="140" height="50" rx="4" class="node"/>
+  <text x="510" y="417" text-anchor="middle" class="label">Expert</text>
+  <text x="510" y="433" text-anchor="middle" class="label">Interfaces</text>
+
+  <!-- Node 4: Rituals & Cadence (bottom) -->
+  <rect x="215" y="510" width="170" height="50" rx="4" class="node"/>
+  <text x="300" y="532" text-anchor="middle" class="label">Rituals &</text>
+  <text x="300" y="548" text-anchor="middle" class="label">Cadence</text>
+
+  <!-- Node 5: Incentives & Identity (bottom left) -->
+  <rect x="20" y="395" width="140" height="50" rx="4" class="node"/>
+  <text x="90" y="417" text-anchor="middle" class="label">Incentives &</text>
+  <text x="90" y="433" text-anchor="middle" class="label">Identity</text>
+
+  <!-- Node 6: Expectations & Air Cover (top left) -->
+  <rect x="10" y="155" width="160" height="50" rx="4" class="node"/>
+  <text x="90" y="177" text-anchor="middle" class="label">Expectations &</text>
+  <text x="90" y="193" text-anchor="middle" class="label">Air Cover</text>
+
+</svg>

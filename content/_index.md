@@ -245,6 +245,8 @@ The Human OS isn't about adoption. It's about capability. AI doesn't need change
 
 A Human OS has six components. Each is necessary. None is sufficient alone. What follows aren't case studies. They're archetypes.
 
+![Human OS Flywheel](/images/human-os-flywheel.svg)
+
 **1. Talent & Development**
 
 The Human OS starts with people. Hiring, reskilling, and role redesign for human-AI collaboration. Without a talent strategy, the other five components have no foundation.
