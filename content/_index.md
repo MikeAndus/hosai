@@ -235,7 +235,7 @@ Every AI-integrated workflow needs a named owner with authority to build it. Not
 
 Without ownership, AI tools become everyone's job and no one's responsibility.
 
-*The Orphan Archetype:* A global retailer launches dozens of AI pilots across business units. None had a named owner with authority to evolve it. Eighteen months later, zero had scaled beyond the pilot team.
+*The Orphan Archetype:* A global retailer launches dozens of AI pilots across business units. None had a named owner with authority and budget to evolve it. Eighteen months later, zero had scaled beyond the pilot team.
 
 The first question for any organization: who owns your AI workflows? If the answer is unclear, you don't have a Human OS.
 
