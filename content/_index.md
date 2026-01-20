@@ -141,7 +141,7 @@ The strongest objection is obvious: what if AI gets good enough that human readi
 
 If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
 
-This objection deserves a direct answer.
+This objection deserves a direct response.
 
 First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
 
