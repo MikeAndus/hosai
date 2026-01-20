@@ -157,7 +157,7 @@ The counterargument assumes a discontinuity: AI leaps to full autonomy, humans b
 
 ## ⬡ Architecture
 
-If human readiness is the multiplier, what does it actually require?
+If human readiness is the multiplier, what does it require?
 
 An architecture — two systems that work together.
 
