@@ -183,15 +183,7 @@ Everything in this paper rests on a singular conviction: care for people.
 
 Not as resources to optimize. As humans.
 
-People who have fears about what AI means for their work, their expertise, their identity.
-
-People with questions no one is answering.
-
-People with curiosity they're not sure they're allowed to follow.
-
-People with habits upended.
-
-People with ways of seeing the world — and themselves — that this technology disrupts in ways we're only beginning to understand.
+People who fear what AI means for their work and identity. People with questions no one is answering. People with habits upended and curiosity they're afraid to follow.
 
 This isn't sentimentality. It's recognition. Before we talk about strategy, we have to acknowledge what's on people's minds.
 
