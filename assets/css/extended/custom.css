@@ -209,17 +209,20 @@ code, pre {
 /* Architecture table - minimal design */
 .architecture-table {
   width: 100%;
-  border-collapse: collapse;
-  margin: 2rem 0;
+  border-collapse: separate;
+  border-spacing: 2rem 0;
+  margin: 2.5rem 0;
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
   font-size: 0.95rem;
   background-color: #f8f7f4;
-  border-radius: 4px;
+  border-radius: 6px;
+  border: 1px solid #e0dfdc;
+  padding: 1rem;
 }
 
 .architecture-table th,
 .architecture-table td {
-  padding: 1rem 1.5rem;
+  padding: 0.875rem 1.5rem;
   text-align: left;
   width: 50%;
   border: none;
