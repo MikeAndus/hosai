@@ -25,7 +25,7 @@ It's a debatable claim. But test it against any stalled pilot, any evaporating p
 
 <mark>**The technology works. The human system to operate it doesn't exist.**</mark>
 
-The solution isn't more compute, models, or agents. It's the human capacity to use them.
+The solution isn't more GPUs, the latest models, or more powerful agents. It's the human capacity to use them.
 
 What's missing?
 
