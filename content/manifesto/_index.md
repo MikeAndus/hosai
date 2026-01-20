@@ -132,9 +132,31 @@ The gap isn't about the AI. It's about who's ready to use it.
 
 ---
 
+## ⇋ Counterargument
+
+The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
+
+If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
+
+This objection deserves a direct answer.
+
+First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
+
+Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation lose more than efficiency — they lose the people who know why the system was built that way, who read between the lines with clients, who sense when something's wrong before the dashboard turns red. Automate around them and you lose the organization's immune system.
+
+Third, the organizations building human readiness now are developing the judgment to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
+
+Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend the next 24 months learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
+
+The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
+
+---
+
 ## ⬡ Architecture
 
-If human readiness is the multiplier, what does it actually require? An architecture — two systems that must work together.
+If human readiness is the multiplier, what does it actually require?
+
+An architecture — two systems that work together.
 
 <table class="architecture-table">
   <thead>
@@ -175,26 +197,6 @@ The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators 
 <img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
 <figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
 </figure>
-
----
-
-## ⇋ Counterargument
-
-The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
-
-If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
-
-This objection deserves a direct answer.
-
-First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
-
-Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation lose more than efficiency — they lose the people who know why the system was built that way, who read between the lines with clients, who sense when something's wrong before the dashboard turns red. Automate around them and you lose the organization's immune system.
-
-Third, the organizations building human readiness now are developing the judgment to know when AI should and shouldn't act autonomously. They're building the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
-
-Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend the next 24 months learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
-
-The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
 
 ---
 
