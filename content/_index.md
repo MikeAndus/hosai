@@ -89,7 +89,7 @@ What they didn't invest in: the people who now have to use it.
 
 No workflows, ownership, rituals, or incentives. No guardrails. No measurement that proves value.
 
-Companies bought the engines. They didn't build capability to deploy them.
+Companies bought the engines. They didn't build capability to deploy and measure returns from them.
 
 And without an operating system, the engine just idles.
 
