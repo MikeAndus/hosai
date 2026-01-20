@@ -39,15 +39,11 @@ code, pre {
 }
 
 .header .nav {
-  max-width: calc(var(--main-width) + var(--gap) * 2);
+  max-width: var(--main-width);
   margin: 0 auto;
   padding: 0 var(--gap);
-}
-
-.header .nav {
   position: relative;
   display: block;
-  max-width: none;
   line-height: normal;
 }
 
