@@ -37,18 +37,18 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 
 *Structure of this paper:*
 
-<table style="border-collapse: collapse; width: auto; margin: 1rem 0;">
+<table class="architecture-table" style="width: auto;">
   <thead>
     <tr>
-      <th style="text-align: left; padding: 0.5rem 1rem 0.5rem 0; font-weight: bold; border-bottom: 1px solid #ccc;">Part</th>
-      <th style="text-align: left; padding: 0.5rem 0; font-weight: bold; border-bottom: 1px solid #ccc;">Sections</th>
+      <th>Part</th>
+      <th>Sections</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td style="padding: 0.5rem 1rem 0.5rem 0;">Problem</td><td style="padding: 0.5rem 0;"><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-roi-deficit">ROI Deficit</a></td></tr>
-    <tr><td style="padding: 0.5rem 1rem 0.5rem 0;">Solution</td><td style="padding: 0.5rem 0;"><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
-    <tr><td style="padding: 0.5rem 1rem 0.5rem 0;">Stakes</td><td style="padding: 0.5rem 0;"><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
-    <tr><td style="padding: 0.5rem 1rem 0.5rem 0;">Close</td><td style="padding: 0.5rem 0;"><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
+    <tr><td><strong>Problem:</strong></td><td><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-roi-deficit">ROI Deficit</a></td></tr>
+    <tr><td><strong>Solution:</strong></td><td><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
+    <tr><td><strong>Stakes:</strong></td><td><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
+    <tr><td><strong>Close:</strong></td><td><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
   </tbody>
 </table>
 
