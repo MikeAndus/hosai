@@ -223,6 +223,10 @@ The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators 
 <figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
 </figure>
 
+Delay has a price tag: talent attrition, decaying pilots, AI spend you can't defend, and competitors who don't wait.
+
+The question isn't whether to build a Human OS. It's whether you start now — or explain later why you didn't.
+
 ---
 
 ## ◆ Commitment
