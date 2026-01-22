@@ -95,26 +95,25 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ## ⊕ Scope
 
-If you're reading this from inside a business, you're probably asking: whose job is this?
+Who owns the Human OS?
 
-The obvious answer is HR. Talent, development, workforce design — that's their territory. And they're right at the center of it.
+The obvious answer: HR. This is workforce redesign. Talent strategy. Role transformation. People leaders understand capability gaps, resistance patterns, and the identity work that adoption requires.
 
-But AI is a silo buster. A win in one function doesn't stay contained. The workflow that transforms marketing reshapes how sales operate. The agent that accelerates finance changes what operations can expect. AI doesn't respect org charts.
+But AI is a silo buster. An advancement in one function applies to another. A prompt library built for legal works for compliance. A workflow redesign in finance spreads to operations. An interface breakthrough in customer service transforms sales. Plans that stay in one area die in one area.
 
-This means the Human OS can't be viewed through a single lens. It operates at four levels:
+Previous technology waves allowed functional silos. Cloud migration could live in IT. Digital marketing could live in marketing. AI doesn't work that way. The capability is horizontal. The opportunity is horizontal. The threat is horizontal.
 
-- **Personal** — how individuals build AI capability into their own work
-- **Team** — how groups collaborate with AI and each other
-- **Function** — how departments redesign workflows and roles
-- **Cross-function** — how the organization orchestrates AI value across boundaries
+HR sits at the center. Not at the top.
 
-What does this suggest?
+The Human OS requires distributed responsibility:
+- **Executive Leadership** — sponsorship, air cover, resource allocation, cross-functional coordination
+- **Functional Leads** — workflow ownership, domain expertise, use-case identification
+- **Business Unit Heads** — adoption targets, scaling decisions, local accountability
+- **People Leaders** — talent strategy, reskilling pathways, identity protection, change architecture
 
-HR must be reimagined — not as administrators of policy, but as architects of the new world of work. That's necessary. It's not sufficient.
+HR brings the framework. The ELT brings the mandate. Functional leads bring the context. Business units bring the execution.
 
-Building a Human OS requires executive teams who set expectations and provide air cover. Business leads who own outcomes. Functional teams who redesign how work actually gets done. Without that coalition, HR is designing blueprints no one will build.
-
-The Human OS is necessary wherever AI is being deployed. That means everywhere. And that means everyone.
+One architect. Many builders. Shared accountability.
 
 ---
 
