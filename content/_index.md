@@ -33,7 +33,7 @@ The solution isn't more GPUs, the latest models, or more powerful agents. It's t
 
 This paper names the problem, defines a working architecture, and takes a position: AI should elevate people, not eliminate them from org charts.
 
-The prediction: organizations that build a Human OS in the next [24 months](/predictions/) will pull irreversibly ahead of those that don't.
+The prediction: organizations that build a Human OS in the next [24 months](/borrowed-time/) will pull irreversibly ahead of those that don't.
 
 **This is a leadership crisis hiding in plain sight.**
 
@@ -48,7 +48,7 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
   </tbody>
 </table>
 
-<p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; font-style: italic;">Recommendation: Read in full (~15 minutes). Every section is hyperlinked above for quick reference. See <a href="/predictions/">Borrowed Time</a> for context on the urgency to act now.</p>
+<p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; font-style: italic;">Recommendation: Read in full (~15 minutes). Every section is hyperlinked above for quick reference. See <a href="/borrowed-time/">Borrowed Time</a> for context on the urgency to act now.</p>
 
 </div>
 

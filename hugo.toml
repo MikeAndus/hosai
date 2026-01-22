@@ -53,7 +53,7 @@ buildExpired = false
     weight = 0
   [[menu.main]]
     name = "Borrowed Time"
-    url = "/predictions/"
+    url = "/borrowed-time/"
     weight = 1
   [[menu.main]]
     name = "About"
