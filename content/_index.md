@@ -79,6 +79,10 @@ A different kind of investment is required: not more compute — more readiness 
 
 Only 25% of AI initiatives delivered expected returns over the past three years (IBM, 2025). Not because the technology failed — because organizations weren't ready.
 
+The pattern holds. 56% of CEOs report no revenue or cost benefit from AI — attributing the gap to skipped fundamentals like data quality, not weak technology. Rushed projects are backfiring (PwC, 2026).
+
+The hype is loud. The results are thin. What's missing isn't more AI — it's foundational work, not just rapid adoption, to achieve ROI.
+
 This is the **AI ROI Deficit**.
 
 It's the gap between AI investment and AI returns. The quantifiable cost of running powerful technology through unprepared organizations. The missing multiplier that explains why capability doesn't convert to value.
