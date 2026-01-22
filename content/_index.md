@@ -52,6 +52,8 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
   </tbody>
 </table>
 
+<p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem;">Read in full (~15 minutes). Every section is hyperlinked above for quick reference.</p>
+
 ---
 
 ## ◉ Signal
