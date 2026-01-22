@@ -48,7 +48,7 @@ buildExpired = false
 # Main navigation menu
 [menu]
   [[menu.main]]
-    name = "Home"
+    name = "Human OS"
     url = "/"
     weight = 0
   [[menu.main]]
