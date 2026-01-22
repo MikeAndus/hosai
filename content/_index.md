@@ -11,7 +11,7 @@ hideMeta: true
 layout: "single"
 ---
 
-<span class="subtitle">Human Readiness Determines Who Wins</span>
+<span class="subtitle">The Missing Multiplier</span>
 
 <span class="essay-date">January 2026</span>
 
@@ -92,6 +92,30 @@ This isn't metaphor. It's observable. Organizations with 10x AI capability and n
 When human readiness is near zero, it doesn't matter how powerful the AI is. The human multiplier kills the equation.
 
 The deficit isn't a bug in the system. It *is* the system — or rather, the absence of one.
+
+---
+
+## ⊕ Scope
+
+Who owns the Human OS?
+
+The obvious answer: HR. This is workforce redesign. Talent strategy. Role transformation. People leaders understand capability gaps, resistance patterns, and the identity work that adoption requires.
+
+But AI is a silo buster. An advancement in one function applies to another. A prompt library built for legal works for compliance. A workflow redesign in finance spreads to operations. An interface breakthrough in customer service transforms sales. Plans that stay in one area die in one area.
+
+Previous technology waves allowed functional silos. Cloud migration could live in IT. Digital marketing could live in marketing. AI doesn't work that way. The capability is horizontal. The opportunity is horizontal. The threat is horizontal.
+
+HR sits at the center. Not at the top.
+
+The Human OS requires distributed responsibility:
+- **Executive Leadership** — sponsorship, air cover, resource allocation, cross-functional coordination
+- **Functional Leads** — workflow ownership, domain expertise, use-case identification
+- **Business Unit Heads** — adoption targets, scaling decisions, local accountability
+- **People Leaders** — talent strategy, reskilling pathways, identity protection, change architecture
+
+HR brings the framework. The ELT brings the mandate. Functional leads bring the context. Business units bring the execution.
+
+One architect. Many builders. Shared accountability.
 
 ---
 
