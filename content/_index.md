@@ -33,12 +33,20 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 
 **Structure of this paper:**
 
-| Part | Sections |
-|------|----------|
-| **The Problem** | Thesis → Signal → Inversion → Deficit |
-| **The Solution** | Architecture → OS—Explained → Six Components → System Failure |
-| **The Stakes** | Scope → Potential → Evidence → Counterargument → Window → Prediction |
-| **The Close** | Commitment → Final Declaration → Summary → My Lens |
+<table class="architecture-table">
+  <thead>
+    <tr>
+      <th>Part</th>
+      <th>Sections</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>The Problem</td><td>Thesis → Signal → Inversion → Deficit</td></tr>
+    <tr><td>The Solution</td><td>Architecture → OS—Explained → Six Components → System Failure</td></tr>
+    <tr><td>The Stakes</td><td>Scope → Potential → Evidence → Counterargument → Window → Prediction</td></tr>
+    <tr><td>The Close</td><td>Commitment → Final Declaration → Summary → My Lens</td></tr>
+  </tbody>
+</table>
 
 *This puts "what it is" before "who owns it" and "why now."*
 
