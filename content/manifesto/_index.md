@@ -93,6 +93,31 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
+## ⊕ Scope
+
+If you're reading this from inside a business, you're probably asking: whose job is this?
+
+The obvious answer is HR. Talent, development, workforce design — that's their territory. And they're right at the center of it.
+
+But AI is a silo buster. A win in one function doesn't stay contained. The workflow that transforms marketing reshapes how sales operate. The agent that accelerates finance changes what operations can expect. AI doesn't respect org charts.
+
+This means the Human OS can't be viewed through a single lens. It operates at four levels:
+
+- **Personal** — how individuals build AI capability into their own work
+- **Team** — how groups collaborate with AI and each other
+- **Function** — how departments redesign workflows and roles
+- **Cross-function** — how the organization orchestrates AI value across boundaries
+
+What does this suggest?
+
+HR must be reimagined — not as administrators of policy, but as architects of the new world of work. That's necessary. It's not sufficient.
+
+Building a Human OS requires executive teams who set expectations and provide air cover. Business leads who own outcomes. Functional teams who redesign how work actually gets done. Without that coalition, HR is designing blueprints no one will build.
+
+The Human OS is necessary wherever AI is being deployed. That means everywhere. And that means everyone.
+
+---
+
 ## ↗ Potential
 
 When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
