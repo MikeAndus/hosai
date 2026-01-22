@@ -216,6 +216,12 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
+At Davos 2026, the people building these systems said the quiet part out loud. Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the potential displacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks an underlying crisis already in motion.
+
+Amodei doubled down on his earlier prediction: up to half of entry-level white-collar jobs could disappear within one to five years.
+
+This isn't speculation from outsiders. This is the view from two of the primary architects of AI.
+
 The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly 24 months to build human readiness before competitive separation locks in.
 
 <figure style="margin: 2rem 0;">
