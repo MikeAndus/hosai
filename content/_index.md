@@ -99,88 +99,6 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ---
 
-## ⊕ Scope
-
-Who owns the Human OS for AI?
-
-The obvious answer: HR. This is workforce redesign. Talent strategy. Role transformation. People leaders understand capability gaps, resistance patterns, and the identity work that adoption requires.
-
-But AI is a silo buster. An advancement in one function applies to another. A prompt library built for legal works for compliance. A workflow redesign in finance spreads to operations. An interface breakthrough in customer service transforms sales. Plans that stay in one area die in one area.
-
-Previous technology waves allowed functional silos. Cloud migration could live in IT. Digital marketing could live in marketing. AI doesn't work that way. The capability is horizontal. The opportunity is horizontal. The threat is horizontal.
-
-HR sits at the center. Not at the top.
-
-The Human OS requires distributed responsibility:
-- **Executive Leadership** — sponsorship, air cover, resource allocation, cross-functional coordination
-- **Functional Leads** — workflow ownership, domain expertise, use-case identification
-- **Business Unit Heads** — adoption targets, scaling decisions, local accountability
-- **People Leaders** — talent strategy, reskilling pathways, identity protection, change architecture
-
-HR brings the framework. The ELT brings the mandate. Functional leads bring the context. Business units bring the execution.
-
-One architect. Many builders. Shared accountability.
-
-Building the Human OS is in scope for all leaders accountable to turn AI spend into value.
-
----
-
-## ↗ Potential
-
-When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
-
-The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means. The operations lead who fought spreadsheets now sees patterns across entire supply chains. The product manager who spent weeks on specs now tests ideas in days.
-
-This isn't automation replacing work. It's amplification creating new categories of it.
-
-Realizing this potential requires capacity building at three levels:
-
-1. *Use it* — Individual adoption and skill building. AI becomes part of the muscle memory of work.
-2. *Architect with it* — Design workflows and systems. Teams redesign how work gets done.
-3. *Build it* — Create AI solutions for your specific business problems. The organization develops what it needs.
-
-Cloud was an infrastructure project. Mobile was a channel extension. AI is different. It touches every role, every workflow, every decision — and demands capacity at all three levels simultaneously.
-
----
-
-## ▣ Evidence
-
-Research is beginning to quantify what practitioners already know: when human readiness matches AI capability, value multiplies.
-
-The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197) by Procter & Gamble and Harvard Business School. They put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
-
-- Individuals with AI matched the performance of two-person teams without AI
-- AI-assisted teams were 12% faster — but individuals with AI were 16% faster
-- Employees with AI reported 37% higher individual performance and 39% better team outcomes
-- AI-supported teams were three times more likely to produce top-10% quality solutions
-- People using AI reported higher positive emotions (excitement, energy, enthusiasm) and lower negative emotions (anxiety, frustration)
-
-The pattern confirms the multiplier.
-
-The gap isn't about the AI. It's about who's best ready to use it.
-
----
-
-## ⇋ Counterargument
-
-The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
-
-If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
-
-This objection deserves a direct response.
-
-First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
-
-Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation lose more than efficiency — they lose the people who know why the system was built that way, who read between the lines with customers, who sense when something's wrong before the dashboard turns red. Automate around them and you lose the organization's immune system.
-
-Third, the organizations building human readiness develop the judgement to know when AI should and shouldn't act autonomously. They build the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
-
-Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend this window learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
-
-The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
-
----
-
 ## ⬡ Architecture
 
 If human readiness is the multiplier, what does it require?
@@ -210,63 +128,6 @@ AI capability without human readiness is waste. Human readiness without AI capab
 
 ---
 
-## ⧖ Window
-
-The window to build a synchronous system is closing faster than most leaders realize.
-
-Every month, the capability gap widens. AI systems compound — each output becomes feedback, each update makes the next one smarter. Inside the machine, speed builds on itself.
-
-Organizations don't compound. They deliberate. They align. They wait for consensus. They operate on human time while the machines operate on algorithmic time.
-
-This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
-
-The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly two years to build human readiness before competitive separation locks in. These are timelines from the people building the systems.
-
-At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total replacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks a crisis already in motion.
-
-<figure style="margin: 2rem 0;">
-<img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
-<figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
-</figure>
-
-**The cost of delay is measurable:**
-
-- Talent attrition — your best people leave for organizations that let them move
-- Pilot decay — gains evaporate without systems to sustain them
-- Indefensible spend — CFOs asking where the AI investment went
-- Credibility erosion — boards and markets losing patience
-- Stock decline — the gap between AI promise and AI delivery becomes visible
-
-Every quarter you wait, the deficit compounds.
-
-**There is no catching up later. The divergence is permanent. Build now or fall behind forever.**
-
----
-
-## ◆ Commitment
-
-Everything here rests on a singular conviction: care for people.
-
-Not as resources to optimize. As humans.
-
-People who fear what AI means for their work and identity. People with questions no one is answering. People with habits upended and curiosity they're afraid to follow.
-
-<mark>**We have to respect what's on people's minds.**</mark>
-
-The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
-
-The organizations that pull ahead won't have the most sophisticated models. Models commoditize. They'll have figured out how to make humans and AI genuinely better together.
-
-This requires a commitment: <u>human agency over human automation</u>.
-
-Humans directing AI, not displaced by it. Expertise amplified, not eliminated.
-
-Automation without agency creates fragility — systems that work until they don't, with no one who understands why. Agency with automation creates resilience — people who understand the tools they wield, organizations that adapt because their people can think with them.
-
-The choice is being made right now, in every organization, whether they realize it or not.
-
----
-
 ## ⌘ OS—Explained
 
 What's needed is a new operating system. Not for the machines. For the people.
@@ -275,7 +136,7 @@ The infrastructure that sits between AI capability and organizational value — 
 
 This is the **Human OS for AI**.
 
-You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Copilot license that cost millions while employees use ChatGPT on their phones — because the Copilot premise didn't match reality. 
+You know when it's missing. It's the analyst who built a brilliant workflow on her laptop but can't get anyone else to use it. It's the pilot that proved 10x productivity but died when the champion changed roles. It's the Copilot license that cost millions while employees use ChatGPT on their phones — because the Copilot premise didn't match reality.
 
 <mark>**The Human OS isn't training. The Human OS is the system of work.**</mark>
 
@@ -411,6 +272,121 @@ This is a system. It must be designed and built as one.
 
 ---
 
+## ⊕ Scope
+
+Who owns the Human OS for AI?
+
+The obvious answer: HR. This is workforce redesign. Talent strategy. Role transformation. People leaders understand capability gaps, resistance patterns, and the identity work that adoption requires.
+
+But AI is a silo buster. An advancement in one function applies to another. A prompt library built for legal works for compliance. A workflow redesign in finance spreads to operations. An interface breakthrough in customer service transforms sales. Plans that stay in one area die in one area.
+
+Previous technology waves allowed functional silos. Cloud migration could live in IT. Digital marketing could live in marketing. AI doesn't work that way. The capability is horizontal. The opportunity is horizontal. The threat is horizontal.
+
+HR sits at the center. Not at the top.
+
+The Human OS requires distributed responsibility:
+- **Executive Leadership** — sponsorship, air cover, resource allocation, cross-functional coordination
+- **Functional Leads** — workflow ownership, domain expertise, use-case identification
+- **Business Unit Heads** — adoption targets, scaling decisions, local accountability
+- **People Leaders** — talent strategy, reskilling pathways, identity protection, change architecture
+
+HR brings the framework. The ELT brings the mandate. Functional leads bring the context. Business units bring the execution.
+
+One architect. Many builders. Shared accountability.
+
+Building the Human OS is in scope for all leaders accountable to turn AI spend into value.
+
+---
+
+## ↗ Potential
+
+When human readiness matches AI capability, the math changes. Everybody can make a difference with AI in their hands.
+
+The analyst who spent three weeks on market research now spends three days — and invests the difference thinking about what the data means. The operations lead who fought spreadsheets now sees patterns across entire supply chains. The product manager who spent weeks on specs now tests ideas in days.
+
+This isn't automation replacing work. It's amplification creating new categories of it.
+
+Realizing this potential requires capacity building at three levels:
+
+1. *Use it* — Individual adoption and skill building. AI becomes part of the muscle memory of work.
+2. *Architect with it* — Design workflows and systems. Teams redesign how work gets done.
+3. *Build it* — Create AI solutions for your specific business problems. The organization develops what it needs.
+
+Cloud was an infrastructure project. Mobile was a channel extension. AI is different. It touches every role, every workflow, every decision — and demands capacity at all three levels simultaneously.
+
+---
+
+## ▣ Evidence
+
+Research is beginning to quantify what practitioners already know: when human readiness matches AI capability, value multiplies.
+
+The most rigorous evidence comes from a [field experiment](https://www.hbs.edu/faculty/Pages/item.aspx?num=67197) by Procter & Gamble and Harvard Business School. They put 776 employees through a live product development challenge. Some worked alone, some in pairs, some with AI, some without. The results:
+
+- Individuals with AI matched the performance of two-person teams without AI
+- AI-assisted teams were 12% faster — but individuals with AI were 16% faster
+- Employees with AI reported 37% higher individual performance and 39% better team outcomes
+- AI-supported teams were three times more likely to produce top-10% quality solutions
+- People using AI reported higher positive emotions (excitement, energy, enthusiasm) and lower negative emotions (anxiety, frustration)
+
+The pattern confirms the multiplier.
+
+The gap isn't about the AI. It's about who's best ready to use it.
+
+---
+
+## ⇋ Counterargument
+
+The strongest objection is obvious: what if AI gets good enough that human readiness stops mattering?
+
+If models become sufficiently capable — reasoning, planning, executing without human direction — then the Human OS becomes irrelevant. The bottleneck vanishes. Organizations that waited would catch up instantly by deploying superior AI.
+
+This objection deserves a direct response.
+
+First, capability without integration is still waste. Even if AI can do the work, someone has to know what work to point it at, how to evaluate the output, and when to override the machine. That's human readiness. It doesn't disappear — it shifts.
+
+Second, the objection ignores what gets destroyed along the way. Organizations that bypass human readiness in favor of pure automation lose more than efficiency — they lose the people who know why the system was built that way, who read between the lines with customers, who sense when something's wrong before the dashboard turns red. Automate around them and you lose the organization's immune system.
+
+Third, the organizations building human readiness develop the judgement to know when AI should and shouldn't act autonomously. They build the muscle to adapt as capability changes. Those without a Human OS won't suddenly develop that judgment when better models arrive.
+
+Fourth, the window isn't about permanent advantage — it's about compounding. Organizations that spend this window learning how to integrate AI with human work will compound that learning. Those that wait will start from zero.
+
+The counterargument assumes a discontinuity: AI leaps to full autonomy, humans become irrelevant. The more likely path is continuous improvement, where humans and AI co-evolve. The Human OS is built for that path.
+
+---
+
+## ⧖ Window
+
+The window to build a synchronous system is closing faster than most leaders realize.
+
+Every month, the capability gap widens. AI systems compound — each output becomes feedback, each update makes the next one smarter. Inside the machine, speed builds on itself.
+
+Organizations don't compound. They deliberate. They align. They wait for consensus. They operate on human time while the machines operate on algorithmic time.
+
+This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
+
+The [AI 2027](https://ai-2027.com/) scenario — from researchers and operators at the frontier — points to roughly two years to build human readiness before competitive separation locks in. These are timelines from the people building the systems.
+
+At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total replacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks a crisis already in motion.
+
+<figure style="margin: 2rem 0;">
+<img src="/images/ai-2027-timeline.png" alt="AI 2027 Timeline" style="width: 100%;">
+<figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
+</figure>
+
+**The cost of delay is measurable:**
+
+- Talent attrition — your best people leave for organizations that let them move
+- Pilot decay — gains evaporate without systems to sustain them
+- Indefensible spend — CFOs asking where the AI investment went
+- Credibility erosion — boards and markets losing patience
+- Stock decline — the gap between AI promise and AI delivery becomes visible
+
+Every quarter you wait, the deficit compounds.
+
+**There is no catching up later. The divergence is permanent. Build now or fall behind forever.**
+
+---
+
 ## ◎ Prediction
 
 The intelligence is compounding. It's available to everyone. The gap isn't access — it's absorption.
@@ -435,6 +411,30 @@ Two categories are emerging:
 </table>
 
 These outcomes are measurable. Track them.
+
+---
+
+## ◆ Commitment
+
+Everything here rests on a singular conviction: care for people.
+
+Not as resources to optimize. As humans.
+
+People who fear what AI means for their work and identity. People with questions no one is answering. People with habits upended and curiosity they're afraid to follow.
+
+<mark>**We have to respect what's on people's minds.**</mark>
+
+The disorientation is real. The anxiety is rational. The sense that the ground is shifting — that's not resistance to change. That's an honest read of the situation.
+
+The organizations that pull ahead won't have the most sophisticated models. Models commoditize. They'll have figured out how to make humans and AI genuinely better together.
+
+This requires a commitment: <u>human agency over human automation</u>.
+
+Humans directing AI, not displaced by it. Expertise amplified, not eliminated.
+
+Automation without agency creates fragility — systems that work until they don't, with no one who understands why. Agency with automation creates resilience — people who understand the tools they wield, organizations that adapt because their people can think with them.
+
+The choice is being made right now, in every organization, whether they realize it or not.
 
 ---
 
