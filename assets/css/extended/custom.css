@@ -174,7 +174,8 @@ code, pre {
 .header .nav #menu.open,
 .nav #menu.open,
 #menu.open {
-  display: block !important;
+  display: flex !important;
+  flex-direction: column;
 }
 
 #menu li {
