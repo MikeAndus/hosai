@@ -42,7 +42,7 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
   </thead>
   <tbody>
     <tr><td>Problem</td><td>Signal → Inversion → Deficit</td></tr>
-    <tr><td>Solution</td><td>Architecture → OS—Explained → Six Components → System Failure</td></tr>
+    <tr><td>Solution</td><td>Architecture → OS—Explained → Six Components → Systemic Risk</td></tr>
     <tr><td>Stakes</td><td>Scope → Potential → Evidence → Counterargument → Window → Prediction</td></tr>
     <tr><td>Close</td><td>Commitment → Final Declaration → Summary → My Lens</td></tr>
   </tbody>
@@ -264,7 +264,7 @@ If you can't measure the value, you can't defend the investment. If you can't go
 
 ---
 
-## ⚠ System Failure
+## ⚠ Systemic Risk
 
 The flywheel slows without all six in motion. Here's how risk re-enters the picture:
 
