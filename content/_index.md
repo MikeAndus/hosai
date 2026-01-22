@@ -239,7 +239,7 @@ At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), Anthropic CEO Dari
 
 Every quarter you wait, the deficit compounds.
 
-**The choice is binary: build the Human OS now, or explain later why you didn't.**
+**There is no catching up later. The divergence is permanent. Build now or fall behind forever.**
 
 ---
 
