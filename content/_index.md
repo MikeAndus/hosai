@@ -66,7 +66,7 @@ And still, the returns aren't there.
 
 Pilots that don't scale. Productivity gains that evaporate. Tools people avoid. ROI never materializes.
 
-**This isn't a technology problem. This is a human problem.**
+<mark style="background-color: #fff3cd; padding: 0.2rem 0.4rem;"><strong>This isn't a technology problem. This is a human problem.</strong></mark>
 
 Few are treating it like one.
 
