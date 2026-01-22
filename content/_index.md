@@ -17,6 +17,8 @@ layout: "single"
 
 ---
 
+<div style="background-color: #f5f0e6; padding: 1.5rem 2rem; margin: 1rem 0 2rem 0; border-radius: 4px;">
+
 ## ◈ Thesis
 
 Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it.
@@ -53,6 +55,8 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 </table>
 
 <p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; font-style: italic;">Read in full (~15 minutes). Every section is hyperlinked above for quick reference.</p>
+
+</div>
 
 ---
 
