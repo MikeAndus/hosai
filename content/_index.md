@@ -37,18 +37,18 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 
 *Structure of this paper:*
 
-<table class="architecture-table">
+<table class="architecture-table" style="width: auto;">
   <thead>
     <tr>
-      <th style="width: 80px;">Part</th>
-      <th>Sections</th>
+      <th style="padding-right: 1rem;">Part</th>
+      <th style="text-align: left;">Sections</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>Problem</td><td><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-deficit">Deficit</a></td></tr>
-    <tr><td>Solution</td><td><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
-    <tr><td>Stakes</td><td><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
-    <tr><td>Close</td><td><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
+    <tr><td>Problem</td><td style="text-align: left;"><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-deficit">Deficit</a></td></tr>
+    <tr><td>Solution</td><td style="text-align: left;"><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
+    <tr><td>Stakes</td><td style="text-align: left;"><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
+    <tr><td>Close</td><td style="text-align: left;"><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
   </tbody>
 </table>
 
