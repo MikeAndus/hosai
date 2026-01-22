@@ -36,7 +36,7 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 <table class="architecture-table">
   <thead>
     <tr>
-      <th>Part</th>
+      <th style="width: 80px;">Part</th>
       <th>Sections</th>
     </tr>
   </thead>
