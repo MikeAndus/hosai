@@ -121,6 +121,8 @@ HR brings the framework. The ELT brings the mandate. Functional leads bring the 
 
 One architect. Many builders. Shared accountability.
 
+Building the Human OS is in scope for all leaders accountable to turn AI spend into value.
+
 ---
 
 ## ↗ Potential
