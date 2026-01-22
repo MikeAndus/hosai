@@ -50,15 +50,15 @@ buildExpired = false
   [[menu.main]]
     name = "Human OS"
     url = "/"
-    weight = 0
+    weight = 1
   [[menu.main]]
     name = "Borrowed Time"
     url = "/borrowed-time/"
-    weight = 1
+    weight = 2
   [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 2
+    weight = 3
 
 # Output formats
 [outputs]
