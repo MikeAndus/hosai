@@ -48,7 +48,7 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
   </tbody>
 </table>
 
-<p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; font-style: italic;">Read in full (~15 minutes). Every section is hyperlinked above for quick reference. See <a href="/predictions/">Borrowed Time</a> for context on the urgency to act now.</p>
+<p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; font-style: italic;">Recommendation: Read in full (~15 minutes). Every section is hyperlinked above for quick reference. See <a href="/predictions/">Borrowed Time</a> for context on the urgency to act now.</p>
 
 </div>
 
