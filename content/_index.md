@@ -39,18 +39,12 @@ The prediction: organizations that build a Human OS in the next [24 months](/pre
 
 *Structure of this paper:*
 
-<table class="architecture-table" style="width: auto;">
-  <thead>
-    <tr>
-      <th>Part</th>
-      <th>Sections</th>
-    </tr>
-  </thead>
+<table style="width: auto; border-collapse: collapse; font-family: 'SF Mono', Consolas, monospace; font-size: 0.9rem;">
   <tbody>
-    <tr><td><strong>Problem:</strong></td><td><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-roi-deficit">ROI Deficit</a></td></tr>
-    <tr><td><strong>Solution:</strong></td><td><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
-    <tr><td><strong>Stakes:</strong></td><td><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
-    <tr><td><strong>Close:</strong></td><td><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
+    <tr><td style="padding: 0.4rem 0.75rem 0.4rem 0; vertical-align: top;"><strong>Problem:</strong></td><td style="padding: 0.4rem 0;"><a href="#-signal">Signal</a> → <a href="#-inversion">Inversion</a> → <a href="#-roi-deficit">ROI Deficit</a></td></tr>
+    <tr><td style="padding: 0.4rem 0.75rem 0.4rem 0; vertical-align: top;"><strong>Solution:</strong></td><td style="padding: 0.4rem 0;"><a href="#-architecture">Architecture</a> → <a href="#-osexplained">OS—Explained</a> → <a href="#-six-components">Six Components</a> → <a href="#-systemic-risk">Systemic Risk</a></td></tr>
+    <tr><td style="padding: 0.4rem 0.75rem 0.4rem 0; vertical-align: top;"><strong>Stakes:</strong></td><td style="padding: 0.4rem 0;"><a href="#-scope">Scope</a> → <a href="#-potential">Potential</a> → <a href="#-evidence">Evidence</a> → <a href="#-counterargument">Counterargument</a> → <a href="#-window">Window</a> → <a href="#-prediction">Prediction</a></td></tr>
+    <tr><td style="padding: 0.4rem 0.75rem 0.4rem 0; vertical-align: top;"><strong>Close:</strong></td><td style="padding: 0.4rem 0;"><a href="#-commitment">Commitment</a> → <a href="#-a-final-declaration">Final Declaration</a> → <a href="#-in-summary">Summary</a> → <a href="#-my-lens">My Lens</a></td></tr>
   </tbody>
 </table>
 
