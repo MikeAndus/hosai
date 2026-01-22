@@ -74,7 +74,7 @@ Few are treating it like one.
 
 ## ⟲ Inversion
 
-I've helped organizations navigate every big technology transition of the digital era — web, social, mobile, cloud. This one is different.
+Our team has helped organizations navigate every big technology transition of the digital era — web, social, mobile, cloud. This one is different.
 
 Not because AI is more powerful. It is. Not because it moves faster. It does. But because for the first time, the bottleneck isn't technical capacity.
 
