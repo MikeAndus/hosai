@@ -31,6 +31,17 @@ This paper names the problem, defines a working architecture, and takes a positi
 
 The prediction: organizations that build a Human OS in the next [24 months](/predictions/) will pull irreversibly ahead of those that don't.
 
+**Structure of this paper:**
+
+| Part | Sections |
+|------|----------|
+| **The Problem** | Thesis → Signal → Inversion → Deficit |
+| **The Solution** | Architecture → OS—Explained → Six Components → System Failure |
+| **The Stakes** | Scope → Potential → Evidence → Counterargument → Window → Prediction |
+| **The Close** | Commitment → Final Declaration → Summary → My Lens |
+
+*This puts "what it is" before "who owns it" and "why now."*
+
 ---
 
 ## ◉ Signal
