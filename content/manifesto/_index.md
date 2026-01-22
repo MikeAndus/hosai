@@ -9,7 +9,7 @@ ShowAuthor: false
 ShowDate: false
 ---
 
-<span class="subtitle">Human Readiness Determines Who Wins</span>
+<span class="subtitle">The Missing Multiplier</span>
 
 <span class="essay-date">January 2026</span>
 
@@ -67,7 +67,7 @@ AI inverts this. The capability arrives fully formed — models that reason, gen
 
 The question is *can our people use it?*
 
-The bottleneck is human. Can we reskill, redesign work, realign incentives? Different investment is required: not more compute — more readiness.
+The bottleneck is human. Can we reskill, redesign work, realign incentives? A different kind of investment is required: not more compute — more readiness.
 
 And the answer, in most organizations, is no. Not because they haven't invested. Not because they haven't trained. Not because they haven't piloted. But because they haven't built the human systems that make it all work.
 
