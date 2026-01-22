@@ -229,6 +229,18 @@ This curve points beyond exponential compute — it suggests radical implication
 <figcaption style="font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.8rem; color: #666; margin-top: 0.5rem;">Source: <a href="https://ai-2027.com/" style="color: #666;">AI 2027</a> — A scenario by Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean projecting AI capability growth through 2027.</figcaption>
 </figure>
 
+**The cost of delay is measurable:**
+
+- Talent attrition — your best people leave for organizations that let them move
+- Pilot decay — gains evaporate without systems to sustain them
+- Indefensible spend — CFOs asking where the AI investment went
+- Credibility erosion — boards and markets losing patience
+- Stock decline — the gap between AI promise and AI delivery becomes visible
+
+Every quarter you wait, the deficit compounds.
+
+**The choice is binary: build the Human OS now, or explain later why you didn't.**
+
 ---
 
 ## ◆ Commitment
