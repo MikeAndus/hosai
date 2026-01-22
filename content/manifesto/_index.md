@@ -95,7 +95,7 @@ The deficit isn't a bug in the system. It *is* the system — or rather, the abs
 
 ## ⊕ Scope
 
-Who owns the Human OS?
+Who owns the Human OS for AI?
 
 The obvious answer: HR. This is workforce redesign. Talent strategy. Role transformation. People leaders understand capability gaps, resistance patterns, and the identity work that adoption requires.
 
