@@ -1,9 +1,7 @@
 ---
 title: "About"
 date: 2026-01-18
-ShowReadingTime: false
-ShowDate: false
-ShowAuthor: false
+hidemeta: true
 ---
 
 ## Who I Am
