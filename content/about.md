@@ -1,7 +1,7 @@
 ---
 title: "About"
 date: 2026-01-18
-hidemeta: true
+hideMeta: true
 ---
 
 ## Who I Am
