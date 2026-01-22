@@ -216,7 +216,7 @@ Organizations don't compound. They deliberate. They align. They wait for consens
 
 This tempo mismatch creates fractures. Teams that surge ahead while leadership hesitates. Leaders with vision but organizations without capacity. Talent that leaves for places where they're allowed to move.
 
-At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), the people building these systems said the quiet part out loud. Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the potential displacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks an underlying crisis already in motion.
+At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), the people building these systems said the quiet part out loud. Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total replacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks an underlying crisis already in motion.
 
 Amodei doubled down on his earlier prediction: up to half of entry-level white-collar jobs could disappear within one to five years.
 
