@@ -2,6 +2,7 @@ baseURL = 'https://humanreadiness.org/'
 languageCode = 'en-us'
 title = 'Chris Perry'
 theme = 'PaperMod'
+googleAnalytics = 'G-MJF518B1N1'
 
 # Build settings
 enableRobotsTXT = true
