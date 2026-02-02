@@ -1,9 +1,9 @@
-/* Fonts loaded via extend_head.html: Syne (headings) + Source Serif Pro (body) */
+/* Fonts loaded via extend_head.html: Playfair Display (headlines) + Source Serif Pro (body) + Syne (nav) */
 
 :root {
   /* Override PaperMod font variables */
-  --font-family: 'Source Serif Pro', Georgia, serif;
-  --heading-font: 'Syne', sans-serif;
+  --font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+  --heading-font: 'Playfair Display', Georgia, serif;
   --cream: #FAF5EA;
   --violet: #1A064B;
   --periwinkle: #DCD6F7;
@@ -34,14 +34,15 @@ body {
   color: var(--violet);
 }
 
-/* Headings - override PaperMod */
+/* Headings - editorial serif */
 h1, h2, h3, h4, h5, h6,
 .post-title,
 .post-single .post-title,
 article .post-title {
-  font-family: 'Syne', sans-serif !important;
+  font-family: 'Playfair Display', Georgia, serif !important;
   font-weight: 700;
   color: var(--violet);
+  letter-spacing: -0.02em;
 }
 
 .post-content {
@@ -291,29 +292,31 @@ code, pre {
 
 /* ===== ESSAY STYLING ===== */
 
-/* Essay title - override PaperMod with high specificity */
+/* Essay title - editorial serif */
 .post-single .post-title,
 .post-single h1.post-title,
 article.post-single .post-title,
 .main .post-single .post-title {
-  font-family: 'Syne', sans-serif !important;
-  font-size: 3rem;
-  font-weight: 800 !important;
-  line-height: 1.1;
-  margin-bottom: 0.25rem;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 3.25rem;
+  font-weight: 700 !important;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.5rem;
   color: var(--violet);
 }
 
-/* Subtitle styling */
+/* Subtitle styling - editorial italic */
 .subtitle {
-  font-family: 'Syne', sans-serif;
-  font-size: 1.4rem;
-  font-weight: 500;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  font-style: italic;
   display: block;
-  margin-top: -0.25rem;
-  margin-bottom: 0.25rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
   color: var(--violet);
-  opacity: 0.85;
+  opacity: 0.8;
 }
 
 /* Date */
@@ -328,19 +331,20 @@ article.post-single .post-title,
   margin-bottom: 1.5rem;
 }
 
-/* Section headers */
+/* Section headers - editorial serif */
 .post-content h2 {
-  font-family: 'Syne', sans-serif;
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-top: 3rem;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 2.75rem;
   margin-bottom: 1rem;
   color: var(--violet);
 }
 
 .post-content h3 {
-  font-family: 'Syne', sans-serif;
-  font-size: 1.2rem;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 1.25rem;
   font-weight: 600;
   margin-top: 2rem;
   margin-bottom: 0.75rem;

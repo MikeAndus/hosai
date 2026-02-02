@@ -1,7 +1,62 @@
-<!-- Google Fonts: Syne + Source Serif Pro -->
+<!-- Google Fonts: Syne (nav only) + Playfair Display (headlines) + Source Serif Pro (body) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Force font overrides - nuclear option to beat PaperMod -->
+<style>
+  /* Body text */
+  body,
+  .post-content,
+  .post-content p,
+  article p {
+    font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif !important;
+    font-size: 18px !important;
+    line-height: 1.8 !important;
+    font-weight: 400 !important;
+  }
+
+  /* Headlines - editorial serif */
+  h1, h2, h3, h4, h5, h6,
+  .post-title,
+  .post-single .post-title,
+  article h1,
+  article h2,
+  article h3,
+  .post-content h2,
+  .post-content h3 {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  /* Main essay title */
+  .post-single .post-title,
+  article.post-single h1.post-title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 3rem !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  /* Section headers in essay */
+  .post-content h2 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.6rem !important;
+    font-weight: 600 !important;
+    margin-top: 2.5rem !important;
+  }
+
+  /* Keep Syne for nav/UI only */
+  .site-title,
+  .site-title a,
+  .menu-inline a,
+  .menu-dropdown a,
+  nav a {
+    font-family: 'Syne', sans-serif !important;
+  }
+</style>
 
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c856a0518e764ca6a48dda731f7bf372"}'></script>
