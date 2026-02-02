@@ -1,19 +1,42 @@
-/* Source Serif Pro - Clean serif font */
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+/* Fonts: Syne (headings) + Archivo (body) */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Archivo:wght@400;500;600&display=swap');
 
 :root {
-  --font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+  --cream: #FAF5EA;
+  --violet: #1A064B;
+  --periwinkle: #DCD6F7;
+  --cinerous: #AA988F;
+  --content-bg: #f8f7f4;
+}
+
+/* Base styles */
+html {
+  background-color: var(--cream);
 }
 
 body {
-  font-family: var(--font-family);
+  font-family: 'Archivo', sans-serif;
   font-size: 18px;
   line-height: 1.7;
+  color: var(--violet);
+  background-color: var(--cream);
+  background-image:
+    linear-gradient(to right, rgba(220, 214, 247, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 214, 247, 0.2) 1px, transparent 1px);
+  background-size: 60px 60px;
 }
 
+/* Selection highlight */
+::selection {
+  background-color: var(--periwinkle);
+  color: var(--violet);
+}
+
+/* Headings */
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-family);
-  font-weight: 600;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  color: var(--violet);
 }
 
 .post-content {
@@ -21,9 +44,18 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.75;
 }
 
-/* Slightly larger line height for readability */
 p {
   margin-bottom: 1.25em;
+}
+
+/* Links */
+a {
+  color: var(--violet);
+}
+
+a:hover {
+  color: var(--violet);
+  opacity: 0.8;
 }
 
 /* Code blocks stay monospace */
@@ -31,11 +63,12 @@ code, pre {
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
 }
 
-/* Header */
+/* ===== HEADER ===== */
 .header {
-  padding: 20px 0;
+  padding: 2rem 0 1.5rem 0;
   margin-bottom: 1rem;
-  border-bottom: none;
+  border-bottom: 1px solid var(--periwinkle);
+  background-color: var(--cream);
 }
 
 .header .nav {
@@ -47,60 +80,44 @@ code, pre {
   line-height: normal;
 }
 
-.logo-block {
-  padding: 0;
-  margin: 0;
-}
-
 .nav-row {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .logo-block {
   flex-shrink: 0;
-}
-
-.header .logo {
-  margin: 0;
   padding: 0;
-}
-
-.header .logo a {
   margin: 0;
-  padding: 0;
-  font-size: 1.5rem;
-  font-weight: 600;
 }
 
-/* Site header text */
-.site-header-text {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 15px;
-  line-height: 1.4;
-  background-color: #1a1a1a;
-  padding: 0.6em 1em;
-  display: inline-block;
+/* Site title */
+.site-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--violet);
+  margin: 0;
+  line-height: 1.3;
 }
 
-.site-header-text a {
+.site-title a {
   text-decoration: none;
-  color: #fff;
+  color: var(--violet);
 }
 
-.site-name {
-  font-weight: 400;
+.site-title a:hover {
+  opacity: 1;
 }
 
-.site-separator {
+.site-byline {
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.9rem;
   font-weight: 400;
-  margin: 0 0.3em;
-  color: #888;
-}
-
-.site-tagline {
-  font-weight: 400;
+  color: var(--cinerous);
+  margin-top: 0.15rem;
 }
 
 /* Hamburger menu button */
@@ -112,13 +129,14 @@ code, pre {
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-top: 0.25rem;
 }
 
 .hamburger {
   display: block;
   width: 24px;
   height: 2px;
-  background: var(--primary);
+  background: var(--violet);
   position: relative;
   transition: background 0.2s;
 }
@@ -129,7 +147,7 @@ code, pre {
   position: absolute;
   width: 24px;
   height: 2px;
-  background: var(--primary);
+  background: var(--violet);
   left: 0;
   transition: transform 0.2s;
 }
@@ -142,7 +160,6 @@ code, pre {
   top: 7px;
 }
 
-/* Hamburger animation when open */
 .menu-toggle.open .hamburger {
   background: transparent;
 }
@@ -157,7 +174,7 @@ code, pre {
   top: 0;
 }
 
-/* Dropdown menu - override PaperMod defaults */
+/* Navigation menu */
 .header .nav #menu,
 .header .nav #menu.menu-dropdown,
 .nav #menu,
@@ -165,7 +182,7 @@ code, pre {
   display: none !important;
   list-style: none;
   margin: 0;
-  padding: 20px 0 0 0;
+  padding: 1.25rem 0 0 0;
   flex-direction: column;
   overflow: visible;
   white-space: normal;
@@ -175,12 +192,14 @@ code, pre {
 .nav #menu.open,
 #menu.open {
   display: flex !important;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0;
 }
 
 #menu li {
   list-style: none;
-  margin-bottom: 12px;
+  margin: 0;
   margin-inline-start: 0;
 }
 
@@ -189,87 +208,158 @@ code, pre {
 }
 
 #menu a {
-  font-size: 1.1rem;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--violet);
+  text-decoration: none;
+  border: 1px solid var(--periwinkle);
+  padding: 0.6rem 1.25rem;
+  display: block;
+  transition: background-color 0.2s ease;
+  margin-left: -1px;
+}
+
+#menu li:first-child a {
+  margin-left: 0;
+}
+
+#menu a:hover {
+  background-color: var(--periwinkle);
+  opacity: 1;
+}
+
+#menu .active {
+  background-color: var(--periwinkle);
+}
+
+/* Show menu by default on desktop */
+@media (min-width: 640px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .header .nav #menu,
+  .nav #menu,
+  #menu {
+    display: flex !important;
+    flex-direction: row;
+  }
 }
 
 .main {
   padding-top: 0;
 }
 
-/* Manifesto title styling */
+/* ===== ESSAY STYLING ===== */
+
+/* Essay title */
 .post-single .post-title {
-  font-size: 2.8rem;
-  font-weight: 700;
-  line-height: 1.15;
+  font-family: 'Syne', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
   margin-bottom: 0.25rem;
+  color: var(--violet);
 }
 
 /* Subtitle styling */
 .subtitle {
-  font-size: 1.5rem;
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 500;
   display: block;
-  margin-top: -0.5rem;
+  margin-top: -0.25rem;
   margin-bottom: 0.25rem;
+  color: var(--violet);
+  opacity: 0.85;
 }
 
-/* Subtitle - italic */
-.post-content > p:first-child em {
-  font-size: 1.35rem;
-  font-style: italic;
-  line-height: 1.4;
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-/* Date - light gray */
+/* Date */
 .essay-date {
   display: block;
-  font-size: 1.1rem;
-  color: #999;
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.95rem;
+  color: var(--cinerous);
   font-weight: 400;
   margin-top: 1rem;
   margin-bottom: 1.5rem;
 }
 
+/* Section headers */
+.post-content h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  color: var(--violet);
+}
+
+.post-content h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--violet);
+}
+
+/* Highlighted text */
+mark {
+  background-color: var(--periwinkle);
+  color: var(--violet);
+  padding: 0.1em 0.3em;
+}
+
+/* Thesis/callout box */
+.post-content > div[style*="background-color: #f5f0e6"] {
+  background-color: var(--content-bg) !important;
+  border: 1px solid var(--periwinkle);
+  border-radius: 4px;
+}
+
 @media (max-width: 768px) {
   .post-single .post-title {
-    font-size: 2rem;
+    font-size: 2.2rem;
   }
 
-  .post-content > p:first-child em {
-    font-size: 1.1rem;
+  .subtitle {
+    font-size: 1.15rem;
   }
 }
 
-/* Architecture table - minimal design */
+/* ===== TABLES ===== */
 .architecture-table {
   width: 100%;
   border-collapse: separate;
-  border-spacing: 2rem 0;
+  border-spacing: 0;
   margin: 2.5rem 0;
   font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 0.95rem;
-  background-color: #f8f7f4;
+  font-size: 0.9rem;
+  background-color: var(--content-bg);
   border-radius: 6px;
-  border: 1px solid #e0dfdc;
-  padding: 1rem;
+  border: 1px solid var(--periwinkle);
+  overflow: hidden;
 }
 
 .architecture-table th,
 .architecture-table td {
-  padding: 0.875rem 1.5rem;
+  padding: 0.875rem 1.25rem;
   text-align: left;
   width: 50%;
   border: none;
-  border-bottom: 1px solid #e8e7e4;
+  border-bottom: 1px solid var(--periwinkle);
 }
 
 .architecture-table th {
+  font-family: 'Syne', sans-serif;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   letter-spacing: 0.02em;
-  color: #1a1a1a;
-  border-bottom: 2px solid #d0d0c8;
+  color: var(--violet);
+  background-color: rgba(220, 214, 247, 0.3);
+  border-bottom: 1px solid var(--periwinkle);
 }
 
 .architecture-table tbody tr:last-child td {
@@ -277,41 +367,20 @@ code, pre {
 }
 
 .architecture-table td {
-  color: #333;
+  color: var(--violet);
 }
 
 .architecture-table td:first-child {
-  color: #666;
+  color: var(--cinerous);
 }
 
 .architecture-table td:last-child {
-  color: #2d5a3d;
+  color: var(--violet);
   font-weight: 500;
 }
 
 .architecture-table td:empty {
   background-color: transparent;
-}
-
-/* Footer styling */
-.footer {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 0.85rem;
-}
-
-/* Archetype styling */
-.archetype {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 0.9rem;
-  line-height: 1.6;
-  background-color: #f8f7f4;
-  padding: 1rem 1.25rem;
-  margin: 1rem 0;
-  border-left: 3px solid #1a1a1a;
-}
-
-.archetype strong {
-  font-weight: 700;
 }
 
 /* Failure modes table variant */
@@ -323,6 +392,58 @@ code, pre {
 .architecture-table.failure-table th:last-child,
 .architecture-table.failure-table td:last-child {
   width: 65%;
-  color: #333;
+  color: var(--violet);
 }
 
+/* ===== ARCHETYPE BOXES ===== */
+.post-content > div[style*="border-left: 3px solid"] {
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  background-color: var(--content-bg);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-left: 3px solid var(--violet) !important;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.85rem;
+  color: var(--cinerous);
+  border-top: 1px solid var(--periwinkle);
+  background-color: var(--cream);
+  padding: 1.5rem 0;
+}
+
+.footer a {
+  color: var(--violet);
+}
+
+/* ===== THEME OVERRIDES ===== */
+.post-content a {
+  color: var(--violet);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.post-content a:hover {
+  background-color: var(--periwinkle);
+  text-decoration: none;
+}
+
+/* Remove default PaperMod styling */
+.post-content ul, .post-content ol {
+  color: var(--violet);
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 3px solid var(--periwinkle);
+  padding-left: 1.25rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: var(--violet);
+  opacity: 0.9;
+}
