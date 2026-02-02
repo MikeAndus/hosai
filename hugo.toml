@@ -46,20 +46,20 @@ buildExpired = false
   [params.editPost]
     disabled = true
 
-# Main navigation menu
-[menu]
-  [[menu.main]]
-    name = "Human OS"
-    url = "/"
-    weight = 1
-  [[menu.main]]
-    name = "Borrowed Time"
-    url = "/borrowed-time/"
-    weight = 2
-  [[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = 3
+# Main navigation menu - DISABLED until site redesign complete
+# [menu]
+#   [[menu.main]]
+#     name = "Human OS"
+#     url = "/"
+#     weight = 1
+#   [[menu.main]]
+#     name = "Borrowed Time"
+#     url = "/borrowed-time/"
+#     weight = 2
+#   [[menu.main]]
+#     name = "About"
+#     url = "/about/"
+#     weight = 3
 
 # Output formats
 [outputs]
