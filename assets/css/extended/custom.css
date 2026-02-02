@@ -5,8 +5,8 @@
 .header {
   padding: 1.25rem 0;
   margin-bottom: 1rem;
-  border-bottom: 1px solid #E5DED3;
-  background-color: #F3EDE4;
+  border-bottom: 1px solid #DCD6F7;
+  background-color: #FAF5EA;
 }
 
 .header .nav {
@@ -87,7 +87,7 @@
   font-weight: 500;
   text-decoration: none;
   padding: 0.5rem 1rem;
-  border: 1px solid #E5DED3;
+  border: 1px solid #DCD6F7;
   margin-left: -1px;
   display: block;
   transition: background-color 0.15s ease;
@@ -111,7 +111,7 @@
   display: block;
   width: 22px;
   height: 2px;
-  background: #2D2D2D;
+  background: #1A064B;
   position: relative;
 }
 
@@ -121,7 +121,7 @@
   position: absolute;
   width: 22px;
   height: 2px;
-  background: #2D2D2D;
+  background: #1A064B;
   left: 0;
   transition: transform 0.2s;
 }
@@ -157,7 +157,7 @@
   text-decoration: none;
   padding: 0.6rem 0;
   display: block;
-  border-bottom: 1px solid #E5DED3;
+  border-bottom: 1px solid #DCD6F7;
 }
 
 /* Desktop: show inline menu, hide hamburger */
@@ -237,7 +237,7 @@ code, pre {
 .architecture-table td {
   padding: 0.75rem 1rem;
   text-align: left;
-  border: 1px solid #E5DED3;
+  border: 1px solid #DCD6F7;
 }
 
 .architecture-table th {
@@ -251,13 +251,13 @@ code, pre {
   line-height: 1.6;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  border-left: 3px solid #2D2D2D !important;
+  border-left: 3px solid #1A064B !important;
   background: rgba(0,0,0,0.02);
 }
 
 /* Blockquotes */
 blockquote {
-  border-left: 3px solid #E5DED3;
+  border-left: 3px solid #DCD6F7;
   padding-left: 1.25rem;
   margin: 1.5rem 0;
   font-style: italic;
@@ -267,7 +267,7 @@ blockquote {
 /* ===== FOOTER ===== */
 .footer {
   font-size: 0.85rem;
-  border-top: 1px solid #E5DED3;
+  border-top: 1px solid #DCD6F7;
   padding: 1.5rem 0;
 }
 
