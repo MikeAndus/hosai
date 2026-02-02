@@ -34,10 +34,11 @@
 }
 
 .site-icon {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   object-fit: cover;
-  border-radius: 3px;
+  object-position: center 60%;
+  border-radius: 4px;
 }
 
 .site-text {
@@ -65,36 +66,43 @@
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
 }
 
-/* Inline menu (desktop) */
-.menu-inline {
+/* Text menu (desktop) */
+.menu-text {
   display: none;
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 0;
+  align-items: center;
 }
 
-.menu-inline li {
+.menu-text li {
   margin: 0;
   list-style: none;
 }
 
-.menu-inline a {
-  font-size: 0.8rem;
-  font-weight: 500;
-  text-decoration: none;
-  padding: 0.5rem 1rem;
-  border: 1px solid #DCD6F7;
-  margin-left: -1px;
-  display: block;
-  transition: background-color 0.15s ease;
+.menu-text .nav-dot {
+  color: #AA988F;
+  padding: 0 0.75rem;
+  font-size: 0.9rem;
 }
 
-.menu-inline li:first-child a {
-  margin-left: 0;
+.menu-text a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.menu-text a:hover {
+  border-bottom-color: #1A064B;
+}
+
+.menu-text a.active {
+  border-bottom-color: #1A064B;
 }
 
 /* Hamburger */
@@ -160,9 +168,9 @@
   border-bottom: 1px solid #DCD6F7;
 }
 
-/* Desktop: show inline menu, hide hamburger */
+/* Desktop: show text menu, hide hamburger */
 @media (min-width: 640px) {
-  .menu-inline {
+  .menu-text {
     display: flex;
   }
   .menu-toggle {
