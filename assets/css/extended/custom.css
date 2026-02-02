@@ -1,89 +1,18 @@
-/* Fonts loaded via extend_head.html: Playfair Display (headlines) + Source Serif Pro (body) + Syne (nav) */
-
-:root {
-  /* Override PaperMod font variables */
-  --font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
-  --heading-font: 'Playfair Display', Georgia, serif;
-  --cream: #FAF5EA;
-  --violet: #1A064B;
-  --periwinkle: #DCD6F7;
-  --cinerous: #AA988F;
-  --content-bg: #f8f7f4;
-}
-
-/* Base styles */
-html {
-  background-color: var(--cream);
-}
-
-body {
-  font-family: 'Source Serif Pro', Georgia, serif;
-  font-size: 18px;
-  line-height: 1.75;
-  color: var(--violet);
-  background-color: var(--cream);
-  background-image:
-    linear-gradient(to right, rgba(220, 214, 247, 0.2) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(220, 214, 247, 0.2) 1px, transparent 1px);
-  background-size: 60px 60px;
-}
-
-/* Selection highlight */
-::selection {
-  background-color: var(--periwinkle);
-  color: var(--violet);
-}
-
-/* Headings - editorial serif */
-h1, h2, h3, h4, h5, h6,
-.post-title,
-.post-single .post-title,
-article .post-title {
-  font-family: 'Playfair Display', Georgia, serif !important;
-  font-weight: 700;
-  color: var(--violet);
-  letter-spacing: -0.02em;
-}
-
-.post-content {
-  font-size: 18px;
-  line-height: 1.75;
-}
-
-p {
-  margin-bottom: 1.25em;
-}
-
-/* Links */
-a {
-  color: var(--violet);
-}
-
-a:hover {
-  color: var(--violet);
-  opacity: 0.8;
-}
-
-/* Code blocks stay monospace */
-code, pre {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-}
+/* Human Readiness - Clean Layout CSS */
+/* Colors and fonts handled in extend_head.html */
 
 /* ===== HEADER ===== */
 .header {
   padding: 1.25rem 0;
   margin-bottom: 1rem;
-  border-bottom: 1px solid var(--periwinkle);
-  background-color: var(--cream);
+  border-bottom: 1px solid #E5DED3;
+  background-color: #F3EDE4;
 }
 
 .header .nav {
   max-width: var(--main-width);
   margin: 0 auto;
   padding: 0;
-  position: relative;
-  display: block;
-  line-height: normal;
 }
 
 .nav-row {
@@ -97,9 +26,6 @@ code, pre {
   display: flex;
   align-items: center;
   gap: 0.875rem;
-  flex-shrink: 0;
-  padding: 0;
-  margin: 0;
 }
 
 .site-logo-link {
@@ -108,11 +34,10 @@ code, pre {
 }
 
 .site-icon {
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   object-fit: cover;
-  border-radius: 4px;
-  display: block;
+  border-radius: 3px;
 }
 
 .site-text {
@@ -120,39 +45,27 @@ code, pre {
   flex-direction: column;
 }
 
-/* Site title */
 .site-title {
-  font-family: 'Syne', sans-serif !important;
-  font-size: 1.35rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: var(--violet);
+  font-size: 1.2rem;
+  font-weight: 600;
   margin: 0;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .site-title a {
   text-decoration: none;
-  color: var(--violet);
-}
-
-.site-title a:hover {
-  opacity: 0.8;
 }
 
 .site-byline {
-  font-family: 'Source Serif Pro', Georgia, serif;
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: var(--cinerous);
+  font-size: 0.8rem;
   margin-top: 0.1rem;
 }
 
-/* Nav right section */
+/* Nav right */
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.5rem;
 }
 
 /* Inline menu (desktop) */
@@ -161,7 +74,7 @@ code, pre {
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 0.5rem;
+  gap: 0;
 }
 
 .menu-inline li {
@@ -170,24 +83,21 @@ code, pre {
 }
 
 .menu-inline a {
-  font-family: 'Syne', sans-serif;
-  font-weight: 600;
   font-size: 0.8rem;
-  color: var(--violet);
+  font-weight: 500;
   text-decoration: none;
   padding: 0.5rem 1rem;
-  border: 1px solid var(--periwinkle);
+  border: 1px solid #E5DED3;
+  margin-left: -1px;
   display: block;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.15s ease;
 }
 
-.menu-inline a:hover,
-.menu-inline a.active {
-  background-color: var(--periwinkle);
-  opacity: 1;
+.menu-inline li:first-child a {
+  margin-left: 0;
 }
 
-/* Hamburger menu button */
+/* Hamburger */
 .menu-toggle {
   background: none;
   border: none;
@@ -195,59 +105,41 @@ code, pre {
   padding: 8px;
   display: flex;
   align-items: center;
-  justify-content: center;
 }
 
 .hamburger {
   display: block;
-  width: 24px;
+  width: 22px;
   height: 2px;
-  background: var(--violet);
+  background: #2D2D2D;
   position: relative;
-  transition: background 0.2s;
 }
 
 .hamburger::before,
 .hamburger::after {
   content: '';
   position: absolute;
-  width: 24px;
+  width: 22px;
   height: 2px;
-  background: var(--violet);
+  background: #2D2D2D;
   left: 0;
   transition: transform 0.2s;
 }
 
-.hamburger::before {
-  top: -7px;
-}
+.hamburger::before { top: -6px; }
+.hamburger::after { top: 6px; }
 
-.hamburger::after {
-  top: 7px;
-}
+.menu-toggle.open .hamburger { background: transparent; }
+.menu-toggle.open .hamburger::before { transform: rotate(45deg); top: 0; }
+.menu-toggle.open .hamburger::after { transform: rotate(-45deg); top: 0; }
 
-.menu-toggle.open .hamburger {
-  background: transparent;
-}
-
-.menu-toggle.open .hamburger::before {
-  transform: rotate(45deg);
-  top: 0;
-}
-
-.menu-toggle.open .hamburger::after {
-  transform: rotate(-45deg);
-  top: 0;
-}
-
-/* Mobile dropdown menu */
+/* Mobile dropdown */
 .menu-dropdown {
   display: none;
   list-style: none;
   margin: 0;
   padding: 1rem 0 0 0;
   flex-direction: column;
-  gap: 0.5rem;
 }
 
 .menu-dropdown.open {
@@ -260,14 +152,12 @@ code, pre {
 }
 
 .menu-dropdown a {
-  font-family: 'Syne', sans-serif;
-  font-weight: 600;
   font-size: 0.9rem;
-  color: var(--violet);
+  font-weight: 500;
   text-decoration: none;
   padding: 0.6rem 0;
   display: block;
-  border-bottom: 1px solid var(--periwinkle);
+  border-bottom: 1px solid #E5DED3;
 }
 
 /* Desktop: show inline menu, hide hamburger */
@@ -275,221 +165,128 @@ code, pre {
   .menu-inline {
     display: flex;
   }
-
   .menu-toggle {
     display: none;
   }
-
   .menu-dropdown {
     display: none !important;
   }
 }
 
-
+/* ===== CONTENT ===== */
 .main {
   padding-top: 0;
 }
 
-/* ===== ESSAY STYLING ===== */
-
-/* Essay title - editorial serif */
-.post-single .post-title,
-.post-single h1.post-title,
-article.post-single .post-title,
-.main .post-single .post-title {
-  font-family: 'Playfair Display', Georgia, serif !important;
-  font-size: 3.25rem;
-  font-weight: 700 !important;
-  line-height: 1.08;
-  letter-spacing: -0.025em;
-  margin-bottom: 0.5rem;
-  color: var(--violet);
+.post-content {
+  font-size: 18px;
+  line-height: 1.75;
 }
 
-/* Subtitle styling - editorial italic */
+p {
+  margin-bottom: 1.25em;
+}
+
+/* Subtitle */
 .subtitle {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.35rem;
-  font-weight: 400;
+  font-size: 1.25rem;
   font-style: italic;
   display: block;
   margin-top: 0.25rem;
   margin-bottom: 0.5rem;
-  color: var(--violet);
-  opacity: 0.8;
+  opacity: 0.85;
 }
 
 /* Date */
 .essay-date {
   display: block;
-  font-family: 'Source Serif Pro', Georgia, serif;
-  font-size: 1rem;
-  color: var(--cinerous);
-  font-weight: 400;
+  font-size: 0.95rem;
   font-style: italic;
   margin-top: 1rem;
   margin-bottom: 1.5rem;
 }
 
-/* Section headers - editorial serif */
+/* Section headers */
 .post-content h2 {
-  font-family: 'Playfair Display', Georgia, serif !important;
-  font-size: 1.65rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  margin-top: 2.75rem;
+  font-size: 1.5rem;
+  margin-top: 2.5rem;
   margin-bottom: 1rem;
-  color: var(--violet);
 }
 
 .post-content h3 {
-  font-family: 'Playfair Display', Georgia, serif !important;
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1.2rem;
   margin-top: 2rem;
   margin-bottom: 0.75rem;
-  color: var(--violet);
 }
 
-/* Highlighted text */
-mark {
-  background-color: var(--periwinkle);
-  color: var(--violet);
-  padding: 0.1em 0.3em;
+/* Code */
+code, pre {
+  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.9em;
 }
 
-/* Thesis/callout box */
-.post-content > div[style*="background-color: #f5f0e6"] {
-  background-color: var(--content-bg) !important;
-  border: 1px solid var(--periwinkle);
-  border-radius: 4px;
-}
-
-@media (max-width: 768px) {
-  .post-single .post-title {
-    font-size: 2.2rem;
-  }
-
-  .subtitle {
-    font-size: 1.15rem;
-  }
-}
-
-/* ===== TABLES ===== */
+/* Tables */
 .architecture-table {
   width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  margin: 2.5rem 0;
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+  border-collapse: collapse;
+  margin: 2rem 0;
   font-size: 0.9rem;
-  background-color: var(--content-bg);
-  border-radius: 6px;
-  border: 1px solid var(--periwinkle);
-  overflow: hidden;
 }
 
 .architecture-table th,
 .architecture-table td {
-  padding: 0.875rem 1.25rem;
+  padding: 0.75rem 1rem;
   text-align: left;
-  width: 50%;
-  border: none;
-  border-bottom: 1px solid var(--periwinkle);
+  border: 1px solid #E5DED3;
 }
 
 .architecture-table th {
-  font-family: 'Syne', sans-serif;
   font-weight: 600;
+}
+
+/* Archetype boxes */
+.post-content > div[style*="border-left"] {
+  font-family: 'SF Mono', Consolas, monospace;
   font-size: 0.85rem;
-  letter-spacing: 0.02em;
-  color: var(--violet);
-  background-color: rgba(220, 214, 247, 0.3);
-  border-bottom: 1px solid var(--periwinkle);
-}
-
-.architecture-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.architecture-table td {
-  color: var(--violet);
-}
-
-.architecture-table td:first-child {
-  color: var(--cinerous);
-}
-
-.architecture-table td:last-child {
-  color: var(--violet);
-  font-weight: 500;
-}
-
-.architecture-table td:empty {
-  background-color: transparent;
-}
-
-/* Failure modes table variant */
-.architecture-table.failure-table th:first-child,
-.architecture-table.failure-table td:first-child {
-  width: 35%;
-}
-
-.architecture-table.failure-table th:last-child,
-.architecture-table.failure-table td:last-child {
-  width: 65%;
-  color: var(--violet);
-}
-
-/* ===== ARCHETYPE BOXES ===== */
-.post-content > div[style*="border-left: 3px solid"] {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 0.9rem;
   line-height: 1.6;
-  background-color: var(--content-bg);
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  border-left: 3px solid var(--violet) !important;
-  border-radius: 0 4px 4px 0;
+  border-left: 3px solid #2D2D2D !important;
+  background: rgba(0,0,0,0.02);
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 3px solid #E5DED3;
+  padding-left: 1.25rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  opacity: 0.9;
 }
 
 /* ===== FOOTER ===== */
 .footer {
-  font-family: 'Source Serif Pro', Georgia, serif;
-  font-size: 0.9rem;
-  color: var(--cinerous);
-  border-top: 1px solid var(--periwinkle);
-  background-color: var(--cream);
+  font-size: 0.85rem;
+  border-top: 1px solid #E5DED3;
   padding: 1.5rem 0;
 }
 
-.footer a {
-  color: var(--violet);
-}
-
-/* ===== THEME OVERRIDES ===== */
+/* Links in content */
 .post-content a {
-  color: var(--violet);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .post-content a:hover {
-  background-color: var(--periwinkle);
   text-decoration: none;
 }
 
-/* Remove default PaperMod styling */
-.post-content ul, .post-content ol {
-  color: var(--violet);
-}
-
-/* Blockquotes */
-blockquote {
-  border-left: 3px solid var(--periwinkle);
-  padding-left: 1.25rem;
-  margin: 1.5rem 0;
-  font-style: italic;
-  color: var(--violet);
-  opacity: 0.9;
+/* Mobile title */
+@media (max-width: 768px) {
+  .post-single .post-title {
+    font-size: 2rem !important;
+  }
+  .subtitle {
+    font-size: 1.1rem;
+  }
 }

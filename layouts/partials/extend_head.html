@@ -1,63 +1,107 @@
-<!-- Google Fonts: Syne (nav only) + Playfair Display (headlines) + Source Serif Pro (body) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
-
-<!-- Force font overrides - nuclear option to beat PaperMod -->
+<!-- Clean typography reset - system fonts, no dependencies -->
 <style>
-  /* Body text */
-  body,
-  .post-content,
-  .post-content p,
-  article p {
-    font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif !important;
-    font-size: 18px !important;
-    line-height: 1.8 !important;
-    font-weight: 400 !important;
+  /* ===== CLEAN RESET ===== */
+  :root {
+    --bg: #F3EDE4;
+    --text: #2D2D2D;
+    --text-muted: #7A7267;
+    --border: #E5DED3;
+    --accent: #A65D3F;
   }
 
-  /* Headlines - editorial serif */
+  html, body {
+    background-color: var(--bg) !important;
+    color: var(--text) !important;
+  }
+
+  body {
+    font-family: Georgia, 'Times New Roman', serif !important;
+    font-size: 18px !important;
+    line-height: 1.75 !important;
+  }
+
+  /* Headlines - Georgia */
   h1, h2, h3, h4, h5, h6,
   .post-title,
   .post-single .post-title,
-  article h1,
-  article h2,
-  article h3,
-  .post-content h2,
-  .post-content h3 {
-    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif !important;
-    font-weight: 700 !important;
+  article h1, article h2, article h3 {
+    font-family: Georgia, 'Times New Roman', serif !important;
+    color: var(--text) !important;
+    font-weight: normal !important;
+  }
+
+  .post-single .post-title {
+    font-size: 2.75rem !important;
+    line-height: 1.15 !important;
     letter-spacing: -0.02em !important;
+    margin-bottom: 0.5rem !important;
   }
 
-  /* Main essay title */
-  .post-single .post-title,
-  article.post-single h1.post-title {
-    font-family: 'Playfair Display', Georgia, serif !important;
-    font-size: 3rem !important;
-    font-weight: 700 !important;
-    line-height: 1.1 !important;
-    letter-spacing: -0.02em !important;
-  }
-
-  /* Section headers in essay */
-  .post-content h2 {
-    font-family: 'Playfair Display', Georgia, serif !important;
-    font-size: 1.6rem !important;
-    font-weight: 600 !important;
-    margin-top: 2.5rem !important;
-  }
-
-  /* Keep Syne for nav/UI only */
+  /* Nav - system sans */
   .site-title,
   .site-title a,
+  nav, nav a,
   .menu-inline a,
   .menu-dropdown a,
-  nav a {
-    font-family: 'Syne', sans-serif !important;
+  .site-byline {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  }
+
+  /* Links */
+  a { color: var(--text) !important; }
+  a:hover { color: var(--accent) !important; opacity: 1 !important; }
+
+  /* Muted text */
+  .site-byline, .essay-date, time, .post-meta {
+    color: var(--text-muted) !important;
+  }
+
+  /* Borders */
+  .header, hr, .footer {
+    border-color: var(--border) !important;
+  }
+
+  /* Remove lavender/periwinkle */
+  .menu-inline a, nav a {
+    border-color: var(--border) !important;
+    background-color: transparent !important;
+  }
+  .menu-inline a:hover, nav a:hover, .menu-inline a.active {
+    background-color: var(--border) !important;
+  }
+
+  /* Thesis box */
+  .post-content > div[style*="background"] {
+    background-color: rgba(0,0,0,0.03) !important;
+    border: 1px solid var(--border) !important;
+  }
+
+  /* Mark/highlight */
+  mark {
+    background-color: rgba(166, 93, 63, 0.15) !important;
+    color: var(--text) !important;
+  }
+
+  /* Tables */
+  table, th, td {
+    border-color: var(--border) !important;
+  }
+  th {
+    background-color: rgba(0,0,0,0.03) !important;
+  }
+
+  /* Footer */
+  .footer {
+    background-color: var(--bg) !important;
+    color: var(--text-muted) !important;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: rgba(166, 93, 63, 0.2) !important;
+    color: var(--text) !important;
   }
 </style>
 
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c856a0518e764ca6a48dda731f7bf372"}'></script>
-<!-- End Cloudflare Web Analytics -->
