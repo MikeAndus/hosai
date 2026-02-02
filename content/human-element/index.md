@@ -2,7 +2,7 @@
 title: "The Human Element"
 date: 2026-01-28
 lastmod: 2026-01-28
-draft: false
+draft: true
 ShowReadingTime: false
 ShowWordCount: false
 ShowAuthor: false

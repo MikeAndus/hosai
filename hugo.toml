@@ -53,17 +53,13 @@ buildExpired = false
     url = "/"
     weight = 1
   [[menu.main]]
-    name = "Human Element"
-    url = "/human-element/"
-    weight = 2
-  [[menu.main]]
     name = "Borrowed Time"
     url = "/borrowed-time/"
-    weight = 3
+    weight = 2
   [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 4
+    weight = 3
 
 # Output formats
 [outputs]
