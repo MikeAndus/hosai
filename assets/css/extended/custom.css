@@ -1,7 +1,9 @@
-/* Fonts: Syne (headings) + Source Serif Pro (body) */
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+/* Fonts loaded via extend_head.html: Syne (headings) + Source Serif Pro (body) */
 
 :root {
+  /* Override PaperMod font variables */
+  --font-family: 'Source Serif Pro', Georgia, serif;
+  --heading-font: 'Syne', sans-serif;
   --cream: #FAF5EA;
   --violet: #1A064B;
   --periwinkle: #DCD6F7;
@@ -32,9 +34,12 @@ body {
   color: var(--violet);
 }
 
-/* Headings */
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Syne', sans-serif;
+/* Headings - override PaperMod */
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.post-single .post-title,
+article .post-title {
+  font-family: 'Syne', sans-serif !important;
   font-weight: 700;
   color: var(--violet);
 }
@@ -253,11 +258,14 @@ code, pre {
 
 /* ===== ESSAY STYLING ===== */
 
-/* Essay title */
-.post-single .post-title {
-  font-family: 'Syne', sans-serif;
+/* Essay title - override PaperMod with high specificity */
+.post-single .post-title,
+.post-single h1.post-title,
+article.post-single .post-title,
+.main .post-single .post-title {
+  font-family: 'Syne', sans-serif !important;
   font-size: 3rem;
-  font-weight: 800;
+  font-weight: 800 !important;
   line-height: 1.1;
   margin-bottom: 0.25rem;
   color: var(--violet);
