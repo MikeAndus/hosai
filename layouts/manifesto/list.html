@@ -1,0 +1,44 @@
+{{- define "main" }}
+
+<div class="essay-layout">
+  <aside class="essay-toc">
+    <div class="toc-label">CONTENTS</div>
+    <nav class="toc-nav">
+      <ol>
+        <li><a href="#thesis">Thesis</a></li>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#action">Action</a></li>
+        <li><a href="#resistance">Resistance</a></li>
+        <li><a href="#mandate">Mandate</a></li>
+      </ol>
+    </nav>
+  </aside>
+
+  <article class="post-single">
+    <header class="post-header">
+      {{ partial "breadcrumbs.html" . }}
+      <h1 class="post-title entry-hint-parent">
+        {{ .Title }}
+      </h1>
+    </header>
+
+    {{- if .Content }}
+    <div class="post-content">
+      {{- if not (.Param "disableAnchoredHeadings") }}
+      {{- partial "anchored_headings.html" .Content -}}
+      {{- else }}{{ .Content }}{{ end }}
+    </div>
+    {{- end }}
+
+    <footer class="post-footer">
+      {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
+      <ul class="post-tags">
+        {{- range ($.GetTerms $tags) }}
+        <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+    </footer>
+  </article>
+</div>
+
+{{- end }}{{/* end main */}}

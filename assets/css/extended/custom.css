@@ -1,222 +1,395 @@
-/* Human Readiness - Clean Layout CSS */
-/* Colors and fonts handled in extend_head.html */
+/* ===== HUMAN-MACHINE LAYOUT SYSTEM ===== */
 
 /* ===== HEADER ===== */
 .header {
-  padding: 1.25rem 0;
-  margin-bottom: 1rem;
-  border-bottom: 1px solid #DCD6F7;
-  background-color: #FAF5EA;
+  padding: 2rem 1.5rem !important;
+  border-bottom: none !important;
+  background-color: #FFFFFF !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  display: block !important;
 }
 
-.header .nav {
-  max-width: var(--main-width);
-  margin: 0 auto;
-  padding: 0;
+/* Masthead - logo + tagline */
+.masthead {
+  text-align: center !important;
+  margin-bottom: 1rem !important;
+  max-width: 700px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: block !important;
 }
 
-.nav-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.masthead a {
+  display: inline-block !important;
 }
 
-/* Logo block: text only */
-.logo-block {
-  display: flex;
-  align-items: center;
+.masthead a:hover {
+  opacity: 0.8;
 }
 
-.site-text {
-  display: flex;
-  flex-direction: column;
+.site-logo {
+  width: 560px !important;
+  height: auto !important;
+  max-width: 100% !important;
 }
 
-.site-title {
-  font-size: 1.35rem;
-  font-weight: 600;
-  margin: 0;
-  line-height: 1.2;
+.masthead-tagline {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  line-height: 1.1 !important;
+  color: #1A064B !important;
+  margin: -1rem 0 0 0 !important;
+  padding: 0 0 0 1.5rem !important;
 }
 
-.site-title a {
-  text-decoration: none;
+/* Nav menu */
+.nav {
+  display: none !important;
 }
 
-.site-byline {
-  font-size: 0.8rem;
-  margin-top: 0.1rem;
-}
-
-/* Nav right */
-.nav-right {
-  display: flex;
-  align-items: center;
-}
-
-/* Text menu (desktop) */
-.menu-text {
-  display: none;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  align-items: center;
-}
-
-.menu-text li {
-  margin: 0;
-  list-style: none;
-}
-
-.menu-text .nav-dot {
-  color: #AA988F;
-  padding: 0 0.75rem;
-  font-size: 0.9rem;
-}
-
-.menu-text a {
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-decoration: none;
-  padding: 0.25rem 0;
-  border-bottom: 2px solid transparent;
-  transition: border-color 0.15s ease;
-}
-
-.menu-text a:hover {
-  border-bottom-color: #1A064B;
-}
-
-.menu-text a.active {
-  border-bottom-color: #1A064B;
-}
-
-/* Hamburger */
-.menu-toggle {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  display: flex;
-  align-items: center;
-}
-
-.hamburger {
-  display: block;
-  width: 22px;
-  height: 2px;
-  background: #1A064B;
-  position: relative;
-}
-
-.hamburger::before,
-.hamburger::after {
-  content: '';
-  position: absolute;
-  width: 22px;
-  height: 2px;
-  background: #1A064B;
-  left: 0;
-  transition: transform 0.2s;
-}
-
-.hamburger::before { top: -6px; }
-.hamburger::after { top: 6px; }
-
-.menu-toggle.open .hamburger { background: transparent; }
-.menu-toggle.open .hamburger::before { transform: rotate(45deg); top: 0; }
-.menu-toggle.open .hamburger::after { transform: rotate(-45deg); top: 0; }
-
-/* Mobile dropdown */
-.menu-dropdown {
-  display: none;
-  list-style: none;
-  margin: 0;
-  padding: 1rem 0 0 0;
-  flex-direction: column;
-}
-
-.menu-dropdown.open {
-  display: flex;
-}
-
-.menu-dropdown li {
-  margin: 0;
-  list-style: none;
-}
-
-.menu-dropdown a {
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-decoration: none;
-  padding: 0.6rem 0;
-  display: block;
-  border-bottom: 1px solid #DCD6F7;
-}
-
-/* Desktop: show text menu, hide hamburger */
-@media (min-width: 640px) {
-  .menu-text {
-    display: flex;
+/* Mobile nav */
+@media (max-width: 640px) {
+  .header {
+    padding: 1.5rem 1rem !important;
   }
-  .menu-toggle {
-    display: none;
+  .site-logo {
+    width: 220px !important;
   }
-  .menu-dropdown {
-    display: none !important;
+  .masthead-tagline {
+    font-size: 13px !important;
   }
 }
 
 /* ===== CONTENT ===== */
 .main {
-  padding-top: 0;
+  max-width: 640px !important;
+  margin: 0 auto !important;
+  padding: 3rem 1.5rem !important;
 }
 
+/* Fix homepage centering */
+.post-single {
+  max-width: 640px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.post-header {
+  text-align: center;
+}
+
+/* ===== EDITORIAL HOMEPAGE ===== */
+body:has(.editorial-layout) {
+  background: #FFFFFF !important;
+}
+
+body:has(.editorial-layout) .main {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body:has(.editorial-layout) .post-single {
+  max-width: 100%;
+}
+
+body:has(.editorial-layout) .post-header {
+  display: none;
+}
+
+body:has(.editorial-layout) .header {
+  background: #FFFFFF;
+  border-bottom: none;
+  max-width: 100%;
+}
+
+/* Page frame */
+.editorial-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 200px);
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  margin: -3rem 2rem 2rem 2rem;
+  box-sizing: border-box;
+}
+
+.editorial-content {
+  padding: 2.5rem 3rem 2.5rem 3rem;
+  border-right: 1px solid #E5E5E5;
+  background: #FFFFFF;
+}
+
+.editorial-right-empty {
+  background: #FFFFFF;
+}
+
+.editorial-right {
+  padding: 2.5rem 3rem 2.5rem 3rem;
+  background: #FFFFFF;
+}
+
+/* Essays label - matches Introduction style */
+.essays-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #E85D3B;
+  margin-bottom: 0.75rem;
+}
+
+.territory-card {
+  padding: 0.75rem 0;
+}
+
+.territory-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.territory-number {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: #FFFFFF;
+  background-color: #1A064B;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.4rem;
+  line-height: 1;
+  min-height: 22px;
+  box-sizing: border-box;
+}
+
+.territory-title {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1A064B;
+}
+
+.territory-title a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+.territory-title a:hover {
+  text-decoration-thickness: 2.5px;
+}
+
+.territory-subtitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.5;
+  color: #1A064B;
+  margin-bottom: 0.6rem;
+}
+
+.territory-body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1A064B;
+}
+
+.editorial-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #E85D3B;
+  margin-bottom: 1rem;
+}
+
+.about-label {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  position: relative;
+}
+
+.about-label::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -3rem;
+  right: -3rem;
+  height: 1px;
+  background: #E5E5E5;
+}
+
+.editorial-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.editorial-number {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: #FFFFFF;
+  background-color: #4A4A4A;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.4rem;
+  line-height: 1;
+  min-height: 22px;
+  box-sizing: border-box;
+}
+
+.editorial-headline {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin: 0 !important;
+}
+
+.editorial-body {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 16px !important;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #1A064B;
+}
+
+.editorial-body p {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 1em;
+  color: #1A064B;
+}
+
+.editorial-body a {
+  color: #1A064B;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.editorial-body a:hover {
+  text-decoration: none;
+}
+
+.editorial-body .closing {
+  font-family: "Syne", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  color: #1A064B;
+  padding-left: 0;
+}
+
+.editorial-body .closing::before {
+  content: none;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .editorial-layout {
+    grid-template-columns: 1fr;
+    margin: 0 1rem 1rem 1rem;
+  }
+  .editorial-content {
+    border-right: none;
+    padding: 2rem 1.5rem;
+  }
+  .editorial-right-empty {
+    display: none;
+  }
+  .editorial-right {
+    padding: 2rem 1.5rem;
+    border-top: 1px solid #E5E5E5;
+  }
+  .editorial-headline {
+    font-size: 36px !important;
+    white-space: normal;
+  }
+  .essays-label {
+    font-size: 10px;
+  }
+}
+
+
 .post-content {
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
-  line-height: 1.75;
+  line-height: 1.5;
 }
 
 p {
-  margin-bottom: 1.25em;
+  margin-bottom: 1.5em;
 }
 
-/* Subtitle */
-.subtitle {
-  font-size: 1.25rem;
-  font-style: italic;
-  display: block;
-  margin-top: 0.25rem;
-  margin-bottom: 0.5rem;
-  opacity: 0.85;
+/* Subtitle - matches territory-subtitle style */
+.subtitle,
+.post-content .subtitle {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  color: #1A064B !important;
+  display: block !important;
+  margin-top: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  line-height: 1.5 !important;
 }
 
-/* Date */
-.essay-date {
-  display: block;
-  font-size: 0.95rem;
-  font-style: italic;
-  margin-top: 1rem;
-  margin-bottom: 1.5rem;
+/* Date - caption style */
+.essay-date,
+.post-content .essay-date {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #6B6B6B !important;
+  display: block !important;
+  margin-top: 0.5rem !important;
+  margin-bottom: 2rem !important;
+  line-height: 1.5 !important;
 }
 
 /* Section headers */
 .post-content h2 {
-  font-size: 1.5rem;
-  margin-top: 2.5rem;
-  margin-bottom: 1rem;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
 }
 
 .post-content h3 {
-  font-size: 1.2rem;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
-}
-
-/* Code */
-code, pre {
-  font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-  font-size: 0.9em;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
 }
 
 /* Tables */
@@ -224,48 +397,86 @@ code, pre {
   width: 100%;
   border-collapse: collapse;
   margin: 2rem 0;
-  font-size: 0.9rem;
+  font-size: 16px;
 }
 
 .architecture-table th,
 .architecture-table td {
   padding: 0.75rem 1rem;
   text-align: left;
-  border: 1px solid #DCD6F7;
+  border: 1px solid var(--color-border, #E5E5E5);
 }
 
 .architecture-table th {
   font-weight: 600;
+  background: transparent;
 }
 
-/* Archetype boxes */
+/* Callout boxes */
+.post-content > div[style*="background"] {
+  background-color: #F8F8F8 !important;
+  border: 1px solid var(--color-border, #E5E5E5) !important;
+  border-radius: 0 !important;
+  padding: 2rem !important;
+  margin: 2rem 0 !important;
+}
+
+/* Archetype boxes - machine text style */
 .post-content > div[style*="border-left"] {
-  font-family: 'SF Mono', Consolas, monospace;
-  font-size: 0.85rem;
-  line-height: 1.6;
-  padding: 1rem 1.25rem;
-  margin: 1.5rem 0;
-  border-left: 3px solid #1A064B !important;
-  background: rgba(0,0,0,0.02);
+  font-family: var(--font-mono, "IBM Plex Mono", monospace) !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.08em !important;
+  padding: 1.5rem !important;
+  margin: 2rem 0 !important;
+  border-left: 2px solid var(--color-text, #1A064B) !important;
+  background: #F8F8F8 !important;
 }
 
 /* Blockquotes */
 blockquote {
-  border-left: 3px solid #DCD6F7;
-  padding-left: 1.25rem;
-  margin: 1.5rem 0;
-  font-style: italic;
-  opacity: 0.9;
+  border-left: 2px solid var(--color-border, #E5E5E5);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+  font-weight: 500;
+}
+
+/* Mark/highlight */
+mark {
+  background-color: rgba(26, 6, 75, 0.08) !important;
+  color: var(--color-text, #1A064B) !important;
+  padding: 0.1em 0.2em;
 }
 
 /* ===== FOOTER ===== */
 .footer {
-  font-size: 0.85rem;
-  border-top: 1px solid #DCD6F7;
-  padding: 1.5rem 0;
+  max-width: 100%;
+  margin: -3rem 2rem 2rem 2rem;
+  border-top: none;
+  padding: 0.5rem 0;
+  text-align: right;
 }
 
-/* Links in content */
+.footer .footer-text,
+.footer .footer-text a {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8pt;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #1A064B;
+}
+
+.footer .footer-text a {
+  text-decoration: underline;
+}
+
+/* Links in nav/header - no underline */
+.header a, .footer a {
+  text-decoration: none !important;
+}
+
+/* Links in content - underline */
 .post-content a {
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -275,12 +486,554 @@ blockquote {
   text-decoration: none;
 }
 
-/* Mobile title */
+/* ===== CONTENT ELEMENTS ===== */
+
+/* Thesis box - clean white design */
+.thesis-box {
+  background-color: #F8F8F8 !important;
+  border: 1px solid var(--color-border, #E5E5E5) !important;
+  padding: 2rem !important;
+  margin: 1rem 0 2rem 0 !important;
+}
+
+/* Table of contents table */
+.toc-table {
+  width: auto !important;
+  border-collapse: collapse !important;
+  font-family: var(--font-mono, "IBM Plex Mono", monospace) !important;
+  font-size: 12px !important;
+  letter-spacing: 0.08em !important;
+  border: none !important;
+}
+
+.toc-table td {
+  padding: 0.4rem 0.75rem 0.4rem 0 !important;
+  vertical-align: top !important;
+  border: none !important;
+  font-size: 12px !important;
+}
+
+/* Reading note / recommendation text */
+.reading-note {
+  font-size: 13px !important;
+  color: var(--color-muted, #6B6B6B) !important;
+  margin-top: 0.75rem !important;
+  font-weight: 500 !important;
+}
+
+/* Archetype boxes - machine text style */
+.archetype-box {
+  font-family: var(--font-mono, "IBM Plex Mono", monospace) !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.08em !important;
+  background-color: #F8F8F8 !important;
+  padding: 1.5rem !important;
+  margin: 1rem 0 !important;
+  border-left: 2px solid var(--color-text, #1A064B) !important;
+}
+
+/* Content figures */
+.content-figure {
+  margin: 2rem 0 !important;
+}
+
+.content-figure img {
+  width: 100% !important;
+}
+
+.content-figure figcaption {
+  font-family: var(--font-mono, "IBM Plex Mono", monospace) !important;
+  font-size: 12px !important;
+  letter-spacing: 0.08em !important;
+  color: var(--color-muted, #6B6B6B) !important;
+  margin-top: 0.5rem !important;
+}
+
+.content-figure figcaption a {
+  color: var(--color-muted, #6B6B6B) !important;
+}
+
+/* ===== ESSAY PAGE STYLES ===== */
+
+/* Essay page title - matches homepage headline */
+.post-single .post-title {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin: 0 0 1rem 0 !important;
+}
+
+/* Essay page header centered */
+.post-single .post-header {
+  text-align: left !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Essay body copy */
+.post-single .post-content {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  color: #1A064B !important;
+}
+
+.post-single .post-content p {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  color: #1A064B !important;
+  margin-bottom: 1.5em !important;
+}
+
+/* Essay section headers */
+.post-single .post-content h2 {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #E85D3B !important;
+  margin-top: 3rem !important;
+  margin-bottom: 1.5rem !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+}
+
+/* Subhead - same style but body copy color */
+.post-single .post-content h2.subhead {
+  color: #1A064B !important;
+}
+
+.post-single .post-content h3 {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin-top: 2rem !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Essay horizontal rules - match page frame */
+.post-single .post-content hr {
+  border: none !important;
+  height: 1px !important;
+  background-color: #E5E5E5 !important;
+  margin: 2.5rem 0 !important;
+}
+
+/* Essay links */
+.post-single .post-content a {
+  color: #1A064B !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+}
+
+.post-single .post-content a:hover {
+  text-decoration: none !important;
+}
+
+/* Essay bold text */
+.post-single .post-content strong {
+  font-weight: 700 !important;
+  color: #1A064B !important;
+}
+
+/* Essay lists */
+.post-single .post-content ul,
+.post-single .post-content ol {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  color: #1A064B !important;
+  margin-bottom: 1.5em !important;
+  padding-left: 1.5rem !important;
+}
+
+.post-single .post-content li {
+  margin-bottom: 0.5em !important;
+}
+
+/* Essay div-based tables */
+.post-single .table-box {
+  background-color: #F8F8F8 !important;
+  border-left: 3px solid #1A064B !important;
+  margin: 1.5rem 0 !important;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  color: #1A064B !important;
+}
+
+.post-single .table-row {
+  display: flex !important;
+  border-bottom: 1px solid #E5E5E5 !important;
+}
+
+.post-single .table-row.last {
+  border-bottom: none !important;
+}
+
+.post-single .table-cell {
+  padding: 0.75rem 1rem !important;
+  flex: 1 !important;
+}
+
+.post-single .table-cell:first-child {
+  font-weight: 600 !important;
+  border-right: 1px solid #E5E5E5 !important;
+  flex: 0 0 200px !important;
+}
+
+/* Legacy table styles */
+.post-single .architecture-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 1.5rem 0 !important;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  background-color: #F8F8F8 !important;
+  border-left: 3px solid #1A064B !important;
+}
+
+.post-single .architecture-table th,
+.post-single .architecture-table td {
+  padding: 0.75rem 1rem !important;
+  text-align: left !important;
+  color: #1A064B !important;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  vertical-align: top !important;
+  border: none !important;
+  border-bottom: 1px solid #E5E5E5 !important;
+  border-right: 1px solid #E5E5E5 !important;
+}
+
+.post-single .architecture-table th:last-child,
+.post-single .architecture-table td:last-child {
+  border-right: none !important;
+}
+
+.post-single .architecture-table tr:last-child th,
+.post-single .architecture-table tr:last-child td {
+  border-bottom: none !important;
+}
+
+.post-single .architecture-table td:first-child {
+  font-weight: 600 !important;
+}
+
+/* Footnote hover tooltips */
+.footnote {
+  text-decoration: underline !important;
+  text-decoration-style: dotted !important;
+  text-underline-offset: 3px !important;
+  cursor: help !important;
+  position: relative !important;
+}
+
+.footnote::after {
+  content: attr(data-title) "\A\A" attr(data-tooltip);
+  white-space: pre-wrap !important;
+  position: absolute !important;
+  bottom: 100% !important;
+  left: 0 !important;
+  background: #1A064B !important;
+  color: #FFFFFF !important;
+  padding: 0.75rem !important;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  width: 300px !important;
+  border-radius: 4px !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: opacity 0.2s !important;
+  z-index: 100 !important;
+  margin-bottom: 8px !important;
+  box-sizing: border-box !important;
+}
+
+.footnote:hover::after {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Source box style */
+.source-box {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+  background-color: #F8F8F8 !important;
+  padding: 0.25rem 0.5rem !important;
+  margin: 0 0 2rem 0 !important;
+  border-left: 3px solid #1A064B !important;
+  color: #1A064B !important;
+}
+
+/* Table title - outside table */
+.table-title {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* Table source - inside table, flush right, no bottom padding */
+.table-source {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  color: #6B6B6B !important;
+  padding: 0.5rem 1rem 0 1rem !important;
+  text-align: right !important;
+}
+
+/* Essay archetype boxes */
+.post-single .post-content div[style*="border-left"] {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.02em !important;
+  padding: 1.25rem 1.5rem !important;
+  margin: 1.5rem 0 !important;
+  border-left: 2px solid #1A064B !important;
+  background: #F8F8F8 !important;
+  color: #1A064B !important;
+}
+
+/* Essay blockquotes */
+.post-single .post-content blockquote {
+  border-left: 2px solid #E5E5E5 !important;
+  padding-left: 1.5rem !important;
+  margin: 2rem 0 !important;
+  font-style: italic !important;
+  color: #1A064B !important;
+}
+
+/* Mobile adjustments */
 @media (max-width: 768px) {
-  .post-single .post-title {
-    font-size: 2rem !important;
+  .main {
+    padding: 2rem 1rem !important;
   }
-  .subtitle {
-    font-size: 1.1rem;
+  .post-single .post-content h2 {
+    font-size: 13px !important;
+  }
+  .post-single .post-content h3 {
+    font-size: 12px !important;
+  }
+  .site-logo {
+    height: 36px;
+  }
+  .post-single .post-content {
+    font-size: 16px !important;
+  }
+  .post-single .post-content p,
+  .post-single .post-content ul,
+  .post-single .post-content ol {
+    font-size: 16px !important;
+  }
+}
+
+/* ===== HOME PAGE LAYOUT ===== */
+
+body:has(.home-layout) .main {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.home-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 200px);
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  margin: 0 auto 2rem auto;
+  max-width: 1100px;
+  width: calc(100% - 4rem);
+}
+
+.home-left {
+  padding: 2.5rem 3rem;
+  border-right: 1px solid #E5E5E5;
+}
+
+.home-right {
+  padding: 2.5rem 3rem;
+  background: #FFFFFF;
+}
+
+.home-intro {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #1A064B;
+}
+
+
+.home-intro h3 {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin-top: 2.5rem !important;
+  margin-bottom: 1rem !important;
+  padding-top: 2rem !important;
+  border-top: 1px solid #E5E5E5 !important;
+}
+
+.home-intro p {
+  margin-bottom: 1.25em;
+}
+
+.home-intro a {
+  color: #1A064B;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.home-intro a:hover {
+  text-decoration: none;
+}
+
+.home-intro hr {
+  border: none;
+  height: 1px;
+  background-color: #E5E5E5;
+  margin: 2rem 0;
+}
+
+/* Essays header */
+.essays-header {
+  display: none;
+}
+
+/* Essay cards */
+.essay-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.essay-card {
+  display: block;
+  padding: 1.5rem 0;
+  border-top: 1px solid #E5E5E5 !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s;
+}
+
+.essay-card:first-child {
+  border-top: none !important;
+  padding-top: 0;
+}
+
+.essay-card:hover {
+  background-color: rgba(26, 6, 75, 0.03);
+  margin: 0 -1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.essay-number {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #1A064B;
+  display: inline-block;
+  border: 1px solid #1A064B;
+  padding: 0.2rem 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.intro-number {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #FFFFFF;
+  background-color: #1A064B;
+  display: inline-block;
+  padding: 0.2rem 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-intro h2 {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin-top: 0.25rem !important;
+  margin-bottom: 1rem !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+}
+
+.essay-card-title {
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: #1A064B !important;
+  margin: 0 0 0.5rem 0 !important;
+}
+
+.essay-card-subtitle {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #1A064B;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.4;
+}
+
+.essay-card-subtitle em {
+  font-style: italic;
+}
+
+.essay-card-desc {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1A064B;
+  margin: 0;
+}
+
+/* Home page mobile */
+@media (max-width: 900px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+    margin: 0 1rem 1rem 1rem;
+  }
+  .home-left {
+    border-right: none;
+    border-bottom: 1px solid #E5E5E5;
+    padding: 2rem 1.5rem;
+  }
+  .home-right {
+    padding: 2rem 1.5rem;
+  }
+  .essay-card:hover {
+    margin: 0 -0.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
   }
 }

@@ -1,19 +1,39 @@
 {{- define "main" }}
 
-<article class="post-single">
-  <header class="post-header">
-    <h1 class="post-title entry-hint-parent">
-      {{ .Title }}
-    </h1>
-  </header>
-
-  {{- if .Content }}
-  <div class="post-content">
-    {{- if not (.Param "disableAnchoredHeadings") }}
-    {{- partial "anchored_headings.html" .Content -}}
-    {{- else }}{{ .Content }}{{ end }}
+<div class="home-layout">
+  <div class="home-left">
+    <div class="home-intro">
+      {{ .Content }}
+    </div>
   </div>
-  {{- end }}
-</article>
 
-{{- end }}{{/* end main */}}
+  <div class="home-right">
+    <h2 class="essays-header">Essays</h2>
+    <div class="essay-cards">
+
+      <a href="/manifesto/" class="essay-card">
+        <span class="essay-number">01.</span>
+        <h3 class="essay-card-title">Human OS for AI</h3>
+        <p class="essay-card-subtitle"><em>The missing multiplier between AI investment and AI returns</em></p>
+        <p class="essay-card-desc">Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it. This paper names the problem and defines a working architecture.</p>
+      </a>
+
+      <a href="/human-element/" class="essay-card">
+        <span class="essay-number">02.</span>
+        <h3 class="essay-card-title">What Kind of Humans</h3>
+        <p class="essay-card-subtitle"><em>The leadership choice that shapes who your people become</em></p>
+        <p class="essay-card-desc">As a leader, you shape who your people become. Two archetypes emerge. The Optimized Operator and the Perspective-Holder. One is a trap. One is the prize.</p>
+      </a>
+
+      <a href="/borrowed-time/" class="essay-card">
+        <span class="essay-number">03.</span>
+        <h3 class="essay-card-title">Borrowed Time</h3>
+        <p class="essay-card-subtitle"><em>The window to build human readiness is closing</em></p>
+        <p class="essay-card-desc">The intelligence is compounding. The window to build synchronized human systems is closing faster than most leaders realize. Every quarter you wait, the deficit compounds.</p>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+{{- end }}

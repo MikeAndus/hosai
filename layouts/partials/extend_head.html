@@ -1,105 +1,349 @@
-<!-- Clean typography reset - system fonts, no dependencies -->
+<!-- Human-Machine Typography System -->
+<!-- IBM Plex Mono + Georgia -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
 <style>
-  /* ===== CLEAN RESET ===== */
+  /* ===== HUMAN-MACHINE TYPOGRAPHY SYSTEM ===== */
+
   :root {
-    --bg: #FAF5EA;
-    --text: #1A064B;
-    --text-muted: #AA988F;
-    --border: #DCD6F7;
-    --accent: #1A064B;
+    --font-body: Georgia, "Times New Roman", serif;
+    --font-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+    --color-text: #1A064B;
+    --color-bg: #FFFFFF;
+    --color-muted: #6B6B6B;
+    --color-border: #E5E5E5;
+    --max-width: 640px;
   }
 
   html, body {
-    background-color: var(--bg) !important;
-    color: var(--text) !important;
+    background-color: var(--color-bg) !important;
+    color: var(--color-text) !important;
   }
 
-  body {
-    font-family: Georgia, 'Times New Roman', serif !important;
+  /* ===== ESSAY PAGE STYLES ===== */
+
+  /* Essay title - 32px entry point */
+  h1.post-title,
+  .post-single .post-header h1 {
+    font-family: "IBM Plex Mono", monospace !important;
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: #1A064B !important;
+    margin: 0 0 0.15rem 0 !important;
+    padding: 0 !important;
+  }
+
+  .post-single .post-header {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* Essay body copy */
+  .post-content {
+    font-family: var(--font-body) !important;
     font-size: 18px !important;
-    line-height: 1.75 !important;
+    line-height: 1.6 !important;
+    color: var(--color-text) !important;
   }
 
-  /* Headlines - Georgia */
-  h1, h2, h3, h4, h5, h6,
-  .post-title,
-  .post-single .post-title,
-  article h1, article h2, article h3 {
-    font-family: Georgia, 'Times New Roman', serif !important;
-    color: var(--text) !important;
-    font-weight: normal !important;
+  .post-content p,
+  .post-content li {
+    font-family: var(--font-body) !important;
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+    color: var(--color-text) !important;
   }
 
-  .post-single .post-title {
-    font-size: 2.75rem !important;
-    line-height: 1.15 !important;
-    letter-spacing: -0.02em !important;
-    margin-bottom: 0.5rem !important;
+  /* Essay section headers - 14px navigation, red */
+  .post-content h2 {
+    font-family: var(--font-mono) !important;
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #E85D3B !important;
+    margin-top: 3rem !important;
+    margin-bottom: 1.5rem !important;
+    padding-top: 0 !important;
+    border-top: none !important;
   }
 
-  /* Nav - system sans */
-  .site-title,
-  .site-title a,
-  nav, nav a,
-  .menu-inline a,
-  .menu-dropdown a,
-  .site-byline {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  .post-content h3 {
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: var(--color-text) !important;
+    margin-top: 2rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  /* Strong text */
+  .post-content strong,
+  .post-content b {
+    font-weight: 700 !important;
+    color: var(--color-text) !important;
+  }
+
+  /* Italic text */
+  .post-content em,
+  .post-content i {
+    font-style: italic !important;
   }
 
   /* Links */
-  a { color: var(--text) !important; }
-  a:hover { color: var(--accent) !important; opacity: 1 !important; }
-
-  /* Muted text */
-  .site-byline, .essay-date, time, .post-meta {
-    color: var(--text-muted) !important;
+  .post-content a {
+    color: var(--color-text) !important;
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 
-  /* Borders */
-  .header, hr, .footer {
-    border-color: var(--border) !important;
+  .post-content a:hover {
+    text-decoration: none;
   }
 
-  /* Remove lavender/periwinkle */
-  .menu-inline a, nav a {
-    border-color: var(--border) !important;
-    background-color: transparent !important;
-  }
-  .menu-inline a:hover, nav a:hover, .menu-inline a.active {
-    background-color: var(--border) !important;
-  }
-
-  /* Thesis box */
-  .post-content > div[style*="background"] {
-    background-color: rgba(0,0,0,0.03) !important;
-    border: 1px solid var(--border) !important;
-  }
-
-  /* Mark/highlight */
-  mark {
-    background-color: rgba(166, 93, 63, 0.15) !important;
-    color: var(--text) !important;
+  /* Horizontal rules - match page frame */
+  .post-content hr,
+  .post-single .post-content hr {
+    border: none !important;
+    height: 1px !important;
+    background-color: #E5E5E5 !important;
+    margin: 2.5rem 0 !important;
   }
 
   /* Tables */
-  table, th, td {
-    border-color: var(--border) !important;
-  }
-  th {
-    background-color: rgba(0,0,0,0.03) !important;
-  }
-
-  /* Footer */
-  .footer {
-    background-color: var(--bg) !important;
-    color: var(--text-muted) !important;
+  .post-content table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 2rem 0 !important;
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
   }
 
-  /* Selection */
-  ::selection {
-    background-color: rgba(166, 93, 63, 0.2) !important;
-    color: var(--text) !important;
+  .post-content th,
+  .post-content td {
+    padding: 0.75rem 1rem !important;
+    text-align: left !important;
+    border: 1px solid var(--color-border) !important;
+    color: var(--color-text) !important;
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
+  }
+
+  .post-content th {
+    font-weight: 600 !important;
+    background: #F8F8F8 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  /* Archetype boxes */
+  .post-content div[style*="border-left"] {
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.02em !important;
+    padding: 1.25rem 1.5rem !important;
+    margin: 1.5rem 0 !important;
+    border-left: 2px solid var(--color-text) !important;
+    background: #F8F8F8 !important;
+    color: var(--color-text) !important;
+  }
+
+  /* Blockquotes */
+  .post-content blockquote {
+    border-left: 2px solid var(--color-border) !important;
+    padding-left: 1.5rem !important;
+    margin: 2rem 0 !important;
+    font-style: italic !important;
+    color: var(--color-text) !important;
+  }
+
+  /* Lists - archetype box style */
+  .post-content ol {
+    font-family: "IBM Plex Mono", monospace !important;
+    font-size: 13px !important;
+    margin: 1.5rem 0 !important;
+    padding: 1.25rem 1.5rem 1.25rem 2.5rem !important;
+    background-color: #F8F8F8 !important;
+    border-left: 3px solid #1A064B !important;
+    line-height: 1.5 !important;
+  }
+
+  .post-content ol li {
+    font-family: "IBM Plex Mono", monospace !important;
+    font-size: 13px !important;
+    margin-bottom: 0.75em !important;
+    line-height: 1.5 !important;
+  }
+
+  .post-content ul {
+    font-family: var(--font-body) !important;
+    font-size: 18px !important;
+    margin-bottom: 1.5em !important;
+    padding-left: 1.5rem !important;
+  }
+
+  .post-content ul li {
+    font-family: var(--font-body) !important;
+    font-size: 18px !important;
+    margin-bottom: 0.5em !important;
+  }
+
+  /* Hide anchor links */
+  .post-content .anchor {
+    display: none !important;
+  }
+
+  /* Date - first paragraph now */
+  .post-single .post-content p:first-of-type,
+  .post-single .post-content p:first-of-type span.essay-date {
+    font-family: "IBM Plex Mono", monospace !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #6B6B6B !important;
+    line-height: 1.5 !important;
+    margin: -0.25in 0 2rem 0 !important;
+  }
+
+  /* ===== ESSAY LAYOUT WITH TOC ===== */
+  .essay-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 3rem;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+    padding: 2.5rem 3rem;
+    border: 1px solid #E5E5E5;
+    background: #FFFFFF;
+    box-sizing: border-box;
+  }
+
+  .essay-toc {
+    position: sticky;
+    top: 2rem;
+    height: fit-content;
+    padding-top: 0.5rem;
+  }
+
+  .toc-label {
+    font-family: var(--font-mono) !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: var(--color-text) !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .toc-nav {
+    font-family: var(--font-mono) !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    color: #6B6B6B !important;
+  }
+
+  .toc-nav ol {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    counter-reset: toc-counter !important;
+  }
+
+  .toc-nav li {
+    margin-bottom: 0.75rem !important;
+    font-family: var(--font-mono) !important;
+    font-size: 12px !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: #6B6B6B !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 0.5rem !important;
+    counter-increment: toc-counter !important;
+  }
+
+  .toc-nav li::before {
+    content: counter(toc-counter, decimal-leading-zero) "." !important;
+    font-family: var(--font-mono) !important;
+    font-size: 10px !important;
+    font-weight: 400 !important;
+    color: #1A064B !important;
+    background-color: transparent !important;
+    border: 1px solid #E5E5E5 !important;
+    padding: 0.2rem 0.3rem !important;
+    line-height: 1 !important;
+    flex-shrink: 0 !important;
+  }
+
+  .toc-nav a {
+    color: #6B6B6B !important;
+    text-decoration: none !important;
+    transition: color 0.2s !important;
+  }
+
+  .toc-nav a:hover {
+    color: var(--color-text) !important;
+  }
+
+  /* Hide nested TOC levels */
+  .toc-nav ol ol {
+    display: none !important;
+  }
+
+  .essay-layout .post-single {
+    max-width: 640px;
+    margin-top: -0.125in;
+  }
+
+  /* Override main container when essay-layout is present */
+  .main:has(.essay-layout) {
+    padding: 2rem 0 !important;
+    max-width: none !important;
+  }
+
+  /* Mobile */
+  @media (max-width: 900px) {
+    .essay-layout {
+      grid-template-columns: 1fr !important;
+      gap: 2rem !important;
+      padding: 1.5rem !important;
+      margin: 0 1rem 1rem 1rem !important;
+      border: 1px solid #E5E5E5 !important;
+    }
+
+    .essay-toc {
+      position: relative !important;
+      top: 0 !important;
+      border-bottom: 1px solid var(--color-border) !important;
+      padding-bottom: 1.5rem !important;
+      margin-bottom: 1rem !important;
+    }
+
+    .page-header h1 {
+      font-size: 24px !important;
+    }
+    .post-content {
+      font-size: 16px !important;
+    }
+    .post-content p,
+    .post-content li {
+      font-size: 16px !important;
+    }
+    .post-content h2 {
+      font-size: 13px !important;
+    }
+    .post-content h3 {
+      font-size: 12px !important;
+    }
   }
 </style>
 
