@@ -1,0 +1,48 @@
+{{- define "main" }}
+
+<div class="essay-layout">
+  <aside class="essay-toc">
+    <div class="toc-label">CONTENTS</div>
+    <nav class="toc-nav">
+      <ol>
+        <li><a href="#the-architects-speak">The Architects Speak</a></li>
+        <li><a href="#beyond-application-the-human-blowback">Human Blowback</a></li>
+        <li><a href="#2025-agents-everywhere-and-nowhere">2025</a></li>
+        <li><a href="#2026-foundations-start-to-crack">2026</a></li>
+        <li><a href="#2027-the-dam-breaks">2027</a></li>
+        <li><a href="#the-divergence">The Divergence</a></li>
+        <li><a href="#the-tracker">The Tracker</a></li>
+        <li><a href="#the-rules">The Rules</a></li>
+        <li><a href="#counterpoint">Counterpoint</a></li>
+      </ol>
+    </nav>
+  </aside>
+
+  <article class="post-single">
+    <header class="post-header">
+      {{ partial "breadcrumbs.html" . }}
+      <h1 class="post-title entry-hint-parent">
+        {{ .Title }}
+      </h1>
+    </header>
+
+    {{- if .Content }}
+    <div class="post-content">
+      {{- if not (.Param "disableAnchoredHeadings") }}
+      {{- partial "anchored_headings.html" .Content -}}
+      {{- else }}{{ .Content }}{{ end }}
+    </div>
+    {{- end }}
+
+    <footer class="post-footer">
+      {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
+      <ul class="post-tags">
+        {{- range ($.GetTerms $tags) }}
+        <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+    </footer>
+  </article>
+</div>
+
+{{- end }}{{/* end main */}}
