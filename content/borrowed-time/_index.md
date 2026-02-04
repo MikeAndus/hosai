@@ -31,15 +31,9 @@ In 1973, Richard Nixon created the Office of Net Assessment, led by Andrew Marsh
 
 His genius wasn't in forecasting specific outcomes. It was in recognizing patterns early — and turning them into strategic action.
 
-I published this assessment in April 2025, built in that spirit. Not prediction. Collective pattern recognition. Four inputs:
+I published this assessment in April 2025, built in that spirit. Not prediction. Collective pattern recognition.
 
-— *AI 2027 report:* 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, Google DeepMind
-
-— *Primary interviews:* Hundreds of hours of transcripts from Elon Musk, Sam Altman, Dario Amodei, Jensen Huang
-
-— *Aggregated forecasts:* Synthesis from AI labs on hardware acceleration, algorithmic breakthroughs, labor shifts
-
-— *Countdown:* Kuhn's paradigm shifts, Perez's technological revolutions — mapping where we are now
+Four inputs: The AI 2027 report, built on 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, and Google DeepMind. Hundreds of hours of primary interview transcripts from Elon Musk, Sam Altman, Dario Amodei, and Jensen Huang. Aggregated forecasts from AI labs on hardware acceleration, algorithmic breakthroughs, and labor shifts. And a countdown framework drawing on Thomas Kuhn's paradigm shifts and Carlota Perez's technological revolutions to map where we are now.
 
 The following is what I saw then, updated with what's happened since.
 
