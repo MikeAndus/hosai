@@ -59,11 +59,13 @@ The immune response is already visible:
 
 — *Public protests:* [Pause AI staged coordinated protests across 13 countries](https://time.com/6977680/ai-protests-international/)
 
-— *Labor organizing:* The 2024 Hollywood writers' strike set the template
+— *Labor organizing:* The 2024 Hollywood writers' strike set the template; [200+ union members convened in Sacramento](https://calmatters.org/economy/technology/2025/01/unions-plot-ai-strategy/) to strategize for upcoming fights
 
-— *Linguistic softening:* Corporations rebrand AI as "co-pilots" rather than replacements
+— *Legal action:* [70+ copyright lawsuits](https://copyrightalliance.org/ai-copyright-lawsuit-developments-2025/) filed against AI companies; 200+ artists including Billie Eilish and Stevie Wonder signed open letters targeting AI music generators
 
-— *Anticipatory resistance:* Pushback rising before full displacement, not after
+— *Regulatory enforcement:* [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) prohibitions took effect February 2025, full enforcement August 2026
+
+— *Political momentum:* Sanders and Ocasio-Cortez called for a pause on "unregulated sprint to develop and deploy AI"
 
 The technical implementation is the easy part. The human adaptation is where it breaks.
 
