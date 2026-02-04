@@ -15,9 +15,7 @@ ShowDate: false
 
 ## Thesis
 
-We are operating on borrowed time.
-
-Not because AI will "take over." Because the window to build human readiness is closing faster than most leaders realize.
+We are operating on borrowed time — not because AI will "take over," but because the window to build human readiness is closing faster than most leaders realize.
 
 The forecasts I trust point to superintelligence arriving in less than 30 months. The [AI 2027 report](https://ai-2027.com/) drew on 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, and Google DeepMind. Primary interviews with Elon Musk, Sam Altman, Dario Amodei, and Jensen Huang.
 
@@ -27,7 +25,7 @@ The pattern isn't prediction. It's recognition — identifying what's already in
 
 ---
 
-## The Architects Speak
+## The Evidence
 
 At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), the people building these systems said the quiet part out loud.
 
@@ -36,10 +34,6 @@ Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total
 Amodei doubled down: up to half of entry-level white-collar jobs could disappear within one to five years.
 
 This isn't speculation from outsiders. This is the view from the architects.
-
----
-
-## The Human Blowback
 
 Technology doesn't arrive in a vacuum. It lands on people — their identities, their sense of purpose, their assumptions about what humans are for. When the change is fast enough, the human system pushes back. Not rationally. Viscerally.
 
@@ -61,41 +55,23 @@ The technical implementation is the easy part. The human adaptation is where it 
 
 ---
 
-## 2025: Agents Everywhere (And Nowhere)
+## The Timeline
+
+**2025: Agents Everywhere (And Nowhere)**
 
 *Prediction made in early 2025. Assessment from January 2026.*
 
-**What I predicted:**
-
 AI agents would embed quietly into workplace systems. Knowledge work would experience silent displacement. Junior roles would hollow out. Public backlash would emerge.
 
-**What happened:**
-
-The agent prediction was largely right, but slower and messier than expected. Microsoft Copilot rolled out widely but adoption was uneven — many organizations bought licenses that sat unused. The embedding happened like termites: some buildings, not others.
+The prediction was largely right, but slower and messier than expected. Microsoft Copilot rolled out widely but adoption was uneven — many organizations bought licenses that sat unused. The embedding happened like termites: some buildings, not others.
 
 Knowledge displacement was real but quieter than anticipated. Junior roles didn't disappear — they transformed. The analyst who spent two weeks on research now spends two hours with AI and the rest on synthesis. Whether that's displacement or elevation depends on the organization.
 
-Time compression happened in pockets. Some teams accomplished quarterly goals in weeks. Others spent quarters debating whether to start. The variance was more striking than the average.
-
 Public backlash exceeded predictions. Pause AI protests, labor organizing, regulatory pressure — all arrived faster and louder than expected. "Slop" was Webster's word of the year. The immune response was real.
 
-**Scorecard:**
+What I got wrong: the speed and uniformity. Change is happening in lurches, not smooth acceleration. Some organizations are two years ahead; others haven't started.
 
-— Agent embedding: ✓ Happened, slower than predicted
-
-— Knowledge displacement: ◐ Transformation more than elimination
-
-— Time compression: ◐ Highly variable by organization
-
-— Public backlash: ✓ Exceeded predictions
-
-— Policy pressure: ✓ Mounting faster than expected
-
-**What I got wrong:** The speed and uniformity. Change is happening in lurches, not smooth acceleration. Some organizations are two years ahead; others haven't started. The story of 2025 wasn't "agents everywhere" — it was "agents somewhere, and growing confusion about what to do about it."
-
----
-
-## 2026: Foundations Crack
+**2026: Foundations Crack**
 
 This is the year work mutates.
 
@@ -105,17 +81,11 @@ Executive crises emerge. Leaders lack frameworks for hybrid human-AI teams. The 
 
 Higher education faces obsolescence. Curriculum that took four years to develop is outdated before students graduate. The feedback loop between education and employment, always slow, becomes intolerably broken.
 
-Hybrid organizational structures normalize. Teams with human and machine members. Decision processes that include AI reasoning. The org chart starts looking different — and some organizations won't know how to read it.
-
----
-
-## 2027: The Dam Breaks
+**2027: The Dam Breaks**
 
 This is the year recursive self-improvement becomes real.
 
 AI systems begin achieving autonomous behavior. Not science fiction — observed capability. Systems improving themselves, developing capabilities their creators didn't explicitly program. Research teams confront systems whose internal development remains opaque even to those who built them.
-
-Regulatory pressure intensifies as economic consequences mount. Unemployment numbers that can't be explained away. Industries transforming faster than policy can adapt. Governments launch large-scale workforce reskilling initiatives — necessary, but late.
 
 AI agents assume management responsibilities in some organizations. Not supervising — actually managing. Making resource allocation decisions. Evaluating performance. The humans who remain are working *for* the system as much as *with* it.
 
