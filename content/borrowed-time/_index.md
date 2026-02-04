@@ -33,7 +33,7 @@ His genius wasn't in forecasting specific outcomes. It was in recognizing patter
 
 I published this assessment in April 2025, built in that spirit. Not prediction. Collective pattern recognition.
 
-Four inputs: The AI 2027 report, built on 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, and Google DeepMind. Hundreds of hours of primary interview transcripts from Elon Musk, Sam Altman, Dario Amodei, and Jensen Huang. Aggregated forecasts from AI labs on hardware acceleration, algorithmic breakthroughs, and labor shifts. And a countdown framework drawing on Thomas Kuhn's paradigm shifts and Carlota Perez's technological revolutions to map where we are now.
+Four inputs: The [AI 2027 report](https://ai-2027.com/), built on 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, and Google DeepMind. Hundreds of hours of primary interview transcripts from Elon Musk, Sam Altman, Dario Amodei, and Jensen Huang. Aggregated forecasts from AI labs on hardware acceleration, algorithmic breakthroughs, and labor shifts. And a countdown framework drawing on Thomas Kuhn's paradigm shifts and Carlota Perez's technological revolutions to map where we are now.
 
 The following is what I saw then, updated with what's happened since.
 
