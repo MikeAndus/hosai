@@ -57,13 +57,13 @@ This isn't speculation from outsiders. This is the view from the architects.
 
 Technology doesn't arrive in a vacuum. It lands on people — their identities, their sense of purpose, their assumptions about what humans are for. When the change is fast enough, the public pushes back. Not rationally. Viscerally.
 
-38% of workers feel stressed due to the threat AI poses to their income. But income is the surface. Underneath: an identity crisis. What happens when the thing you spent decades mastering can be done by a machine in seconds?
+[38% of workers](https://www.apa.org/pubs/reports/work-in-america/2023-work-america-ai-monitoring) feel stressed due to the threat AI poses to their income. But income is the surface. Underneath: an identity crisis. What happens when the thing you spent decades mastering can be done by a machine in seconds?
 
-The World Economic Forum projects 92 million jobs displaced globally by 2030. The transition isn't smooth. It's turbulent — psychological, social, cultural.
+The World Economic Forum projects [92 million jobs displaced](https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/) globally by 2030. The transition isn't smooth. It's turbulent — psychological, social, cultural.
 
 The immune response is already visible:
 
-— *Public protests:* Pause AI staged coordinated protests across 13 countries
+— *Public protests:* [Pause AI staged coordinated protests across 13 countries](https://time.com/6977680/ai-protests-international/)
 
 — *Labor organizing:* The 2024 Hollywood writers' strike set the template
 
