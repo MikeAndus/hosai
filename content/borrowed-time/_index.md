@@ -55,7 +55,7 @@ Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total
 
 This isn't speculation from outsiders. This is the view from the architects.
 
-Technology doesn't arrive in a vacuum. It lands on people — their identities, their sense of purpose, their assumptions about what humans are for. When the change is fast enough, the human system pushes back. Not rationally. Viscerally.
+Technology doesn't arrive in a vacuum. It lands on people — their identities, their sense of purpose, their assumptions about what humans are for. When the change is fast enough, the public pushes back. Not rationally. Viscerally.
 
 38% of workers feel stressed due to the threat AI poses to their income. But income is the surface. Underneath: an identity crisis. What happens when the thing you spent decades mastering can be done by a machine in seconds?
 
