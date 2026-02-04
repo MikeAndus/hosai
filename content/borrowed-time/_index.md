@@ -25,6 +25,26 @@ The pattern isn't prediction. It's recognition — identifying what's already in
 
 ---
 
+## Backstory
+
+In 1973, Richard Nixon created the Office of Net Assessment, led by Andrew Marshall — the "Yoda of the Pentagon." For decades, Marshall's role wasn't to react to crises. It was to anticipate them. He built frameworks for long-range competition, identifying slow-moving shifts that would later define entire eras.
+
+His genius wasn't in forecasting specific outcomes. It was in recognizing patterns early — and turning them into strategic action.
+
+I published this assessment in April 2025, built in that spirit. Not prediction. Pattern recognition. Four inputs:
+
+— *AI 2027 report:* 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, Google DeepMind
+
+— *Primary interviews:* Hundreds of hours of transcripts from Musk, Altman, Amodei, Huang
+
+— *Aggregated forecasts:* Synthesis from AI labs on hardware acceleration, algorithmic breakthroughs, labor shifts
+
+— *Social impact analysis:* Kuhn's paradigm shifts, Perez's technological revolutions — mapping where we are now
+
+The following is what I saw then, updated with what's happened since.
+
+---
+
 ## The Evidence
 
 At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), the people building these systems said the quiet part out loud.
