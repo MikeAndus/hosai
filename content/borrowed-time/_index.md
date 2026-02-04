@@ -39,7 +39,7 @@ I published this assessment in April 2025, built in that spirit. Not prediction.
 
 — *Aggregated forecasts:* Synthesis from AI labs on hardware acceleration, algorithmic breakthroughs, labor shifts
 
-— *Social impact analysis:* Kuhn's paradigm shifts, Perez's technological revolutions — mapping where we are now
+— *Countdown:* Kuhn's paradigm shifts, Perez's technological revolutions — mapping where we are now
 
 The following is what I saw then, updated with what's happened since.
 
