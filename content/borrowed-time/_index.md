@@ -51,9 +51,7 @@ The following is what I saw then, updated with what's happened since.
 
 At [Davos 2026](https://www.youtube.com/watch?v=9Zz2KrBDXUo), the people building these systems said the quiet part out loud.
 
-Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total replacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks a crisis already in motion.
-
-Amodei doubled down: up to half of entry-level white-collar jobs could disappear within one to five years.
+Anthropic CEO Dario Amodei projected "Nobel-level" AI intelligence and the total replacement of software engineers within 6 to 12 months. Google DeepMind CEO Demis Hassabis put 50% odds on human-level AI by 2030. Both warned of a "lag" in labor statistics that masks a crisis already in motion. Amodei doubled down: up to half of entry-level white-collar jobs could disappear within one to five years.
 
 This isn't speculation from outsiders. This is the view from the architects.
 
