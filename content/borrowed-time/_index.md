@@ -35,7 +35,7 @@ I published this assessment in April 2025, built in that spirit. Not prediction.
 
 — *AI 2027 report:* 25 tabletop exercises with 100+ experts from OpenAI, Anthropic, Google DeepMind
 
-— *Primary interviews:* Hundreds of hours of transcripts from Musk, Altman, Amodei, Huang
+— *Primary interviews:* Hundreds of hours of transcripts from Elon Musk, Sam Altman, Dario Amodei, Jensen Huang
 
 — *Aggregated forecasts:* Synthesis from AI labs on hardware acceleration, algorithmic breakthroughs, labor shifts
 
