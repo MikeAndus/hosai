@@ -3,7 +3,7 @@ title: "Our Third Option"
 description: "The frame that both doom and utopia miss"
 og_description: "Why meaningful participation in AI is the alternative to doom and utopia — and why it won't stay optional. A practitioner's case for the third option."
 date: 2026-02-06
-lastmod: 2026-02-07
+lastmod: 2026-02-10
 draft: false
 ShowReadingTime: false
 ShowWordCount: false
@@ -20,65 +20,63 @@ schema_description: "Why meaningful participation in AI is the alternative to do
 
 <div class="essay-break">·  ·  ·</div>
 
-<span class="drop-cap">L</span>ast year, a workforce summit hosted thousands of leaders responsible for hundreds of thousands more.
+<span class="drop-cap">L</span>ast year, a workforce summit hosted thousands of leaders.
 
 I joined a Stanford professor and a university provost on a panel. The topic: AI's impact on jobs. The keynote had already delivered the verdict. Artificial intelligence will surpass human intelligence sooner than we think. Most knowledge work will be automated. The labor market won't survive.
 
-Dystopia drenched the main stage and panels. A utopian undercurrent worked the product pavilion. One founder showed me an AI system that would close the achievement gap on its own. The promise: learning modules tailored to every student, delivered by AI, no teacher required. If content alone taught anyone anything, libraries would have closed the gap centuries ago.
-Both sides were selling the same thing.
+The main stage ran on doom. The product pavilion ran on promise. One founder showed me an AI system that would close the achievement gap on its own. Learning modules tailored to every student, delivered by AI, no teacher required.
 
-Dystopia tells you not to invest in people because the jobs won't exist. Utopia tells you not to lead because the machine will handle it. Both offer certainty in a moment that has none.
+Both sides were selling the same thing. Dystopia tells you not to invest in people because the jobs won't exist. Utopia tells you not to lead because the machine will handle it. Both describe what the technology will do to you.
 
-AI as dystopia or utopia. There's a third option, and a reason it's so hard to see.
+*Neither asks what you will do with it.*
 
-Marshall McLuhan, the oracle who studied what technology does to people, foretold why: a "deep-seated repugnance" against understanding the forces shaping our world, because understanding involves "far too much responsibility for our actions."
+That same week, we launched Andus Labs. It opened with a video: *[Hope is a funny thing.](https://blog.google/technology/ai/thomas-story-alexander-disease/)* Thomas Wagner, a marketing manager at YouTube. In 2023, his seven-month-old son Max had a seizure, then another. Three weeks of tests ended with a diagnosis: Alexander disease, a rare, fatal neurodegenerative disorder with no cure and a life expectancy of five to ten years.
 
-<div class="essay-break">·  ·  ·</div>
+Wagner had no medical credentials or access to research labs. But he had something that could close the distance on both: the same AI the rest of us have. He opened Gemini and started asking questions. It returned research papers and medical terminology he had no training to read. He kept pushing. Each exchange sharpened the next question. He carried what he learned to the researchers who could act on it.
 
-That same week, we launched Andus Labs. It opened with a video. Thomas Wagner. A marketing manager at YouTube. In 2023, his seven-month-old son Max had a seizure. Then another. Three weeks of tests and waiting ended with a diagnosis: Alexander disease, a rare, fatal neurodegenerative disorder. No treatment. No cure. Life expectancy of five to ten years. Wagner opened the video: *[Hope is a funny thing.](https://blog.google/technology/ai/thomas-story-alexander-disease/)*
+His emails were so thorough that Pranam Chatterjee, a biomedical engineer at Duke, thought he was talking to a colleague. Wagner called it "connecting things that are just lying around unconnected."
 
-When the doctors told him there was nothing to be done, he decided there was something he *must* do.
-
-He opened Gemini with a question: what is Alexander disease? It returned research papers and medical terminology that would take years to learn. He kept asking. Gemini kept teaching. Piece by piece, it became the patient tutor in the dark of night, the house quiet and fear deafening.
-
-Wagner brought what he learned to doctors. His emails were so thorough that Pranam Chatterjee, a biomedical engineer at Duke, thought he was talking to a colleague. "Everything I would have normally asked someone who was describing a disease to me, he had already answered."
-
-Wagner called it "connecting things that are just lying around unconnected." Scientists had identified targets for Alexander disease years earlier and moved on. Drugs for those targets existed by 2024. Nobody had put the two together.
-
-He kept reaching out. New lines of research opened. He secured a $100,000 grant, then an NIH grant for $1.25 million. Ten labs are now investigating Alexander disease. A year earlier, almost none.
-
-Wagner still goes to marketing meetings at YouTube. The research happens at night.
-
-When the video ended, people leaned forward, some wiping tears. I've been in hundreds of these rooms. Nobody cries. On the main stage at a future of work event, they heard a forecast. Doors closing. At Andus Labs, they watched a father pry them open, door after door. The energy in that room was the opposite of everything on stage.
+The protein that causes Alexander disease, GFAP, is also pathologically elevated in Alzheimer's. Researchers in rare pediatric neurology and in Alzheimer's had no reason to talk to each other. Wagner, learning both fields through Gemini, saw what neither could see alone. Nobody had put the two together. Wagner did. Ten labs are now investigating Alexander disease. A year earlier, none.
 
 <div class="essay-break">·  ·  ·</div>
 
-The third option changes the person.
+A month after the Andus Labs launch, we brought people from around the world together for an event called "AfterNow." It took on a question most AI summits overlook: what do humans do with AI now?
 
-Wagner had no medical credentials or access to research labs. He had a seven-month-old, a diagnosis, and the same AI the rest of us have. He didn't stop at the first answer. He carried what he found to the research teams who could act on it.
+The program included Brian Eno, the musician and artist; Nicholas Thompson of *The Atlantic*; MIT neuroscientist Nataliya Kosmyna; and Esther Dyson, one of the earliest investors in the modern internet. Julia Dixon closed it. A year earlier, she wouldn't have been in the room.
 
-The economist in New Orleans offered doom. The product founder offered utopia. Both described what the technology would do. Wagner is the third option for what he did with it. The knowledge he needed was inside institutions he couldn't access. AI closed the distance.
+Dixon was a cultural strategist at my previous agency. On weekends, she helped kids write college essays. Half a dozen clients. She saw the same problem every cycle: a student with something worth saying, flattening it into safe admissions language. She wasn't a coder and had never raised capital or built a product.
 
-Wagner's case is extreme. The structural change underneath it is not. Julia Dixon was a cultural strategist at my previous agency. She spent weekends helping kids write college essays. She wasn't a coder and had never built a product. She asked ChatGPT. It became her engineering partner and her coach for raising capital.
+She asked ChatGPT if it could help her build something better. First about how to build a product, then about fundraising, then decisions to be made no one had prepared her to make.
 
-The weekend project became [ESAI](https://www.esai.ai), a platform serving half a million students who need a way to present themselves genuinely. Mark Cuban invested. Betaworks selected her for their [agents camp](https://www.betaworks.com/camp). Every week I watch someone cross a boundary they assumed was fixed. Most haven't tested theirs.
+The side hustle became [ESAI](https://www.esai.ai), a platform serving half a million students with a larger mission: help Gen Z tell their stories without the admissions filter. She pitched it on Shark Tank, a cultural strategist who had learned to code from a chatbot, pitching Mark Cuban. He invested. She applied to one of the most competitive AI camps for new entrepreneurs. [Betaworks](https://www.betaworks.com/camp) selected her.
+After a day of ideas and theory, Dixon closed with a story about doing. It hit hardest.
 
-Wagner had no choice. Dixon had a side project she couldn't let go of. Most people reading this have neither crisis nor obsession. They have a role that works, a career built on expertise the market used to protect, and a growing suspicion that the protection is ending. That suspicion is the problem. It's enough.
+*That's the Third Option: make something meaningful.*
 
-The third option is harder than doom or utopia.
+<div class="essay-break">·  ·  ·</div>
 
-Both are positions you can hold from a chair. There's a version of doom that doesn't look like doom. It looks like a mortgage, two kids approaching college, spending to your means. You built the life you were told to build. You landed roles that feel inevitable because they've always been there.
+The boundaries that feel the most fixed are the ones in our heads. Wagner has no choice. Dixon has a problem she can't let go of. Many of us have neither crisis nor obsession to act on. We have a role that works, a career built on expertise the market used to protect, and a growing suspicion that the protection is ending. That suspicion is the *starting point to move.*
 
-The economist's forecast will land harder than anyone in that room wants to hear.
-I've sat in that chair. Utopia or dystopia feel like clarity. Both are an excuse to sit still.
+Marshall McLuhan studied what technology does to people. He described the blockage to act decades ago: a "deep-seated repugnance" against understanding the forces reshaping our world, because understanding demands "far too much responsibility for our actions." Doom and utopia are appeals to that repugnance. Both say the outcome is decided. Both say responsibility is not yours to take.
 
-The way out starts smaller than Wagner. It starts the first time you take something meaningful to the machine. Not a parlor trick, not a rewritten email, but the question about your life you've been carrying around because asking it out loud would mean admitting you don't know. The harder part comes after. When the machine answers, knowing which part is yours.
+The Third Option requires you to act, which is why it's the hardest of the three.
 
-Max is three now. His disease is progressing. Ten labs are running.
-"He's a happy little man with a big personality," Wagner said. "He loves people a lot. We sometimes say he's the mayor because wherever we go, he needs to meet everyone."
+There is a version of doing fine that doesn't look like a problem. It looks like a mortgage, two kids approaching college, spending to your means. You built the life you were told to build. You landed roles that feel inevitable because they've always been there.
+
+Every few weeks a headline lands about your industry and you wonder how close it is. Then you close the tab and get back to work. The economist's forecast will land harder than anyone in that room wants to hear.
+
+I've sat in that chair. Doom and utopia both feel like the thinking is done. Both are positions you can hold without moving.
+
+Your way out won't arrive as a diagnosis or an obsession. It starts when you use AI to help you take on something important, the question you've been carrying because asking it out loud would mean admitting you don't know. The harder part comes after: understanding if the answer is right, and if so, how to act on it.
+
+Max is three now. "He's a happy little man with a big personality," Wagner said. "Wherever we go, he needs to meet everyone." His disease is progressing. Ten labs are running.
+
+Wagner continues to move. Will you?
 
 <div class="essay-break">·  ·  ·</div>
 
 <p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/human-element/">Authorship Watch</a> — What AI does to the person holding the pen. And what it takes to keep steering.</p>
 
-<p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20Our%20Third%20Option&body=Our%20Third%20Option%20%E2%80%94%20The%20frame%20that%20both%20doom%20and%20utopia%20miss.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Frenaissance%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>
+<p class="essay-meta" style="margin-top: 1rem;"><em>If this story connected with you, consider sharing it with others.</em></p>
+
+<p class="essay-meta" style="margin-top: 0.5rem;"><a href="mailto:?subject=Worth%20reading%3A%20Our%20Third%20Option&body=Our%20Third%20Option%20%E2%80%94%20The%20frame%20that%20both%20doom%20and%20utopia%20miss.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Frenaissance%2F%0A%0ABy%20Chris%20Perry">Share this story →</a></p>
