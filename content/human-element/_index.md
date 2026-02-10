@@ -64,7 +64,7 @@ What I've described is a new grammar. It goes beyond anything in a corporate tra
 
 It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. I'll stay on it.
 
-What I'm working on isn't an essay. It's a mirror.
+What we're working on isn't an essay. It's a mirror.
 
 <div class="essay-break">·  ·  ·</div>
 
