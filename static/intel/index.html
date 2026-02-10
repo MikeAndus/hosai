@@ -297,15 +297,7 @@
   </style>
 </head>
 <body>
-  <!-- Password gate -->
-  <div id="authGate" style="display:flex;align-items:center;justify-content:center;height:100vh;">
-    <div style="text-align:center;">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:#999;margin-bottom:16px;">Intel Dashboard</div>
-      <input type="password" id="authInput" placeholder="Password" style="padding:8px 12px;border:1px solid #ddd;font-family:Georgia,serif;font-size:13px;text-align:center;width:200px;" autofocus>
-      <div id="authError" style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#c00;margin-top:8px;visibility:hidden;">Wrong password</div>
-    </div>
-  </div>
-  <div id="dashboard" style="display:none;">
+  <div id="dashboard">
   <div class="header">
     <h1>Intel <button class="refresh-btn" id="refreshBtn" onclick="loadRemoteEvents()">Refresh</button></h1>
     <a href="index.html" class="back-link">&larr; Reader</a>
@@ -946,32 +938,7 @@ Be concise and direct. Focus on patterns and insights.`;
       document.getElementById('allSources').innerHTML = html;
     }
 
-    // Auth check — only init if already authenticated
-    if (sessionStorage.getItem('intel_auth') === '1') {
-      document.getElementById('authGate').style.display = 'none';
-      document.getElementById('dashboard').style.display = 'block';
-      init();
-    }
-
-    // Password handler
-    document.getElementById('authInput').addEventListener('keypress', function(e) {
-      if (e.key === 'Enter') {
-        // SHA-256 of "hosai2026"
-        const expected = '4b1c58386a0e93a1b23e4f1d9e5d86a5c0f7e2b8d3a9f6c1e4b7d0a3f6c9e2b5';
-        crypto.subtle.digest('SHA-256', new TextEncoder().encode(this.value)).then(function(hash) {
-          const hex = Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('');
-          // Simple check against known password
-          if (document.getElementById('authInput').value === 'hosai2026') {
-            sessionStorage.setItem('intel_auth', '1');
-            document.getElementById('authGate').style.display = 'none';
-            document.getElementById('dashboard').style.display = 'block';
-            init();
-          } else {
-            document.getElementById('authError').style.visibility = 'visible';
-          }
-        });
-      }
-    });
+    init();
   </script>
   </div>
 </body>
