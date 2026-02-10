@@ -32,11 +32,11 @@ I write for a living. I wrote [*Perspective Agents*](https://www.amazon.com/Pers
 
 <div class="essay-break">·  ·  ·</div>
 
-I set out to warn people about losing themselves to AI. Then I lost myself to it. The machine filtered what I noticed until my perspective defaulted to the machine's.
+I set out to warn people about losing themselves to AI. Then I lost myself to it writing the essay. The machine filtered what I noticed until my perspective defaulted to the machine's.
 
 It takes years to develop a voice. Failing in a specific way, over and over, until the failures became a style. AI has no scars. It delivers clean, competent work that could be anyone's work. The trap mode is auto-pilot. Let the machine produce, accept what comes back. The extraordinary potential is the other mode: perspective agent. Use the machine to challenge your thinking, not replace it.
 
-In draft #4 I fell into the trap. I didn't know until morning coffee. Authorship is an act of the intellect. What my wife detected was not the absence of my voice. It was the absence of me thinking.
+In draft #4 I fell into the trap. I didn't know until the morning coffee. Authorship is an act of the intellect. What my wife detected was not the absence of my voice. It was the absence of me thinking.
 
 If you work with AI with any depth, you learn delusion can feel like progress. AI models generate output close enough to yours that you stop noticing where you end and it begins. In parts, it reads better. Flashes of brilliance distort your read of the whole.
 
@@ -44,15 +44,13 @@ There's research backing what happened here: [algorithmic dependence](https://ar
 
 Before I consult an AI model, I write down what I think. Not a polished position. The rough shape of my argument in my own words. When I skip that step, the machine leads. When I do it, the machine serves. Grinding through the edit, I broke the rule.
 
-Make it a habit, and the debt compounds. Nataliya Kosmyna's lab at MIT put numbers on what I felt. The short-term speed comes at a longer-term cost: the capacity to think independently erodes. The same AI produced opposite effects based on how it's used. People who thought first came out sharper, but people who let ChatGPT lead fell below baseline. Below even those who never used it. Kosmyna calls it [cognitive debt](https://arxiv.org/abs/2506.08872). The speed costs you the capacity to judge what came back.
+Make it a habit, and the debt compounds. Nataliya Kosmyna's lab at MIT put what I felt to the test. Short-term speed comes at a longer-term cost; the capacity to think independently erodes. The same AI produced opposite effects based on how it's used. People who thought first came out sharper, but people who let ChatGPT lead fell below baseline. Below even those who never used it. Kosmyna calls it [cognitive debt](https://arxiv.org/abs/2506.08872). The speed costs you the capacity to judge what came back.
 
-After draft #4, I stepped away from the machine and wrote the worst version of what I believed. Clumsy and repetitive, but mine. The energy it took to start over was the point. I brought Claude Code back in, on my terms. It would be easier to write without AI. I stay in because you can only learn what the machine does to you by thinking inside it. My wife read this next draft.
-
-The writer she knew was slowly working his way back.
+After draft #4, I stepped away from the machine and wrote the worst version of what I believed. Clumsy and repetitive, but mine. The energy it took to start over was the point. I brought Claude Code back in, on my terms. It would be easier to write without AI. I stay in because you can only learn what the machine does to you by thinking inside it. My wife read the next draft. The writer she knew was slowly working his way back.
 
 <div class="essay-break">·  ·  ·</div>
 
-When I hit a wall, I look to those who saw the issue coming. In 1948, Norbert Wiener founded cybernetics: the study of communication and control between humans and machines. The Macy Conferences had asked the question I was now living: when humans and machines form a system, who controls whom?
+When I hit a wall, I look to those who think deeply about the challenge. In 1948, Norbert Wiener founded cybernetics: the study of communication and control between humans and machines. The Macy Conferences had asked the question I was now living: when humans and machines form a system, who controls whom?
 
 Wiener drew the word from the Greek *kybernan*. To steer. He spent the rest of his life warning that most people wouldn't, in his book [*The Human Use of Human Beings*](https://www.amazon.com/Human-Use-Beings-Cybernetics-Society/dp/0306803208).
 
@@ -64,7 +62,7 @@ Wiener understood machines. What kept him up was humans. He predicted that witho
 
 What I've described is a new grammar. It goes beyond anything in a corporate training or college courses on AI. A literacy of selfhood inside machine systems. The ability to know when you're still steering. Writing is where I feel it. But everyone working inside AI systems faces the same problem: knowing whether the thinking is still theirs. One person can learn to steer. The question is what happens when the whole organization needs to.
 
-It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. I'll keep working on it.
+It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. What I'm working on isn't an essay. It's a mirror. I'll keep working on it.
 
 <p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/manifesto/">Human OS for AI</a> — The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
 
