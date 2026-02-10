@@ -97,6 +97,12 @@
       "url": "https://research.google/blog/collaborating-on-a-nationwide-randomized-study-of-ai-in-real-world-virtual-care/",
       "source": "Google Research",
       "addedAt": "2026-02-10T00:38:20.414Z"
+    },
+    {
+      "title": "What Counts As A Mind?",
+      "url": "https://www.noemamag.com/what-counts-as-a-mind",
+      "source": "Noema Magazine",
+      "addedAt": "2026-02-10T02:24:30.027Z"
     }
   ],
   "policy": [
@@ -129,6 +135,12 @@
       "url": "https://arstechnica.com/ai/2026/02/increase-of-ai-bots-on-the-internet-sparks-arms-race/",
       "source": "Ars Technica",
       "addedAt": "2026-02-10T00:34:34.450Z"
+    },
+    {
+      "title": "The Education Exchange: Public Education’s No Good, Very Bad Century (So Far)",
+      "url": "https://www.educationnext.org/the-education-exchange-public-educations-no-good-very-bad-century-so-far/",
+      "source": "Education Next",
+      "addedAt": "2026-02-10T02:20:38.978Z"
     }
   ],
   "tools": [
@@ -275,6 +287,18 @@
       "url": "https://www.informationweek.com/machine-learning-ai/what-vendors-don-t-tell-you-about-the-real-cost-of-ai",
       "source": "InformationWeek",
       "addedAt": "2026-02-10T00:39:31.252Z"
+    },
+    {
+      "title": "What does trustworthy AI look like in 2026?",
+      "url": "https://www.informationweek.com/machine-learning-ai/what-does-trustworthy-ai-look-like-in-2026-",
+      "source": "InformationWeek",
+      "addedAt": "2026-02-10T02:20:05.158Z"
+    },
+    {
+      "title": "When earnings calls demand AI ROI, how can CIOs meet the challenge?",
+      "url": "https://www.informationweek.com/it-management/when-earnings-calls-demand-ai-roi-how-can-cios-meet-the-challenge-",
+      "source": "InformationWeek",
+      "addedAt": "2026-02-10T02:22:15.115Z"
     }
   ],
   "ideas": [
@@ -361,6 +385,30 @@
       "url": "https://informationisbeautiful.net/",
       "source": "Hacker News",
       "addedAt": "2026-02-10T00:37:44.302Z"
+    },
+    {
+      "title": "A Beginner’s Reading List for Large Language Models for 2026",
+      "url": "https://machinelearningmastery.com/a-beginners-reading-list-for-large-language-models-for-2026/",
+      "source": "ML Mastery",
+      "addedAt": "2026-02-10T02:20:22.024Z"
+    },
+    {
+      "title": "At Age 25, Wikipedia Refuses to Evolve",
+      "url": "https://spectrum.ieee.org/wikipedia-at-25",
+      "source": "IEEE Spectrum",
+      "addedAt": "2026-02-10T02:21:59.261Z"
+    },
+    {
+      "title": "Securing Nonhuman Identities in Higher Education",
+      "url": "https://edtechmagazine.com/higher/article/2026/01/securing-nonhuman-identities-higher-education",
+      "source": "EdTech Magazine",
+      "addedAt": "2026-02-10T02:23:19.894Z"
+    },
+    {
+      "title": "What Counts As A Mind?",
+      "url": "https://www.noemamag.com/what-counts-as-a-mind",
+      "source": "Noema Magazine",
+      "addedAt": "2026-02-10T02:24:11.182Z"
     }
   ],
   "signals": [
@@ -441,6 +489,18 @@
       "url": "https://www.wired.com/story/hollywood-is-losing-audiences-to-ai-fatigue/",
       "source": "WIRED AI",
       "addedAt": "2026-02-10T00:34:54.671Z"
+    },
+    {
+      "title": "Why the infinite-scroll childhood may be coming to an end",
+      "url": "https://www.platformer.news/social-media-addiction-trial-eu-tiktok-investigation/",
+      "source": "Platformer",
+      "addedAt": "2026-02-10T02:18:59.398Z"
+    },
+    {
+      "title": "Can an AI Tool Help Students Disagree Better?",
+      "url": "https://www.chronicle.com/article/can-an-ai-tool-help-students-disagree-better",
+      "source": "Chronicle of Higher Ed",
+      "addedAt": "2026-02-10T02:21:20.823Z"
     }
   ],
   "news": [
@@ -527,6 +587,12 @@
       "url": "https://www.nytimes.com/2026/02/04/podcasts/moltbook-mania-explained.html",
       "source": "NYT Tech",
       "addedAt": "2026-02-10T00:36:57.364Z"
+    },
+    {
+      "title": "🔮 Moltbook is the most important place on the internet right now",
+      "url": "https://www.exponentialview.co/p/moltbook-is-the-most-important-place-on-the-internet",
+      "source": "Exponential View",
+      "addedAt": "2026-02-10T02:21:09.616Z"
     }
   ],
   "workforce": [
@@ -571,6 +637,12 @@
       "url": "https://hrexecutive.com/why-are-92-of-execs-unprepared-to-lead-change/",
       "source": "HR Executive",
       "addedAt": "2026-02-10T00:42:16.297Z"
+    },
+    {
+      "title": "Is Your Workplace Set Up for AI Agents?",
+      "url": "https://hbr.org/2026/01/is-your-workplace-set-up-for-ai-agents",
+      "source": "Harvard Business Review",
+      "addedAt": "2026-02-10T02:22:26.890Z"
     }
   ],
   "trends": [
@@ -639,6 +711,12 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/how-advertising-could-reshape-chatgpt-and-digital-marketing/",
       "source": "Knowledge at Wharton",
       "addedAt": "2026-02-10T00:35:18.843Z"
+    },
+    {
+      "title": "🔮 Davos 2026 and the end of the rules-based order",
+      "url": "https://www.exponentialview.co/p/davos-2026-and-the-end-of-the-rules",
+      "source": "Exponential View",
+      "addedAt": "2026-02-10T02:23:56.068Z"
     }
   ]
 }
