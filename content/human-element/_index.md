@@ -24,7 +24,7 @@ schema_description: "What happens to the person holding the pen when AI enters t
 
 On Friday around 2 AM, I shut it down. Opus 4.5 helped me rework it, tighten language, cut paragraphs I didn't see were dead. The sentences looked clean.
 
-Over coffee the next morning, I read it with my wife. The look on her face said everything: "I don't know who wrote this, but it's definitely not you." Three scenes, none of them connected. Every paragraph sounding right. None of them sounding like me. Five hours of work that read like twenty minutes of thinking. She surfaced the problem in one read. The writer was gone.
+Over coffee the next morning, I read it with my wife. The look on her face said everything: "I don't know who wrote this, but it's definitely not you." Three scenes, none of them connected. Every paragraph sounding right. None of them sounding like me. Five hours of work that read like twenty minutes of original thought. She surfaced the problem in one read. The writer was gone.
 
 Like all LLMs, Opus 4.5 can be a trap. It's good enough to sound right when it's wrong. Each pass, it told me the draft was improving. *The structure is tighter. The voice is landing.* At midnight, when you're looking for permission to stop, those words feel like the truth.
 
