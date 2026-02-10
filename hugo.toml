@@ -2,11 +2,11 @@ baseURL = 'https://humanreadiness.org/'
 languageCode = 'en-us'
 title = 'Chris Perry'
 theme = 'PaperMod'
-googleAnalytics = 'G-RY4PSWDL8E'
+googleAnalytics = 'G-LPTSL4FK1P'
 
 [services]
   [services.googleAnalytics]
-    ID = 'G-RY4PSWDL8E'
+    ID = 'G-LPTSL4FK1P'
 
 # Build settings
 enableRobotsTXT = true
