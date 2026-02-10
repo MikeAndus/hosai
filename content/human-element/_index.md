@@ -62,7 +62,7 @@ Wiener understood machines. What kept him up was humans. He predicted that witho
 
 What I've described is a new grammar. It goes beyond anything in a corporate training or college courses on AI. A literacy of selfhood inside machine systems. The ability to know when you're still steering. Writing is where I feel it. But everyone working inside AI systems faces the same problem: knowing whether the thinking is still theirs. One person can learn to steer. The question is what happens when the whole organization needs to.
 
-It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. I'll keep working on it.
+It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. I'll stay on it.
 
 What I'm working on isn't an essay. It's a mirror.
 
