@@ -1,0 +1,73 @@
+<svg viewBox="0 0 600 310" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="The Human OS Architecture">
+<style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600&amp;display=swap');</style>
+
+<!-- Background image -->
+<image href="architecture-bg.jpg" x="0" y="0" width="600" height="310" preserveAspectRatio="xMinYMin slice"/>
+
+<!-- Gradient overlay -->
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+<stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+<stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+<stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+</linearGradient>
+</defs>
+<rect width="600" height="310" fill="url(#fade)"/>
+
+<!-- ===== EQUATION HEADLINE ===== -->
+<text x="300" y="38" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="24" font-weight="600" letter-spacing="0.04em" fill="#1A064B">AI &#215; Human OS = ROI</text>
+<text x="300" y="56" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="500" letter-spacing="0.10em" fill="#1A064B">THE AI WORKS. THE HUMAN OS DOESN&#8217;T EXIST YET.</text>
+
+<line x1="40" y1="68" x2="560" y2="68" stroke="rgba(26,6,75,0.15)" stroke-width="0.5"/>
+
+<!-- ===== SECTION LABEL ===== -->
+<text x="52" y="90" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" letter-spacing="0.12em" fill="#E85D3B">THE HUMAN OS</text>
+
+<!-- ===== THE SIX IMPERATIVES ===== -->
+
+<!-- 01 -->
+<text x="52" y="116" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">01</text>
+<text x="76" y="116" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Ready the people</text>
+<line x1="52" y1="128" x2="560" y2="128" stroke="rgba(26,6,75,0.08)" stroke-width="0.5"/>
+
+<!-- 02 -->
+<text x="52" y="146" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">02</text>
+<text x="76" y="146" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Claim the work</text>
+<line x1="52" y1="158" x2="560" y2="158" stroke="rgba(26,6,75,0.08)" stroke-width="0.5"/>
+
+<!-- 03 -->
+<text x="52" y="176" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">03</text>
+<text x="76" y="176" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Build for the expert</text>
+<line x1="52" y1="188" x2="560" y2="188" stroke="rgba(26,6,75,0.08)" stroke-width="0.5"/>
+
+<!-- 04 -->
+<text x="52" y="206" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">04</text>
+<text x="76" y="206" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Set the rhythm</text>
+<line x1="52" y1="218" x2="560" y2="218" stroke="rgba(26,6,75,0.08)" stroke-width="0.5"/>
+
+<!-- 05 -->
+<text x="52" y="236" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">05</text>
+<text x="76" y="236" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Honor the expertise</text>
+<line x1="52" y1="248" x2="560" y2="248" stroke="rgba(26,6,75,0.08)" stroke-width="0.5"/>
+
+<!-- 06 -->
+<text x="52" y="266" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="600" fill="#E85D3B">06</text>
+<text x="76" y="266" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" fill="#1A064B">Defend the investment</text>
+
+<!-- ===== BOTTOM ===== -->
+<line x1="40" y1="282" x2="560" y2="282" stroke="rgba(26,6,75,0.12)" stroke-width="0.5"/>
+
+<!-- ===== ANDUS LABS LOGO (flush right) ===== -->
+<g transform="translate(478,288) scale(0.22)">
+<path fill="#1A064B" d="M57.18,39.02v34.44h-10.06v-3.14c-2.42,2.55-5.69,3.99-9.93,3.99-10,0-17.18-7.71-17.18-18.03s7.19-17.38,17.18-17.38c4.25,0,7.51,1.31,9.93,3.72v-3.59h10.06ZM46.73,56.27c0-5.03-3.2-8.49-7.97-8.49s-7.91,3.59-7.91,8.49,3.27,8.43,7.91,8.43,7.97-3.46,7.97-8.43Z"/>
+<path fill="#1A064B" d="M92.57,51.57v21.89h-10.91v-19.73c0-3.72-2.55-5.88-5.82-5.88s-5.95,2.35-5.95,5.49v20.13h-10.91v-34.44h10.26v2.74c2.35-2.16,5.75-3.59,9.93-3.59,8.1,0,13.4,5.49,13.4,13.4Z"/>
+<path fill="#1A064B" d="M130.88,25.69v47.77h-10.06v-2.94c-2.48,2.42-5.82,3.79-9.93,3.79-10,0-17.18-7.71-17.18-18.03s6.93-18.04,16.92-18.04c3.72,0,6.86,1.11,9.34,3.2v-15.75h10.91ZM120.42,56.27c0-5.03-3.2-8.49-7.97-8.49s-7.91,3.59-7.91,8.49,3.27,8.43,7.91,8.43,7.97-3.46,7.97-8.43Z"/>
+<path fill="#0C1D98" d="M165.74,38.63v34.44h-10.19v-2.88c-2.42,2.29-5.81,3.72-9.61,3.72-8.82,0-13.26-6.01-13.26-13.79v-21.5h10.91v20.06c0,3.2,2.09,5.55,5.62,5.55s5.69-2.29,5.69-5.55v-20.06h10.85Z"/>
+<path fill="#0C1D98" d="M166.09,64.93l9.02-3.46c.91,2.88,3.2,4.51,6.73,4.51,2.48,0,3.79-.98,3.79-2.55,0-5.42-17.97-2.81-17.97-14.64,0-6.67,5.49-10.72,14.18-10.72,7.06,0,12.15,2.81,13.53,7.65l-9.02,3.53c-.78-2.16-2.42-3.27-4.7-3.27s-3.33.85-3.33,2.29c0,4.9,17.97,1.76,17.97,14.44,0,7.12-5.75,11.43-14.83,11.43-7.78,0-13.33-3.2-15.36-9.21Z"/>
+<path fill="#1A064B" d="M212.75,25.69h10.91v47.77h-10.91V25.69Z"/>
+<path fill="#1A064B" d="M261.97,39.02v34.44h-10.06v-3.14c-2.42,2.55-5.69,3.99-9.93,3.99-10,0-17.18-7.71-17.18-18.03s7.19-17.38,17.18-17.38c4.25,0,7.51,1.31,9.93,3.72v-3.59h10.06ZM251.51,56.27c0-5.03-3.2-8.49-7.97-8.49s-7.91,3.59-7.91,8.49,3.27,8.43,7.91,8.43,7.97-3.46,7.97-8.43Z"/>
+<path fill="#1A064B" d="M300.88,56.27c0,10.32-7.12,18.03-17.12,18.03-4.12,0-7.45-1.37-9.93-3.79v2.94h-10.06V25.69h10.91v15.75c2.48-2.09,5.62-3.2,9.34-3.2,9.93,0,16.86,7.71,16.86,18.04ZM290.1,56.27c0-4.9-3.33-8.49-7.91-8.49-4.84,0-8.04,3.46-8.04,8.49s3.27,8.43,8.04,8.43,7.91-3.53,7.91-8.43Z"/>
+<path fill="#1A064B" d="M299.81,65.09l9.02-3.46c.91,2.88,3.2,4.51,6.73,4.51,2.48,0,3.79-.98,3.79-2.55,0-5.42-17.97-2.81-17.97-14.64,0-6.67,5.49-10.72,14.18-10.72,7.06,0,12.15,2.81,13.53,7.65l-9.02,3.53c-.78-2.16-2.42-3.27-4.7-3.27s-3.33.85-3.33,2.29c0,4.9,17.97,1.76,17.97,14.44,0,7.12-5.75,11.43-14.83,11.43-7.78,0-13.33-3.2-15.36-9.21Z"/>
+</g>
+</svg>

@@ -17,7 +17,7 @@ buildExpired = false
 
   [params.footer]
     hideCopyright = true
-    text = "© 2026 · Chris Perry · [Andus Labs](https://www.anduslabs.com)"
+    text = "© 2026 Chris Perry"
 
   # Reading time and metadata
   ShowReadingTime = false

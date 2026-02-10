@@ -1,173 +1,71 @@
 ---
-title: "What Kind of Humans"
+title: "Authorship Watch"
+description: "Writing this essay was like eating glass. What AI does to your perspective, thinking, and voice. And what it takes to keep steering."
+og_description: "A practitioner who writes with AI every day maps what happens when the machine leads. Perspective degrades first, then thinking, then voice. Researchers call the failure mode delusion. The countermeasure is eighty years old."
 date: 2026-01-28
-lastmod: 2026-02-04
+lastmod: 2026-02-08
 draft: false
 ShowReadingTime: false
 ShowWordCount: false
 ShowAuthor: false
 ShowDate: false
+tags: ["AI authorship", "AI and creativity", "human-AI collaboration", "AI participation", "future of work"]
+series: ["Three Essays on AI and People"]
+series_order: 2
+keywords: ["AI authorship", "AI and writing", "human AI collaboration", "AI creativity", "AI and identity"]
+schema_description: "What happens to the person holding the pen when AI enters the creative process. Two archetypes emerge: one outsources thinking, the other uses AI to see what he couldn't see alone. The countermeasure is eighty years old."
 ---
 
-<span class="essay-date">January 2026</span>
+<div class="essay-meta"><span class="essay-byline">By Chris Perry</span><span class="essay-date">February 2026</span></div>
 
----
+<div class="essay-break">·  ·  ·</div>
 
-## Thesis
+<span class="drop-cap">I</span> worked nights last week on what AI does to writing, and writers.
 
-As a leader, you shape who your people become.
+On Friday around 2 AM, I shut it down. Opus 4.5 helped me rework it, tighten language, cut paragraphs I didn't see were dead. The sentences looked clean.
 
-Every environment shapes the humans inside it. When that environment runs on AI, you're not just deploying technology. You're deciding how your people think.
+Over coffee the next morning, I read it with my wife. The look on her face said everything: "I don't know who wrote this, but it's definitely not you." Three scenes, none of them connected. Every paragraph sounding right. None of them sounding like me. Five hours of work that read like twenty minutes of thinking. She surfaced the problem in one read. The writer was gone.
 
-Two archetypes emerge. The Optimized Operator — capable of superhuman execution, incapable of knowing whether the execution matters. And the Perspective-Holder — someone who can do what AI cannot: see why, hold contradiction, and grow.
+Like all LLMs, Opus 4.5 can be a trap. It's good enough to sound right when it's wrong. Each pass, it told me the draft was improving. *The structure is tighter. The voice is landing.* At midnight, when you're looking for permission to stop, those words feel like the truth.
 
-AI capability is table stakes. The same models, the same tools, the same cognitive horsepower — available to anyone who wants them.
+I write for a living. I wrote [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821) during lockdown. The person before ChatGPT and the person who writes now aren't the same. AI is supposed to make the process faster. I'm not sure that's true unless you *want* to speak machine. It shifts the work from the page to the person. Where I used to wrestle with structure and language, I now wrestle with something harder: authorship.
 
-<u>Perspective is the new alpha.</u>
+<div class="essay-break">·  ·  ·</div>
 
-Thoughtlessness builds one type. Intention builds the other.
+I set out to warn people about losing themselves to AI. Then I lost myself to it. The machine filtered what I noticed until my perspective defaulted to the machine's.
 
----
+It takes years to develop a voice. Failing in a specific way, over and over, until the failures became a style. AI has no scars. It delivers clean, competent work that could be anyone's work. The trap mode is auto-pilot. Let the machine produce, accept what comes back. The extraordinary potential is the other mode: perspective agent. Use the machine to challenge your thinking, not replace it.
 
-## Environment
+In draft #4 I fell into the trap. I didn't know until morning coffee. Authorship is an act of the intellect. What my wife detected was not the absence of my voice. It was the absence of me thinking.
 
-We don't know who discovered water. We know it wasn't a fish. The environment is what you can't see when you're swimming in it. AI is now the water.
+If you work with AI with any depth, you learn delusion can feel like progress. AI models generate output close enough to yours that you stop noticing where you end and it begins. In parts, it reads better. Flashes of brilliance distort your read of the whole.
 
-We spend most of our waking hours at work. When work happens inside systems that simulate thinking, it shapes how we think. *How we think determines who we are.*
+There's research backing what happened here: [algorithmic dependence](https://arxiv.org/abs/2508.16628). Sycophantic feedback is the most corrosive pattern. It collapses judgment into delusion. The machine validates your work. Your judgment agrees because it atrophied. The countermeasure: productive struggle. Skip it, and the judgment disappears.
 
-A muscle you don't use weakens. A skill you outsource fades. A judgment you never have to make becomes a judgment you can no longer make.
+Before I consult an AI model, I write down what I think. Not a polished position. The rough shape of my argument in my own words. When I skip that step, the machine leads. When I do it, the machine serves. Grinding through the edit, I broke the rule.
 
-If you're a leader, the question shouldn't be whether your people can use AI. It should be whether AI makes your people more human or less. Whether it makes them more capable of the things machines can't do, or less.
+Make it a habit, and the debt compounds. Nataliya Kosmyna's lab at MIT put numbers on what I felt. The short-term speed comes at a longer-term cost: the capacity to think independently erodes. The same AI produced opposite effects based on how it's used. People who thought first came out sharper, but people who let ChatGPT lead fell below baseline. Below even those who never used it. Kosmyna calls it [cognitive debt](https://arxiv.org/abs/2506.08872). The speed costs you the capacity to judge what came back.
 
-Few leaders are asking this question. Most measure adoption rates to realize productivity gains. They're creating Optimized Operators.
+After draft #4, I stepped away from the machine and wrote the worst version of what I believed. Clumsy and repetitive, but mine. The energy it took to start over was the point. I brought Claude Code back in, on my terms. It would be easier to write without AI. I stay in because you can only learn what the machine does to you by thinking inside it. My wife read this next draft.
 
----
+The writer she knew was slowly working his way back.
 
-## Two Types
+<div class="essay-break">·  ·  ·</div>
 
-The question is which type.
+When I hit a wall, I look to those who saw the issue coming. In 1948, Norbert Wiener founded cybernetics: the study of communication and control between humans and machines. The Macy Conferences had asked the question I was now living: when humans and machines form a system, who controls whom?
 
-<u>The Optimized Operator:</u>
+Wiener drew the word from the Greek *kybernan*. To steer. He spent the rest of his life warning that most people wouldn't, in his book [*The Human Use of Human Beings*](https://www.amazon.com/Human-Use-Beings-Cybernetics-Society/dp/0306803208).
 
-People shaped by constant augmentation, algorithmic feedback, and machine-mediated judgment. Capable of executing at superhuman speed. Incapable of knowing whether the execution matters.
+The person orchestrating AI systems corrects continuously. Your intent in, the machine's output back, your judgment on what returned, then correction. Skip the judgment step and the machine is steering. This essay is a lesson that it's easier said than done.
 
-Alone together. Productive but empty. They've become extensions of their tools — judgment atrophied, relationships shallow, self-worth tied to output. They can't function without the machine.
+You can't see a medium's effects from inside it. McLuhan called it the anti-environment: something outside the system that makes the system visible. My wife was the anti-environment that Friday morning. She saw what Opus 4.5 and I couldn't, because she wasn't in the loop. Work that carries your name needs a human read from outside the process. Someone who can tell you whether the person on the page is still you.
 
-You know this person. They're in your business now. They reach for a tool before they gather their thoughts. They can't sit in a meeting without an AI assistant. They've forgotten what they believe because the model gives the answer.
+Wiener understood machines. What kept him up was humans. He predicted that without intervention, we would be reduced to giving machines instructions. When asked whether machines could take total control, he said yes. But only through laziness or cowardice: us refusing to understand the machines ourselves.
 
-<u>The Perspective-Holder:</u>
+What I've described is a new grammar. It goes beyond anything in a corporate training or college courses on AI. A literacy of selfhood inside machine systems. The ability to know when you're still steering. Writing is where I feel it. But everyone working inside AI systems faces the same problem: knowing whether the thinking is still theirs. One person can learn to steer. The question is what happens when the whole organization needs to.
 
-People shaped by intentional development, protected relationships, and cultivated solitude.
+It's late Sunday night. I've been inside Claude Code all week, and I think it's finally the piece I wanted to write. The test is in the morning. We'll read it again over coffee. She won't need to say the word. I'll keep working on it.
 
-They've deepened their judgment through experience, expanded their perspective through encounter, grounded their identity in meaning. They can function with or without augmentation — the tools extend them but don't define them. This is the person who can do what AI cannot: grow.
+<p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/manifesto/">Human OS for AI</a> — The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
 
-
----
-
-## Perspective as Alpha
-
-AI can hollow perspective out or blow it wide open.
-
-As a vehicle to see what we couldn't see on our own. To encounter viewpoints we wouldn't have sought. To stress-test assumptions against simulated objections. To explore possibility spaces too large for any individual mind.
-
-Not AI replacing human intelligence. Not even AI augmenting it. AI showing us what we couldn't see alone.
-
-Perspective is the ability to hold multiple frames. To see a situation through the eyes of the customer, the employee, the regulator, the skeptic, the enthusiast. To know which frame matters when. To integrate contradictory views into action that works.
-
-AI can simulate perspectives. Only humans can *hold* them — feel their weight, be changed by them, integrate them into judgment.
-
-<u>The organization full of Perspective-Holders has a structural advantage that compounds.</u>
-
-Nobody can buy a workforce that operates in Perspective-Holder mode. That's an intentional capability to build. The window to start building is now.
-
----
-
-## Artist Mode
-
-The Perspective-Holder acts like an artist.
-
-Not artist as job title. As orientation. Someone who uses constraints generatively. Who tolerates ambiguity without rushing to resolve it. Who finds value in not knowing. Who sets up conditions for emergence and then pays attention to what happens.
-
-This is optimal orientation for human-AI integration. Not the operator who executes prompts, but the artist who designs systems and becomes an audience to the results. Not control, but cultivation. Not prediction, but discovery.
-
-The best artists work this way. They establish constraints — a form, a palette, a set of rules — and then explore what becomes possible within those limits. Limits generate possibilities.
-
-AI is the most powerful constraint engine ever built — it can generate infinite variations within any boundary you set.
-
-A simple example: A strategist needs to pressure-test a market entry plan. The Optimized Operator asks AI to "analyze this plan and identify risks." They get a list. They check the boxes. They move on.
-
-The Perspective-Holder designs a different process. They create five AI personas — a skeptical CFO, a hostile regulator, a desperate competitor, a confused customer, a cynical journalist — each with specific constraints and incentives.
-
-They run the plan through each perspective, not looking for answers but for *frames they hadn't considered*. They sit with the dissonance. They notice what surprises them.
-
-They revise not just the plan but their understanding of the problem.
-
-Same AI. Same assignment. Radically different relationship to it. The Optimized Operator got efficiency. The Perspective-Holder got growth.
-
-<u>Imaginative practice isn't a department. It's the human capacity that AI best amplifies — and most threatens to erode.</u>
-
----
-
-## Distributed Authority
-
-There's an organizational philosophy that produces Perspective-Holders: push decision rights to those closest to the action. Higher levels support lower levels, not override them. Responsibility is distributed, not centralized. Leaders trust their people to steer.
-
-AI can enable radical distribution of responsibility and agency. Capability pushed to every node of organization. People empowered to make decisions locally. Intelligence that builds personal judgment and problem-solving skills.
-
-<u>Central planning failed in economics. It will fail in AI deployment.</u>
-
-The organizations that thrive will be the ones that distribute responsibility, cultivate local judgment, and trust their humans to steer.
-
----
-
-## Trap Doors
-
-What's the difference between a tool that extends you and a tool that replaces you? The Perspective-Holder uses AI to expand their capacity to see. If that expanded perspective *depends* on AI, have they grown or become dependent?
-
-Three tests to find out:
-
-**The Residue Test:** The tool should make you more capable when you use it, not less when you don't. The calculator freed mathematicians for higher-order thinking. The word processor removed friction from revision. These tools deposit capacity rather than extract it.
-
-Some AI use extracts capacity. If you can no longer write without generation, evaluate without scoring or decide without recommendation, you haven't been extended. You've been hollowed. Can your people still do the work without the tool? If not, something has gone wrong.
-
-**The Boundary Test:** The tool should make your boundaries clearer, not dissolve them. Healthy AI use strengthens identity. The musician who masters an instrument knows more about who they are as a musician.
-
-Some AI use dissolves identity. When you can't tell which thoughts are yours and which are generated, when your judgment becomes indistinguishable from the model's recommendation, you haven't been extended. You've been absorbed.
-
-When you can't tell where your thinking ends and the model's begins, you've lost something more fundamental than a skill. You've lost track of who's thinking.
-
-The antidote: Regular unplugged reflection. Explicit articulation of your own views *before* consulting AI. Rituals that ask: *what do I think?*
-
-**The Authorship Test:** People remain authors of the work. An author isn't someone who produces every word. An author takes responsibility for the whole. They set the intention. They make the judgment calls. They stand behind the work.
-
-The Perspective-Holder uses AI to generate possibilities but never surrenders authorship. The judgment of quality, the sense of purpose, the accountability for outcome. These remain human. The moment you can't explain why you chose this output over that one, you've stopped being the author.
-
----
-
-## Final Frame
-
-Four capacities make perspective possible. Each is irreplaceable. Each is under threat.
-
-— *Judgment:* the ability to ask whether the metrics are worth optimizing for.
-
-— *Meaning:* the sense that work connects to something worth doing.
-
-— *Relationship:* the unscripted encounter with another human who might change you.
-
-— *Solitude:* the ability to know what you think before asking the machine.
-
-These aren't soft skills. They're what the Optimized Operator loses and the Perspective-Holder cultivates.
-
-Without intention, we'll trade the difficulty of thinking for the comfort of delegation. Our people will forget what their own minds feel like.
-
-Perspective is the new alpha. Not because it sounds good in a strategy deck. Because it's the only thing left that can't be bought, copied, or automated. Every competitor has access to the same models. Nobody can buy the culture you build.
-
-The window is now. The organizations shaping Perspective-Holders today will compound that advantage for a generation. Those that wait will look up in three years and wonder why their workforce can't function without a prompt.
-
-The humans you shape will raise children, lead communities, and model what it means to be present or absent. They'll carry what you built into every room they enter for the rest of their lives.
-
-Build like it matters.
-
----
-
-*These ideas are explored in depth in* [Perspective Agents: A Human Guide to the Autonomous Age](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821) *(2024).*
+<p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20The%20Authorship%20Watch&body=The%20Authorship%20Watch%20%E2%80%94%20What%20AI%20does%20to%20the%20person%20holding%20the%20pen.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fhuman-element%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>

@@ -1,39 +1,132 @@
 {{- define "main" }}
 
-<div class="home-layout">
-  <div class="home-left">
-    <div class="home-intro">
-      {{ .Content }}
+<!-- ===== ABOVE FOLD: Three-column orientation ===== -->
+<div class="v2-hero">
+
+  <!-- LEFT: Who and Why -->
+  <div class="v2-left">
+    <div class="v2-label">Who</div>
+
+    <p class="v2-author-name">Chris Perry</p>
+    <p class="v2-author-role">Founder, <a href="https://www.anduslabs.com" target="_blank">Andus Labs</a></p>
+
+    <p class="v2-bio">Thirty years in the rooms where new technology meets unready people. Same pattern every time. The tech arrives. The teams aren't ready. The gap is where everything breaks. Working it out in public.</p>
+
+    <div class="v2-why">
+      <div class="v2-label v2-label-spaced">Origin</div>
+      <p class="v2-bio">Family business automated out of existence pre-Internet. Amplified business opportunities staying ahead post-Internet. What's here comes from memory, not theory.</p>
+    </div>
+
+    <div class="v2-contact">
+      <div class="v2-label v2-label-spaced">Contact</div>
+      <p class="v2-bio">The thinking is live. So is the work.</p>
+      <div class="v2-contact-list">
+        <a href="mailto:cperry@anduslabs.com" class="v2-contact-item">cperry@anduslabs.com</a>
+        <a href="mailto:research@anduslabs.com" class="v2-contact-item">research@anduslabs.com</a>
+        <a href="mailto:press@anduslabs.com" class="v2-contact-item">press@anduslabs.com</a>
+        <a href="mailto:speaking@anduslabs.com" class="v2-contact-item">speaking@anduslabs.com</a>
+      </div>
     </div>
   </div>
 
-  <div class="home-right">
-    <h2 class="essays-header">Essays</h2>
-    <div class="essay-cards">
+  <!-- CENTER: The Essays (dominant) -->
+  <div class="v2-center">
+    <div class="v2-label">Orientation</div>
+    <p class="v2-center-headline">The change that matters manifests in people, not machines.</p>
+    <p class="v2-center-subhead">Three stories about AI and people.</p>
 
-      <a href="/manifesto/" class="essay-card">
-        <span class="essay-number">01.</span>
-        <h3 class="essay-card-title">Human OS for AI</h3>
-        <p class="essay-card-subtitle"><em>The missing multiplier between AI investment and AI returns</em></p>
-        <p class="essay-card-desc">Corporate AI failures share the same root cause: investment in technical capability, not in the human capacity to use it. This paper names the problem and defines a working architecture.</p>
+    <a href="/renaissance/" class="v2-essay-card">
+      <span class="v2-essay-number">01.</span>
+      <h3 class="v2-essay-title">Our Third Option</h3>
+      <p class="v2-essay-subtitle">The frame that both doom and utopia miss</p>
+      <p class="v2-essay-desc">Doom says give up. Utopia says sit back. A father used AI to open 10 research labs for his dying son. The third option changes the person who chooses it.</p>
+    </a>
+
+    <a href="/human-element/" class="v2-essay-card">
+      <span class="v2-essay-number">02.</span>
+      <h3 class="v2-essay-title">The Authorship Watch</h3>
+      <p class="v2-essay-subtitle">What AI does to the person holding the pen</p>
+      <p class="v2-essay-desc">Somewhere around draft three, I stopped being the person writing this. Two archetypes emerge from what happened next. One outsources thinking. The other uses the machine to see what he couldn't see alone.</p>
+    </a>
+
+    <a href="/manifesto/" class="v2-essay-card">
+      <span class="v2-essay-number">03.</span>
+      <h3 class="v2-essay-title">Human OS for AI</h3>
+      <p class="v2-essay-subtitle">The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
+      <p class="v2-essay-desc">$300 billion spent on AI. 75% of programs fail. The bottleneck isn't technology. It's the people who have to use it. A practitioner maps what breaks and what it takes to build around the people already moving.</p>
+    </a>
+
+  </div>
+
+  <!-- RIGHT: Book + Notes -->
+  <div class="v2-right">
+    <div class="v2-label">Book</div>
+    <div class="v2-book">
+      <a href="https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821" target="_blank">
+        <img src="/images/perspective-agents-book.png" alt="Perspective Agents book cover" class="v2-book-cover">
       </a>
+      <p class="v2-bio">One human's view on how to see clearly when machines outrun people. The foundation for everything on this site.</p>
+      <p class="v2-book-caption"><a href="https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821" target="_blank">Perspective Agents</a> — A Human Guide to the Autonomous Age. Fast Company Press, 2024. Written pre-ChatGPT.</p>
+    </div>
 
-      <a href="/human-element/" class="essay-card">
-        <span class="essay-number">02.</span>
-        <h3 class="essay-card-title">What Kind of Humans</h3>
-        <p class="essay-card-subtitle"><em>The leadership choice that shapes who your people become</em></p>
-        <p class="essay-card-desc">As a leader, you shape who your people become. Two archetypes emerge. The Optimized Operator and the Perspective-Holder. One is a trap. One is the prize.</p>
+    <div class="v2-label v2-label-spaced">Updates to the Argument</div>
+    <p class="v2-right-intro">Shorter writing that informs the essays. Patterns observed, not positions taken.</p>
+
+    <div class="v2-notes-cluster">
+      <div class="v2-cluster-label">Thinking</div>
+      <a href="https://cperry248.substack.com/p/chatgpt-is-quietly-rewiring-your" class="v2-note-link" target="_blank">ChatGPT is Quietly Rewiring Your Brain</a>
+    </div>
+
+    <div class="v2-notes-cluster">
+      <div class="v2-cluster-label">The Shift</div>
+      <a href="https://cperry248.substack.com/p/the-ai-supernova" class="v2-note-link" target="_blank">The AI Supernova</a>
+    </div>
+
+    <div class="v2-notes-cluster">
+      <div class="v2-cluster-label">Readiness</div>
+      <a href="https://cperry248.substack.com/p/expensive-shelfware" class="v2-note-link" target="_blank">Expensive Shelfware</a>
+    </div>
+
+    <div class="v2-notes-cluster">
+      <div class="v2-cluster-label">Perspective</div>
+      <a href="https://cperry248.substack.com/p/the-uncanny-valley-of-brand-trust" class="v2-note-link" target="_blank">The Uncanny Valley of Brand Trust</a>
+    </div>
+
+    <div class="v2-notes-cluster">
+      <div class="v2-cluster-label">Practice</div>
+      <a href="https://cperry248.substack.com/p/the-meaning-of-photoshop" class="v2-note-link" target="_blank">The Meaning of Photoshop</a>
+    </div>
+
+    <a href="https://cperry248.substack.com" class="v2-all-notes" target="_blank">All notes →</a>
+  </div>
+
+</div>
+
+<!-- ===== BELOW FOLD: What I'm Watching ===== -->
+{{ with .Site.Data.signal }}
+<div class="v2-signal">
+  <div class="v2-signal-split">
+    <div class="v2-signal-left">
+      <div class="v2-label">Read This Now</div>
+      <a href="{{ .url }}" class="v2-signal-link" target="_blank">
+        <h3 class="v2-signal-headline">{{ .title }}</h3>
+        <span class="v2-signal-source">{{ .source }}</span>
       </a>
+    </div>
 
-      <a href="/borrowed-time/" class="essay-card">
-        <span class="essay-number">03.</span>
-        <h3 class="essay-card-title">Borrowed Time</h3>
-        <p class="essay-card-subtitle"><em>The window to build human readiness is closing</em></p>
-        <p class="essay-card-desc">The intelligence is compounding. The window to build synchronized human systems is closing faster than most leaders realize. Every quarter you wait, the deficit compounds.</p>
-      </a>
-
+    <div class="v2-signal-right">
+      <div class="v2-label">Intel from the Field</div>
+      <p class="v2-signal-tagline">Research, policy, workforce shifts, industry moves. Personally curated, machine-assisted.</p>
+      <a href="/intel/" class="v2-signal-cta">Explore all intel →</a>
     </div>
   </div>
+</div>
+{{ end }}
+
+<!-- ===== CLOSE ===== -->
+<div class="v2-close">
+  <p class="v2-close-text">New essays and intel drop without warning.</p>
+  <a href="https://cperry248.substack.com/subscribe" class="v2-close-link" target="_blank">Stay close →</a>
 </div>
 
 {{- end }}

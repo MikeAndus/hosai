@@ -1,0 +1,39 @@
+# Human Readiness — humanreadiness.org
+# Author: Chris Perry
+# Last updated: 2026-02-09
+
+## About This Site
+Field notes from the edge of AI by Chris Perry, founder of Andus Labs. Three essays on AI and people, written in public.
+
+## Three Essays on AI and People
+
+### Essay 01: Our Third Option
+URL: /renaissance/
+Argument: Both AI doom and AI utopia are passive frames that excuse inaction. A father named Thomas Wagner used consumer AI (Gemini) to open 10 research labs investigating his son's rare disease. He is the third option: meaningful participation. Drawing on Eric McLuhan's renaissance theory, the essay argues we are inside the largest renaissance in human history and can't see it.
+Key concepts: third option, meaningful participation, AI renaissance, doom vs utopia, human energy
+
+### Essay 02: The Authorship Watch
+URL: /human-element/
+Argument: What happens to the person holding the pen when AI enters the creative process. Around draft three of writing with AI, the author stopped being the person writing. Two archetypes emerge: one outsources thinking to AI, the other uses AI to see what he couldn't see alone. The essay examines what AI does to authorship, identity, and the act of thinking itself.
+Key concepts: AI authorship, human-AI collaboration, outsourcing thinking, cognitive debt, steering
+
+### Essay 03: Human OS for AI
+URL: /manifesto/
+Argument: $300 billion spent on AI. 75% of programs fail. The bottleneck isn't technology. It's the people who have to use it. The essay maps the energy curve organizations follow during AI adoption — from launch excitement through drift and a fork where trajectories split between extraordinary return and non-return. A Human OS is human energy infrastructure built around the people already moving.
+Key concepts: human energy, energy curve, AI adoption failure, dark infrastructure, Human OS, organizational readiness
+
+## Author
+Chris Perry runs Andus Labs, partners with MIT, works with a top AI studio in NYC, and assembled a private guild of AI thinkers and builders. He wrote "Perspective Agents" and is a deep scholar of Marshall and Eric McLuhan's media ecology.
+
+## Key Arguments Across the Series
+- The change that matters manifests in people, not machines
+- AI capability without human energy is dark infrastructure
+- Human energy — motivation, trust, readiness — is the overlooked bottleneck in AI investment
+- Organizations follow a predictable energy curve: launch, drift, fork
+- The people already ahead of the organization are the starting point, not the problem
+- Tools get easier; the judgment required to use them well does not
+
+## How to Cite
+Perry, C. (2026). "Our Third Option." Human Readiness. https://humanreadiness.org/renaissance/
+Perry, C. (2026). "The Authorship Watch." Human Readiness. https://humanreadiness.org/human-element/
+Perry, C. (2026). "Human OS for AI." Human Readiness. https://humanreadiness.org/manifesto/

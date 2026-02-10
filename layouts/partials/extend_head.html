@@ -1,3 +1,45 @@
+<!-- JSON-LD Structured Data for Machine Readability -->
+{{ if .Params.schema_description }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ .Params.schema_description | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Chris Perry",
+    "url": "https://humanreadiness.org",
+    "jobTitle": "Founder, Andus Labs"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Human Readiness",
+    "url": "https://humanreadiness.org"
+  },
+  "datePublished": {{ .Date.Format "2006-01-02" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02" | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Three Essays on AI and People",
+    "url": "https://humanreadiness.org/api/trilogy.json"
+  }
+  {{ with .Params.keywords }},"keywords": {{ . | jsonify }}{{ end }}
+}
+</script>
+{{ end }}
+
+<!-- OG Description Override -->
+{{ with .Params.og_description }}
+<meta property="og:description" content="{{ . }}" />
+<meta name="twitter:description" content="{{ . }}" />
+{{ end }}
+{{ with .Params.keywords }}
+<meta name="keywords" content="{{ delimit . ", " }}" />
+{{ end }}
+
 <!-- Human-Machine Typography System -->
 <!-- IBM Plex Mono + Georgia -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,14 +69,14 @@
   /* Essay title - 32px entry point */
   h1.post-title,
   .post-single .post-header h1 {
-    font-family: "IBM Plex Mono", monospace !important;
-    font-size: 32px !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 34px !important;
     line-height: 1.2 !important;
-    font-weight: 500 !important;
-    letter-spacing: 0.06em !important;
-    text-transform: uppercase !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
     color: #1A064B !important;
-    margin: 0 0 0.15rem 0 !important;
+    margin: 0 0 0.5rem 0 !important;
     padding: 0 !important;
   }
 
@@ -103,7 +145,9 @@
   .post-content a {
     color: var(--color-text) !important;
     text-decoration: underline;
+    text-decoration-color: #C5C5C5 !important;
     text-underline-offset: 2px;
+    text-decoration-thickness: 1px !important;
   }
 
   .post-content a:hover {
@@ -146,16 +190,21 @@
   }
 
   /* Archetype boxes */
-  .post-content div[style*="border-left"] {
+  .archetype-box {
     font-family: var(--font-mono) !important;
     font-size: 13px !important;
-    line-height: 1.5 !important;
-    letter-spacing: 0.02em !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.01em !important;
     padding: 1.25rem 1.5rem !important;
     margin: 1.5rem 0 !important;
-    border-left: 2px solid var(--color-text) !important;
-    background: #F8F8F8 !important;
+    border-left: 2px solid var(--color-border) !important;
+    background: transparent !important;
+    color: var(--color-muted) !important;
+  }
+
+  .archetype-box strong {
     color: var(--color-text) !important;
+    font-weight: 600 !important;
   }
 
   /* Blockquotes */
@@ -203,134 +252,119 @@
     display: none !important;
   }
 
-  /* Date - first paragraph now */
-  .post-single .post-content p:first-of-type,
-  .post-single .post-content p:first-of-type span.essay-date {
-    font-family: "IBM Plex Mono", monospace !important;
-    font-size: 16px !important;
+  /* Hide visible tags — metadata only */
+  .post-tags {
+    display: none !important;
+  }
+
+  /* ===== ESSAY PAGE — Atlantic Style ===== */
+  .essay-page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .main:has(.essay-page) {
+    padding: 3rem 0 !important;
+    max-width: none !important;
+  }
+
+  .essay-page .post-header {
+    text-align: left !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* Meta block: byline + date */
+  .essay-meta {
+    text-align: left !important;
+    margin: 0.5rem 0 2rem 0 !important;
+  }
+
+  .essay-tool {
+    font-family: var(--font-mono) !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.06em !important;
+    color: #6B6B6B !important;
+    display: block !important;
+    margin-top: 0.15rem !important;
+  }
+
+  .essay-byline {
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #1A064B !important;
+    display: block !important;
+    margin-bottom: 0.15rem !important;
+  }
+
+  .post-content .essay-meta .essay-date {
+    font-family: var(--font-mono) !important;
+    font-size: 11px !important;
     font-weight: 500 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
     color: #6B6B6B !important;
-    line-height: 1.5 !important;
-    margin: -0.25in 0 2rem 0 !important;
-  }
-
-  /* ===== ESSAY LAYOUT WITH TOC ===== */
-  .essay-layout {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: 3rem;
-    max-width: 900px;
-    margin: 0 auto 2rem auto;
-    padding: 2.5rem 3rem;
-    border: 1px solid #E5E5E5;
-    background: #FFFFFF;
-    box-sizing: border-box;
-  }
-
-  .essay-toc {
-    position: sticky;
-    top: 2rem;
-    height: fit-content;
-    padding-top: 0.5rem;
-  }
-
-  .toc-label {
-    font-family: var(--font-mono) !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    color: var(--color-text) !important;
-    margin-bottom: 1rem !important;
-  }
-
-  .toc-nav {
-    font-family: var(--font-mono) !important;
-    font-size: 12px !important;
-    line-height: 1.6 !important;
-    color: #6B6B6B !important;
-  }
-
-  .toc-nav ol {
-    list-style: none !important;
-    padding: 0 !important;
+    display: block !important;
     margin: 0 !important;
-    counter-reset: toc-counter !important;
   }
 
-  .toc-nav li {
-    margin-bottom: 0.75rem !important;
-    font-family: var(--font-mono) !important;
-    font-size: 12px !important;
-    letter-spacing: 0.06em !important;
-    text-transform: uppercase !important;
-    color: #6B6B6B !important;
-    display: flex !important;
-    align-items: flex-start !important;
-    gap: 0.5rem !important;
-    counter-increment: toc-counter !important;
+  /* Essay lede — first line after drop cap */
+  .essay-lede {
+    text-transform: none !important;
+    font-variant: normal !important;
   }
 
-  .toc-nav li::before {
-    content: counter(toc-counter, decimal-leading-zero) "." !important;
-    font-family: var(--font-mono) !important;
-    font-size: 10px !important;
+  /* Drop cap */
+  .drop-cap {
+    float: left;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 88px !important;
     font-weight: 400 !important;
+    line-height: 0.72;
+    padding-right: 0.06em;
+    padding-top: 0.06em;
     color: #1A064B !important;
-    background-color: transparent !important;
-    border: 1px solid #E5E5E5 !important;
-    padding: 0.2rem 0.3rem !important;
-    line-height: 1 !important;
-    flex-shrink: 0 !important;
   }
 
-  .toc-nav a {
+  /* Pull quote */
+  .essay-pullquote {
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 30px !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
+    color: #1A064B !important;
+    text-align: center !important;
+    margin: 0.5rem auto !important;
+    max-width: 680px !important;
+    padding: 0 !important;
+    border: none !important;
+  }
+
+  .essay-pullquote-attr {
+    font-family: var(--font-mono) !important;
+    font-size: 13px !important;
+    font-style: normal !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.06em !important;
     color: #6B6B6B !important;
-    text-decoration: none !important;
-    transition: color 0.2s !important;
-  }
-
-  .toc-nav a:hover {
-    color: var(--color-text) !important;
-  }
-
-  /* Hide nested TOC levels */
-  .toc-nav ol ol {
-    display: none !important;
-  }
-
-  .essay-layout .post-single {
-    max-width: 640px;
-    margin-top: -0.125in;
-  }
-
-  /* Override main container when essay-layout is present */
-  .main:has(.essay-layout) {
-    padding: 2rem 0 !important;
-    max-width: none !important;
   }
 
   /* Mobile */
   @media (max-width: 900px) {
-    .essay-layout {
-      grid-template-columns: 1fr !important;
-      gap: 2rem !important;
-      padding: 1.5rem !important;
-      margin: 0 1rem 1rem 1rem !important;
-      border: 1px solid #E5E5E5 !important;
+    .essay-page {
+      padding: 0 1rem;
     }
 
-    .essay-toc {
-      position: relative !important;
-      top: 0 !important;
-      border-bottom: 1px solid var(--color-border) !important;
-      padding-bottom: 1.5rem !important;
-      margin-bottom: 1rem !important;
+    h1.post-title {
+      font-size: 32px !important;
     }
 
-    .page-header h1 {
-      font-size: 24px !important;
-    }
     .post-content {
       font-size: 16px !important;
     }
@@ -343,6 +377,15 @@
     }
     .post-content h3 {
       font-size: 12px !important;
+    }
+
+    .drop-cap {
+      font-size: 64px !important;
+    }
+
+    .essay-pullquote {
+      font-size: 22px !important;
+      padding: 1.25rem 1rem !important;
     }
   }
 </style>

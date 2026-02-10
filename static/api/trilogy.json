@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWorkSeries",
+  "name": "Three Essays on AI and People",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Perry",
+    "url": "https://humanreadiness.org",
+    "jobTitle": "Founder, Andus Labs",
+    "affiliation": [
+      {"@type": "Organization", "name": "Andus Labs"},
+      {"@type": "Organization", "name": "MIT"}
+    ]
+  },
+  "description": "Three essays on AI and people. The series argues that the change that matters manifests in people, not machines. What one person does with AI, what AI does to the person using it, and what it takes to build systems around people at organizational scale.",
+  "url": "https://humanreadiness.org",
+  "inLanguage": "en",
+  "datePublished": "2026-01-18",
+  "dateModified": "2026-02-09",
+  "keywords": ["AI and people", "human energy", "AI adoption", "future of work", "human readiness", "AI authorship", "McLuhan"],
+  "hasPart": [
+    {
+      "@type": "Article",
+      "position": 1,
+      "name": "Our Third Option",
+      "headline": "Our Third Option",
+      "alternativeHeadline": "The frame that both doom and utopia miss",
+      "url": "https://humanreadiness.org/renaissance/",
+      "description": "Why meaningful participation in AI is the alternative to doom and utopia. Thomas Wagner used consumer AI to open 10 research labs for his son's rare disease. He is still the exception. The essay argues participation will soon be mandatory, not optional.",
+      "datePublished": "2026-02-06",
+      "dateModified": "2026-02-07",
+      "keywords": ["AI participation", "third option", "doom vs utopia", "AI renaissance", "McLuhan", "Thomas Wagner", "meaningful AI use"],
+      "about": [
+        "Meaningful participation in AI",
+        "AI doom and utopia as passive frames",
+        "Eric McLuhan's renaissance theory",
+        "Superintelligence and human cognition",
+        "AI adoption patterns"
+      ],
+      "mentions": [
+        {"@type": "Person", "name": "Thomas Wagner"},
+        {"@type": "Person", "name": "Marshall McLuhan"},
+        {"@type": "Person", "name": "Eric McLuhan"},
+        {"@type": "Person", "name": "Pranam Chatterjee"},
+        {"@type": "Person", "name": "Henry Ford"},
+        {"@type": "Organization", "name": "Andus Labs"},
+        {"@type": "Organization", "name": "Duke University"},
+        {"@type": "Organization", "name": "NIH"},
+        {"@type": "SoftwareApplication", "name": "Gemini"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "position": 2,
+      "name": "The Authorship Watch",
+      "headline": "The Authorship Watch",
+      "alternativeHeadline": "What AI does to the person holding the pen",
+      "url": "https://humanreadiness.org/human-element/",
+      "description": "What happens to authorship, thinking, and identity when AI enters the creative process. Two archetypes emerge: one outsources thinking, the other uses AI to see what he couldn't see alone.",
+      "datePublished": "2026-01-28",
+      "dateModified": "2026-02-06",
+      "keywords": ["AI authorship", "human-AI collaboration", "AI and creativity", "AI and identity", "writing with AI"],
+      "about": [
+        "AI and the creative process",
+        "Authorship in the age of AI",
+        "Human-AI collaboration archetypes",
+        "Identity and AI tools"
+      ]
+    },
+    {
+      "@type": "Article",
+      "position": 3,
+      "name": "Human OS for AI",
+      "headline": "Human OS for AI",
+      "alternativeHeadline": "The overlooked bottleneck in AI isn't technology. It's the people who have to use it.",
+      "url": "https://humanreadiness.org/manifesto/",
+      "description": "$300 billion spent on AI. 75% of programs fail. The bottleneck isn't technology. It's the people who have to use it. A practitioner maps the energy curve from launch to drift to fork, and what it takes to build around the people already moving.",
+      "datePublished": "2026-01-18",
+      "dateModified": "2026-02-09",
+      "keywords": ["human energy", "AI adoption failure", "AI implementation", "energy curve", "AI ROI", "Human OS", "dark infrastructure"],
+      "about": [
+        "Human energy as AI bottleneck",
+        "AI implementation failure rates",
+        "The energy curve: launch, drift, fork",
+        "Building systems around people",
+        "Organizational AI adoption"
+      ]
+    }
+  ]
+}
