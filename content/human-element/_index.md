@@ -28,7 +28,7 @@ Over coffee the next morning, I read it with my wife. The look on her face said 
 
 Like all LLMs, Opus 4.5 can be a trap. It's good enough to sound right when it's wrong. Each pass, it told me the draft was improving. *The structure is tighter. The voice is landing.* At midnight, when you're looking for permission to stop, those words feel like the truth.
 
-I write for a living. I wrote [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821) during lockdown. The person before ChatGPT and the person who writes now aren't the same. AI is supposed to make the process faster. I'm not sure that's true unless you *want* to speak machine. It shifts the work from the page to the person. Where I used to wrestle with structure and language, I now wrestle with something harder: authorship.
+I write in part for a living. I wrote [*Perspective Agents*](https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821) during lockdown. The person before ChatGPT and the person who writes now aren't the same. AI is supposed to make the process faster. I'm not sure that's true unless you *want* to speak machine. It shifts the work from the page to the person. Where I used to wrestle with structure and language, I now wrestle with something harder: authorship.
 
 <div class="essay-break">·  ·  ·</div>
 
