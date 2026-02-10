@@ -30,7 +30,7 @@ Both sides were selling the same thing. Dystopia tells you not to invest in peop
 
 *Neither asks what you will do with it.*
 
-That same week, we launched Andus Labs. It opened with a video: *[Hope is a funny thing.](https://blog.google/technology/ai/thomas-story-alexander-disease/)* Thomas Wagner, a marketing manager at YouTube. In 2023, his seven-month-old son Max had a seizure, then another. Three weeks of tests ended with a diagnosis: Alexander disease, a rare, fatal neurodegenerative disorder with no cure and a life expectancy of five to ten years.
+That same week, we launched Andus Labs. It opened with a video: *[Hope is a funny thing.](https://blog.google/technology/ai/thomas-story-alexander-disease/)* It featured Thomas Wagner, a marketing manager at YouTube. In 2023, his seven-month-old son Max had a seizure, then another. Three weeks of tests ended with a diagnosis: Alexander disease, a rare, fatal neurodegenerative disorder with no cure and a life expectancy of five to ten years.
 
 Wagner had no medical credentials or access to research labs. But he had something that could close the distance on both: the same AI the rest of us have. He opened Gemini and started asking questions. It returned research papers and medical terminology he had no training to read. He kept pushing. Each exchange sharpened the next question. He carried what he learned to the researchers who could act on it.
 
