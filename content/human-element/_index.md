@@ -32,7 +32,7 @@ I write in part for a living. I wrote [*Perspective Agents*](https://www.amazon.
 
 <div class="essay-break">·  ·  ·</div>
 
-I set out to warn people about losing themselves to AI. Then I lost myself to it writing the essay. The machine filtered what I noticed until my perspective defaulted to the machine's.
+I set out to warn people about losing themselves to AI. Then I lost myself writing the essay. The machine filtered what I noticed until my perspective defaulted to the machine's.
 
 It takes years to develop a voice. Failing in a specific way, over and over, until the failures became a style. AI has no scars. It delivers clean, competent work that could be anyone's work. The trap mode is auto-pilot. Let the machine produce, accept what comes back. The extraordinary potential is the other mode: perspective agent. Use the machine to challenge your thinking, not replace it.
 
