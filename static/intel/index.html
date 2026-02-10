@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intel Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Georgia&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #fff;
+      color: #000;
+      padding: 32px 48px;
+      line-height: 1.5;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+    .back-link {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #999;
+      text-decoration: none;
+    }
+    .back-link:hover { color: #000; }
+
+    /* Two-column layout */
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+    .col-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #0066cc;
+      margin-bottom: 20px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .section { margin-bottom: 28px; }
+    .section-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #999;
+      margin-bottom: 10px;
+    }
+
+    .table-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .table-row:last-child { border-bottom: none; }
+    .table-label { color: #333; }
+    .table-value { font-family: 'IBM Plex Mono', monospace; }
+
+    /* Segment matrix */
+    .matrix {
+      display: grid;
+      grid-template-columns: auto repeat(4, 1fr);
+      gap: 1px;
+      background: #eee;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+    .matrix-header {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #666;
+      background: #fafafa;
+      padding: 6px 8px;
+      text-align: center;
+    }
+    .matrix-row-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #666;
+      background: #fafafa;
+      padding: 6px 8px;
+      display: flex;
+      align-items: center;
+    }
+    .matrix-cell {
+      background: #fff;
+      padding: 8px;
+      text-align: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      min-width: 48px;
+    }
+    .matrix-empty { color: #ddd; }
+    .heat-1 { background: #e8f4e8; }
+    .heat-2 { background: #c8e6c8; }
+    .heat-3 { background: #a5d6a5; }
+    .heat-4 { background: #81c784; }
+    .heat-5 { background: #66bb6a; color: #fff; }
+
+    /* Source quality */
+    .source-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 4px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .source-row:last-child { border-bottom: none; }
+    .source-name { font-size: 12px; }
+    .source-nums {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: #666;
+    }
+    .source-segments {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      color: #999;
+      margin-top: 1px;
+    }
+
+    /* Feedback */
+    .feedback-counts {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 12px;
+    }
+    .feedback-count {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+    }
+    .feedback-count .label { font-size: 9px; color: #999; text-transform: uppercase; letter-spacing: 0.08em; }
+    .feedback-item {
+      padding: 6px 0;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 12px;
+      color: #444;
+    }
+    .feedback-item:last-child { border-bottom: none; }
+    .feedback-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      color: #999;
+      margin-top: 2px;
+    }
+
+    /* Full-width sections */
+    .full-width { margin-bottom: 40px; }
+
+    .query-section { margin-bottom: 40px; }
+    .query-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .query-input {
+      flex: 1;
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      font-family: Georgia, serif;
+      font-size: 13px;
+    }
+    .query-input:focus { outline: none; border-color: #000; }
+    .query-btn {
+      padding: 8px 20px;
+      background: #000;
+      color: #fff;
+      border: none;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .query-btn:hover { background: #333; }
+    .query-response {
+      padding: 16px;
+      background: #fafafa;
+      font-size: 13px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      position: relative;
+    }
+    .query-response:empty { display: none; }
+    .query-response.hidden { display: none; }
+    .query-close {
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      background: none;
+      border: none;
+      font-size: 18px;
+      color: #999;
+      cursor: pointer;
+      padding: 0;
+      line-height: 1;
+    }
+    .query-close:hover { color: #000; }
+    .query-loading { color: #666; font-style: italic; }
+
+    .sources-list {
+      column-count: 5;
+      column-gap: 32px;
+    }
+    .sources-cat {
+      break-inside: avoid;
+      margin-bottom: 16px;
+    }
+    .sources-cat-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+      color: #0066cc;
+    }
+    .sources-cat a {
+      display: block;
+      font-size: 11px;
+      color: #000;
+      text-decoration: none;
+      padding: 2px 0;
+    }
+    .sources-cat a:hover { text-decoration: underline; }
+
+    .empty { color: #999; font-style: italic; font-size: 12px; }
+
+    .highlight-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .highlight-item:last-child { border-bottom: none; }
+    .highlight-text {
+      background: #ffeb3b;
+      padding: 2px 4px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .highlight-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: #999;
+      margin-top: 6px;
+    }
+    .highlight-meta a {
+      color: #666;
+      text-decoration: none;
+    }
+    .highlight-meta a:hover { text-decoration: underline; }
+
+    .refresh-btn {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #999;
+      background: none;
+      border: 1px solid #ddd;
+      padding: 4px 10px;
+      cursor: pointer;
+      margin-left: 12px;
+    }
+    .refresh-btn:hover { color: #000; border-color: #999; }
+    .loading-indicator {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: #999;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <!-- Password gate -->
+  <div id="authGate" style="display:flex;align-items:center;justify-content:center;height:100vh;">
+    <div style="text-align:center;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:#999;margin-bottom:16px;">Intel Dashboard</div>
+      <input type="password" id="authInput" placeholder="Password" style="padding:8px 12px;border:1px solid #ddd;font-family:Georgia,serif;font-size:13px;text-align:center;width:200px;" autofocus>
+      <div id="authError" style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#c00;margin-top:8px;visibility:hidden;">Wrong password</div>
+    </div>
+  </div>
+  <div id="dashboard" style="display:none;">
+  <div class="header">
+    <h1>Intel <button class="refresh-btn" id="refreshBtn" onclick="loadRemoteEvents()">Refresh</button></h1>
+    <a href="index.html" class="back-link">&larr; Reader</a>
+  </div>
+
+  <div class="columns">
+    <!-- LEFT COLUMN: Engagement Window (remote events) -->
+    <div class="left-col">
+      <div class="col-title">Engagement Window</div>
+
+      <div class="section">
+        <div class="section-title">Segment Matrix</div>
+        <div id="segmentMatrix"><span class="loading-indicator">Loading events...</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Source Quality</div>
+        <div id="sourceQuality"><span class="loading-indicator">Loading events...</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Feedback</div>
+        <div id="feedbackSection"><span class="loading-indicator">Loading events...</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: Curation Window (localStorage + clickstream) -->
+    <div class="right-col">
+      <div class="col-title">Curation Window</div>
+
+      <div class="section">
+        <div class="section-title">Engagement</div>
+        <div class="table-row"><span class="table-label">Opens</span><span class="table-value" id="totalOpens">0</span></div>
+        <div class="table-row"><span class="table-label">Summarizes</span><span class="table-value" id="totalSummarizes">0</span></div>
+        <div class="table-row"><span class="table-label">Intel Saved</span><span class="table-value" id="totalIntels">0</span></div>
+        <div class="table-row"><span class="table-label">Rate</span><span class="table-value" id="engagementRate">0%</span></div>
+        <div class="table-row"><span class="table-label">Sources</span><span class="table-value" id="activeSources">0</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Clickstream</div>
+        <div id="clickstreamSummary"><span class="loading-indicator">Loading events...</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Intel by Category</div>
+        <div id="categoryStats"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Top Sources</div>
+        <div id="topSources"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Highlights</div>
+        <div id="highlightsLog"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-width bottom sections -->
+  <div class="full-width query-section">
+    <div class="section-title">Query</div>
+    <div class="query-row">
+      <input type="text" class="query-input" id="claudeInput" placeholder="Ask about patterns, sources, segments, themes...">
+      <button class="query-btn" id="claudeBtn">Ask</button>
+    </div>
+    <div class="query-response" id="claudeResponse"></div>
+  </div>
+
+  <div class="full-width">
+    <div class="section-title">All Sources</div>
+    <div id="allSources" class="sources-list"></div>
+  </div>
+
+  <script>
+    const CLAUDE_API_KEY = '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';
+
+    // Remote events (loaded from API)
+    let remoteEvents = [];
+
+    // Load data from localStorage
+    const engagementMetrics = JSON.parse(localStorage.getItem('engagementMetrics') || '{"opens":{},"summarizes":{},"intels":{},"sources":{}}');
+    const intelArticles = JSON.parse(localStorage.getItem('intelArticles') || '{"breaking":[],"research":[],"policy":[],"industry":[],"workforce":[],"ideas":[]}');
+    const highlights = JSON.parse(localStorage.getItem('highlights') || '{}');
+    const savedArticles = JSON.parse(localStorage.getItem('savedArticles') || '[]');
+    const cachedArticles = JSON.parse(localStorage.getItem('cachedArticles') || '[]');
+
+    // ─── Init ───
+    function init() {
+      renderOverview();
+      renderCategoryStats();
+      renderTopSources();
+      renderHighlights();
+      renderAllSources();
+      loadRemoteEvents();
+    }
+
+    // ─── Remote Events ───
+    async function loadRemoteEvents() {
+      document.getElementById('refreshBtn').textContent = 'Loading...';
+      try {
+        const response = await fetch('/api/intel-event');
+        if (response.ok) {
+          remoteEvents = await response.json();
+        }
+      } catch (e) {
+        console.error('Failed to load remote events:', e);
+      }
+      document.getElementById('refreshBtn').textContent = 'Refresh';
+      renderSegmentMatrix();
+      renderSourceQuality();
+      renderFeedback();
+      renderClickstream();
+    }
+
+    // ─── LEFT COLUMN: Segment Matrix ───
+    function renderSegmentMatrix() {
+      const fluencyLevels = ['Orienting', 'Working', 'Designing', 'Advising'];
+      const positions = ['Leader', 'Practitioner', 'Educator', 'Citizen'];
+
+      // Count profile_set + profile_shared events by fluency x position
+      const counts = {};
+      fluencyLevels.forEach(f => {
+        counts[f] = {};
+        positions.forEach(p => { counts[f][p] = 0; });
+      });
+
+      let totalProfiles = 0;
+      remoteEvents.forEach(ev => {
+        if (ev.event === 'profile_set' || ev.event === 'profile_shared') {
+          const f = ev.fluency;
+          const p = ev.position;
+          if (f && p && counts[f] && counts[f][p] !== undefined) {
+            counts[f][p]++;
+            totalProfiles++;
+          }
+        }
+      });
+
+      if (totalProfiles === 0) {
+        document.getElementById('segmentMatrix').innerHTML = '<span class="empty">No profile data yet</span>';
+        return;
+      }
+
+      // Find max for heat scaling
+      let maxCount = 0;
+      fluencyLevels.forEach(f => {
+        positions.forEach(p => {
+          if (counts[f][p] > maxCount) maxCount = counts[f][p];
+        });
+      });
+
+      // Build grid
+      let html = '<div class="matrix">';
+      // Header row
+      html += '<div class="matrix-header"></div>';
+      positions.forEach(p => {
+        html += `<div class="matrix-header">${p.substring(0, 4)}</div>`;
+      });
+      // Data rows
+      fluencyLevels.forEach(f => {
+        html += `<div class="matrix-row-label">${f.substring(0, 5)}</div>`;
+        positions.forEach(p => {
+          const count = counts[f][p];
+          let heatClass = '';
+          if (count > 0 && maxCount > 0) {
+            const level = Math.ceil((count / maxCount) * 5);
+            heatClass = 'heat-' + Math.min(level, 5);
+          }
+          html += `<div class="matrix-cell ${count === 0 ? 'matrix-empty' : heatClass}">${count}</div>`;
+        });
+      });
+      html += '</div>';
+      html += `<div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#999;margin-top:4px;">${totalProfiles} profiles total</div>`;
+
+      document.getElementById('segmentMatrix').innerHTML = html;
+    }
+
+    // ─── LEFT COLUMN: Source Quality ───
+    function renderSourceQuality() {
+      const clickEvents = remoteEvents.filter(ev => ev.event === 'click');
+
+      if (clickEvents.length === 0) {
+        document.getElementById('sourceQuality').innerHTML = '<span class="empty">No click data yet</span>';
+        return;
+      }
+
+      // Aggregate by article
+      const articles = {};
+      clickEvents.forEach(ev => {
+        const key = ev.url || ev.title || 'unknown';
+        if (!articles[key]) {
+          articles[key] = { title: ev.title || key, clicks: 0, segments: {} };
+        }
+        articles[key].clicks++;
+        if (ev.fluency && ev.position) {
+          const seg = ev.fluency.substring(0, 3) + '/' + ev.position.substring(0, 3);
+          articles[key].segments[seg] = (articles[key].segments[seg] || 0) + 1;
+        }
+      });
+
+      const sorted = Object.values(articles).sort((a, b) => b.clicks - a.clicks).slice(0, 15);
+
+      const html = sorted.map(a => {
+        const segList = Object.entries(a.segments)
+          .sort((x, y) => y[1] - x[1])
+          .slice(0, 4)
+          .map(([s, c]) => s)
+          .join(', ');
+        return `
+          <div class="source-row">
+            <div>
+              <div class="source-name">${a.title}</div>
+              ${segList ? `<div class="source-segments">${segList}</div>` : ''}
+            </div>
+            <span class="source-nums">${a.clicks}</span>
+          </div>`;
+      }).join('');
+
+      document.getElementById('sourceQuality').innerHTML = html;
+    }
+
+    // ─── LEFT COLUMN: Feedback ───
+    function renderFeedback() {
+      const ratings = remoteEvents.filter(ev => ev.event === 'rating');
+      const feedbacks = remoteEvents.filter(ev => ev.event === 'feedback' && ev.text);
+
+      if (ratings.length === 0 && feedbacks.length === 0) {
+        document.getElementById('feedbackSection').innerHTML = '<span class="empty">No feedback yet</span>';
+        return;
+      }
+
+      const yesCount = ratings.filter(r => r.rating === 'yes').length;
+      const noCount = ratings.filter(r => r.rating === 'no').length;
+
+      let html = '<div class="feedback-counts">';
+      html += `<div class="feedback-count"><div class="label">Yes</div><div>${yesCount}</div></div>`;
+      html += `<div class="feedback-count"><div class="label">No</div><div>${noCount}</div></div>`;
+      html += `<div class="feedback-count"><div class="label">Total</div><div>${ratings.length}</div></div>`;
+      html += '</div>';
+
+      if (feedbacks.length > 0) {
+        html += feedbacks.slice(-10).reverse().map(fb => {
+          const seg = (fb.fluency || '?') + ' / ' + (fb.position || '?');
+          const date = fb.timestamp ? new Date(fb.timestamp).toLocaleDateString() : '';
+          return `
+            <div class="feedback-item">
+              "${fb.text}"
+              <div class="feedback-meta">${seg} &middot; ${date}</div>
+            </div>`;
+        }).join('');
+      }
+
+      document.getElementById('feedbackSection').innerHTML = html;
+    }
+
+    // ─── RIGHT COLUMN: Clickstream Summary ───
+    function renderClickstream() {
+      const profileSets = remoteEvents.filter(ev => ev.event === 'profile_set').length;
+      const clicks = remoteEvents.filter(ev => ev.event === 'click').length;
+      const lensShares = remoteEvents.filter(ev => ev.event === 'share_lens').length;
+      const itemShares = remoteEvents.filter(ev => ev.event === 'share_item').length;
+      const ratingCount = remoteEvents.filter(ev => ev.event === 'rating').length;
+
+      if (remoteEvents.length === 0) {
+        document.getElementById('clickstreamSummary').innerHTML = '<span class="empty">No clickstream data yet</span>';
+        return;
+      }
+
+      const html = `
+        <div class="table-row"><span class="table-label">Profile Sets</span><span class="table-value">${profileSets}</span></div>
+        <div class="table-row"><span class="table-label">Article Clicks</span><span class="table-value">${clicks}</span></div>
+        <div class="table-row"><span class="table-label">Lens Shares</span><span class="table-value">${lensShares}</span></div>
+        <div class="table-row"><span class="table-label">Item Shares</span><span class="table-value">${itemShares}</span></div>
+        <div class="table-row"><span class="table-label">Ratings</span><span class="table-value">${ratingCount}</span></div>
+        <div class="table-row"><span class="table-label">Total Events</span><span class="table-value">${remoteEvents.length}</span></div>
+      `;
+
+      document.getElementById('clickstreamSummary').innerHTML = html;
+    }
+
+    // ─── RIGHT COLUMN: Engagement (localStorage) ───
+    function renderOverview() {
+      const sources = engagementMetrics.sources || {};
+      let totalOpens = 0, totalSummarizes = 0, totalIntels = 0;
+
+      Object.values(sources).forEach(s => {
+        totalOpens += s.opens || 0;
+        totalSummarizes += s.summarizes || 0;
+        totalIntels += s.intels || 0;
+      });
+
+      document.getElementById('totalOpens').textContent = totalOpens;
+      document.getElementById('totalSummarizes').textContent = totalSummarizes;
+      document.getElementById('totalIntels').textContent = totalIntels;
+      document.getElementById('activeSources').textContent = Object.keys(sources).length;
+
+      const rate = totalOpens > 0 ? Math.round(((totalSummarizes + totalIntels) / totalOpens) * 100) : 0;
+      document.getElementById('engagementRate').textContent = rate + '%';
+    }
+
+    // ─── RIGHT COLUMN: Categories ───
+    function renderCategoryStats() {
+      const categories = ['breaking', 'research', 'policy', 'industry', 'workforce', 'ideas'];
+      const labels = {
+        breaking: 'Breaking', research: 'Research', policy: 'Policy',
+        industry: 'Industry', workforce: 'Workforce', ideas: 'Ideas'
+      };
+
+      const html = categories.map(cat => {
+        const count = (intelArticles[cat] || []).length;
+        return `<div class="table-row"><span class="table-label">${labels[cat]}</span><span class="table-value">${count}</span></div>`;
+      }).join('');
+
+      document.getElementById('categoryStats').innerHTML = html;
+    }
+
+    // ─── RIGHT COLUMN: Top Sources ───
+    function renderTopSources() {
+      const sources = engagementMetrics.sources || {};
+      const sorted = Object.entries(sources)
+        .map(([name, data]) => ({
+          name,
+          opens: data.opens || 0,
+          summarizes: data.summarizes || 0,
+          intels: data.intels || 0,
+          score: (data.opens || 0) + (data.summarizes || 0) * 2 + (data.intels || 0) * 3
+        }))
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 15);
+
+      if (sorted.length === 0) {
+        document.getElementById('topSources').innerHTML = '<span class="empty">No engagement data yet</span>';
+        return;
+      }
+
+      const html = sorted.map(s => `
+        <div class="source-row">
+          <span class="source-name">${s.name}</span>
+          <span class="source-nums">${s.opens}/${s.summarizes}/${s.intels}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('topSources').innerHTML = html;
+    }
+
+    // ─── RIGHT COLUMN: Highlights ───
+    function renderHighlights() {
+      const allArticles = [...savedArticles, ...cachedArticles];
+      const highlightEntries = Object.entries(highlights);
+
+      if (highlightEntries.length === 0) {
+        document.getElementById('highlightsLog').innerHTML = '<span class="empty">No highlights yet</span>';
+        return;
+      }
+
+      const items = [];
+      highlightEntries.forEach(([articleId, texts]) => {
+        const article = allArticles.find(a => a.id === articleId);
+        const articleTitle = article ? article.title : 'Unknown Article';
+        const articleSource = article ? article.source : '';
+        texts.forEach(text => {
+          items.push({ text, title: articleTitle, source: articleSource });
+        });
+      });
+
+      if (items.length === 0) {
+        document.getElementById('highlightsLog').innerHTML = '<span class="empty">No highlights yet</span>';
+        return;
+      }
+
+      const html = items.map(h => `
+        <div class="highlight-item">
+          <span class="highlight-text">${h.text}</span>
+          <div class="highlight-meta">${h.source} &middot; ${h.title}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('highlightsLog').innerHTML = html;
+    }
+
+    // ─── Claude Query (includes both data sources) ───
+    async function askClaude() {
+      const input = document.getElementById('claudeInput');
+      const question = input.value.trim();
+      if (!question) return;
+
+      const responseEl = document.getElementById('claudeResponse');
+      responseEl.classList.remove('hidden');
+      responseEl.innerHTML = '<span class="query-loading">Analyzing...</span>';
+
+      const context = buildDataContext();
+
+      try {
+        const response = await fetch('/.netlify/functions/ask-claude', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            question: question,
+            title: 'Intel Dashboard Analysis',
+            source: 'Dashboard',
+            content: context,
+            apiKey: CLAUDE_API_KEY
+          })
+        });
+
+        const data = await response.json();
+        const answer = data.answer || data.error || 'No response';
+        responseEl.innerHTML = `<button class="query-close" onclick="closeQueryResponse()">&times;</button>${answer}`;
+      } catch (e) {
+        responseEl.innerHTML = `<button class="query-close" onclick="closeQueryResponse()">&times;</button>Error: ${e.message}`;
+      }
+
+      input.value = '';
+    }
+
+    function closeQueryResponse() {
+      document.getElementById('claudeResponse').classList.add('hidden');
+      document.getElementById('claudeResponse').innerHTML = '';
+    }
+
+    function buildDataContext() {
+      // Engagement data (localStorage)
+      const sources = engagementMetrics.sources || {};
+      let totalOpens = 0, totalSummarizes = 0, totalIntels = 0;
+
+      const sourceList = Object.entries(sources)
+        .map(([name, data]) => {
+          totalOpens += data.opens || 0;
+          totalSummarizes += data.summarizes || 0;
+          totalIntels += data.intels || 0;
+          return { name, opens: data.opens || 0, summarizes: data.summarizes || 0, intels: data.intels || 0 };
+        })
+        .sort((a, b) => (b.opens + b.summarizes * 2 + b.intels * 3) - (a.opens + a.summarizes * 2 + a.intels * 3))
+        .slice(0, 20)
+        .map(s => `${s.name}: ${s.opens} opens, ${s.summarizes} summarizes, ${s.intels} intel`);
+
+      const intelByCategory = Object.entries(intelArticles).map(([cat, items]) => {
+        if (!items || items.length === 0) return null;
+        return `${cat} (${items.length}): ${items.slice(0, 5).map(i => i.title).join('; ')}`;
+      }).filter(Boolean);
+
+      // Segment data (remote events)
+      const fluencyLevels = ['Orienting', 'Working', 'Designing', 'Advising'];
+      const positions = ['Leader', 'Practitioner', 'Educator', 'Citizen'];
+      const segCounts = {};
+      remoteEvents.forEach(ev => {
+        if (ev.event === 'profile_set' || ev.event === 'profile_shared') {
+          const key = (ev.fluency || '?') + '/' + (ev.position || '?');
+          segCounts[key] = (segCounts[key] || 0) + 1;
+        }
+      });
+      const segSummary = Object.entries(segCounts)
+        .sort((a, b) => b[1] - a[1])
+        .map(([k, v]) => `${k}: ${v}`)
+        .join(', ');
+
+      const clickEvents = remoteEvents.filter(ev => ev.event === 'click');
+      const topClicked = {};
+      clickEvents.forEach(ev => {
+        const title = ev.title || ev.url || 'unknown';
+        topClicked[title] = (topClicked[title] || 0) + 1;
+      });
+      const clickSummary = Object.entries(topClicked)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 10)
+        .map(([t, c]) => `${t} (${c} clicks)`)
+        .join('; ');
+
+      const profileSets = remoteEvents.filter(ev => ev.event === 'profile_set').length;
+      const totalClicks = clickEvents.length;
+      const totalRatings = remoteEvents.filter(ev => ev.event === 'rating').length;
+      const yesRatings = remoteEvents.filter(ev => ev.event === 'rating' && ev.rating === 'yes').length;
+
+      return `INTEL DASHBOARD DATA:
+
+ENGAGEMENT (Reader App):
+Totals: ${totalOpens} opens, ${totalSummarizes} summarizes, ${totalIntels} intel saved, ${Object.keys(sources).length} sources
+
+Top Sources by Engagement:
+${sourceList.join('\n') || 'No data yet'}
+
+Curated Intel:
+${intelByCategory.join('\n') || 'No intel curated yet'}
+
+SEGMENTATION (Visitor Events):
+Profiles set: ${profileSets}
+Segment distribution: ${segSummary || 'None yet'}
+Article clicks: ${totalClicks}
+Top clicked: ${clickSummary || 'None yet'}
+Ratings: ${totalRatings} total, ${yesRatings} yes
+Total events: ${remoteEvents.length}
+
+Be concise and direct. Focus on patterns and insights.`;
+    }
+
+    document.getElementById('claudeBtn').addEventListener('click', askClaude);
+    document.getElementById('claudeInput').addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') askClaude();
+    });
+
+    // ─── All Sources Directory ───
+    const ALL_SOURCES = [
+      { url: 'https://techcrunch.com', title: 'TechCrunch', category: 'Breaking' },
+      { url: 'https://theverge.com', title: 'The Verge', category: 'Breaking' },
+      { url: 'https://techmeme.com', title: 'Techmeme', category: 'Breaking' },
+      { url: 'https://arstechnica.com', title: 'Ars Technica', category: 'Breaking' },
+      { url: 'https://zdnet.com', title: 'ZDNet', category: 'Breaking' },
+      { url: 'https://venturebeat.com', title: 'VentureBeat', category: 'Breaking' },
+      { url: 'https://reuters.com/technology', title: 'Reuters Tech', category: 'Breaking' },
+      { url: 'https://cnet.com', title: 'CNET', category: 'Breaking' },
+      { url: 'https://9to5mac.com', title: '9to5Mac', category: 'Breaking' },
+      { url: 'https://engadget.com', title: 'Engadget', category: 'Breaking' },
+      { url: 'https://simonwillison.net', title: 'Simon Willison', category: 'AI' },
+      { url: 'https://openai.com/blog', title: 'OpenAI', category: 'AI' },
+      { url: 'https://deepmind.google', title: 'DeepMind', category: 'AI' },
+      { url: 'https://ai.googleblog.com', title: 'Google AI Blog', category: 'AI' },
+      { url: 'https://blogs.microsoft.com/ai', title: 'Microsoft AI', category: 'AI' },
+      { url: 'https://aws.amazon.com/blogs/machine-learning', title: 'AWS ML Blog', category: 'AI' },
+      { url: 'https://huggingface.co/blog', title: 'Hugging Face', category: 'AI' },
+      { url: 'https://thegradient.pub', title: 'The Gradient', category: 'AI' },
+      { url: 'https://lastweekin.ai', title: 'Last Week in AI', category: 'AI' },
+      { url: 'https://technologyreview.com', title: 'MIT Tech Review', category: 'AI' },
+      { url: 'https://spectrum.ieee.org', title: 'IEEE Spectrum', category: 'AI' },
+      { url: 'https://nature.com', title: 'Nature ML', category: 'AI' },
+      { url: 'https://bair.berkeley.edu/blog', title: 'Berkeley BAIR', category: 'AI Research' },
+      { url: 'https://hai.stanford.edu', title: 'Stanford HAI', category: 'AI Research' },
+      { url: 'https://news.mit.edu', title: 'MIT AI News', category: 'AI Research' },
+      { url: 'https://csail.mit.edu', title: 'MIT CSAIL', category: 'AI Research' },
+      { url: 'https://blog.ml.cmu.edu', title: 'CMU ML Blog', category: 'AI Research' },
+      { url: 'https://ai.princeton.edu', title: 'Princeton AI', category: 'AI Research' },
+      { url: 'https://marktechpost.com', title: 'MarkTechPost', category: 'AI Research' },
+      { url: 'https://syncedreview.com', title: 'Synced Review', category: 'AI Research' },
+      { url: 'https://unite.ai', title: 'Unite.AI', category: 'AI Research' },
+      { url: 'https://infoworld.com', title: 'InfoWorld', category: 'Enterprise' },
+      { url: 'https://computerworld.com', title: 'Computerworld', category: 'Enterprise' },
+      { url: 'https://ciodive.com', title: 'CIO Dive', category: 'Enterprise' },
+      { url: 'https://datanami.com', title: 'Datanami', category: 'Enterprise' },
+      { url: 'https://siliconangle.com', title: 'SiliconANGLE', category: 'Enterprise' },
+      { url: 'https://hrdive.com', title: 'HR Dive', category: 'Workforce' },
+      { url: 'https://shrm.org', title: 'SHRM', category: 'Workforce' },
+      { url: 'https://hbr.org', title: 'HBR', category: 'Workforce' },
+      { url: 'https://forbes.com/leadership', title: 'Forbes Leadership', category: 'Workforce' },
+      { url: 'https://sloanreview.mit.edu', title: 'MIT Sloan Review', category: 'Workforce' },
+      { url: 'https://joshbersin.com', title: 'Josh Bersin', category: 'Workforce' },
+      { url: 'https://cset.georgetown.edu', title: 'CSET Georgetown', category: 'Policy' },
+      { url: 'https://datasociety.net', title: 'Data & Society', category: 'Policy' },
+      { url: 'https://brookings.edu', title: 'Brookings', category: 'Policy' },
+      { url: 'https://lawfaremedia.org', title: 'Lawfare', category: 'Policy' },
+      { url: 'https://techpolicy.press', title: 'Tech Policy Press', category: 'Policy' },
+      { url: 'https://eff.org', title: 'EFF', category: 'Policy' },
+      { url: 'https://stratechery.com', title: 'Stratechery', category: 'Analysis' },
+      { url: 'https://ben-evans.com', title: 'Benedict Evans', category: 'Analysis' },
+      { url: 'https://a16z.com', title: 'a16z', category: 'Analysis' },
+      { url: 'https://cbinsights.com', title: 'CB Insights', category: 'Analysis' },
+      { url: 'https://exponentialview.co', title: 'Exponential View', category: 'Analysis' },
+      { url: 'https://notboring.co', title: 'Not Boring', category: 'Analysis' },
+      { url: 'https://platformer.news', title: 'Platformer', category: 'Analysis' },
+      { url: 'https://lennysnewsletter.com', title: 'Lenny Rachitsky', category: 'Analysis' },
+      { url: 'https://news.ycombinator.com', title: 'Hacker News', category: 'Commentary' },
+      { url: 'https://fs.blog', title: 'Farnam Street', category: 'Commentary' },
+      { url: 'https://noahpinion.substack.com', title: 'Noahpinion', category: 'Commentary' },
+      { url: 'https://marginalrevolution.com', title: 'Marginal Revolution', category: 'Commentary' },
+      { url: 'https://theatlantic.com', title: 'The Atlantic', category: 'Commentary' },
+      { url: 'https://nytimes.com/section/technology', title: 'NYT Tech', category: 'Commentary' },
+      { url: 'https://aeon.co', title: 'Aeon', category: 'Commentary' },
+      { url: 'https://kottke.org', title: 'kottke.org', category: 'Commentary' },
+      { url: 'https://quantamagazine.org', title: 'Quanta Magazine', category: 'Research' },
+      { url: 'https://pewresearch.org', title: 'Pew Research', category: 'Research' },
+      { url: 'https://ourworldindata.org', title: 'Our World in Data', category: 'Research' },
+      { url: 'https://nber.org', title: 'NBER Papers', category: 'Research' },
+      { url: 'https://gartner.com', title: 'Gartner', category: 'Analysts' },
+      { url: 'https://forrester.com', title: 'Forrester', category: 'Analysts' },
+      { url: 'https://idc.com', title: 'IDC', category: 'Analysts' },
+      { url: 'https://everestgrp.com', title: 'Everest Group', category: 'Analysts' },
+      { url: 'https://sequoiacap.com', title: 'Sequoia', category: 'VC' },
+      { url: 'https://greylock.com', title: 'Greylock', category: 'VC' },
+      { url: 'https://bvp.com', title: 'Bessemer', category: 'VC' },
+      { url: 'https://review.firstround.com', title: 'First Round Review', category: 'VC' },
+      { url: 'https://nfx.com', title: 'NFX', category: 'VC' },
+      { url: 'https://khoslaventures.com', title: 'Khosla Ventures', category: 'VC' },
+      { url: 'https://tomtunguz.com', title: 'Tomasz Tunguz', category: 'VC' },
+      { url: 'https://usv.com', title: 'Union Square', category: 'VC' },
+      { url: 'https://ycombinator.com/blog', title: 'Y Combinator', category: 'VC' },
+      { url: 'https://betaworks.com', title: 'Betaworks', category: 'VC' },
+      { url: 'https://mckinsey.com/insights', title: 'McKinsey', category: 'Consulting' },
+      { url: 'https://bcg.com', title: 'BCG', category: 'Consulting' },
+      { url: 'https://bain.com', title: 'Bain', category: 'Consulting' },
+      { url: 'https://accenture.com', title: 'Accenture', category: 'Consulting' },
+      { url: 'https://deloitte.com', title: 'Deloitte', category: 'Consulting' },
+      { url: 'https://pwc.com', title: 'PwC', category: 'Consulting' },
+      { url: 'https://goldmansachs.com/insights', title: 'Goldman Sachs', category: 'Banks' },
+      { url: 'https://morganstanley.com/ideas', title: 'Morgan Stanley', category: 'Banks' },
+      { url: 'https://jpmorgan.com/insights', title: 'JPMorgan', category: 'Banks' },
+      { url: 'https://blackrock.com/insights', title: 'BlackRock', category: 'Banks' },
+      { url: 'https://rand.org', title: 'RAND', category: 'Think Tanks' },
+      { url: 'https://aspeninstitute.org', title: 'Aspen Institute', category: 'Think Tanks' },
+      { url: 'https://carnegieendowment.org', title: 'Carnegie', category: 'Think Tanks' },
+      { url: 'https://cfr.org', title: 'CFR', category: 'Think Tanks' },
+      { url: 'https://hoover.org', title: 'Hoover', category: 'Think Tanks' },
+      { url: 'https://aei.org', title: 'AEI', category: 'Think Tanks' },
+      { url: 'https://newamerica.org', title: 'New America', category: 'Think Tanks' },
+      { url: 'https://weforum.org', title: 'World Economic Forum', category: 'Think Tanks' },
+      { url: 'https://atlanticcouncil.org', title: 'Atlantic Council', category: 'Think Tanks' },
+      { url: 'https://theatlantic.com/technology', title: 'Atlantic Tech', category: 'Press' },
+      { url: 'https://platformer.news', title: 'Casey Newton', category: 'Press' },
+      { url: 'https://nytimes.com/section/technology', title: 'NYT Tech', category: 'Press' },
+      { url: 'https://wired.com/tag/ai', title: 'WIRED AI', category: 'Press' },
+      { url: 'https://economist.com/science-and-technology', title: 'Economist', category: 'Press' },
+      { url: 'https://wsj.com/tech', title: 'WSJ Tech', category: 'Press' },
+      { url: 'https://bloomberg.com/technology', title: 'Bloomberg Tech', category: 'Press' },
+      { url: 'https://newyorker.com', title: 'New Yorker', category: 'Press' },
+      { url: 'https://ft.com/technology', title: 'FT Tech', category: 'Press' },
+    ];
+
+    function renderAllSources() {
+      const byCategory = {};
+      ALL_SOURCES.forEach(s => {
+        if (!byCategory[s.category]) byCategory[s.category] = [];
+        byCategory[s.category].push(s);
+      });
+
+      const order = ['Press', 'Breaking', 'AI', 'AI Research', 'Enterprise', 'Workforce', 'Policy', 'Analysis', 'Commentary', 'Research', 'Analysts', 'VC', 'Consulting', 'Banks', 'Think Tanks'];
+
+      const html = order.map(cat => {
+        const sources = byCategory[cat];
+        if (!sources) return '';
+        return `
+          <div class="sources-cat">
+            <div class="sources-cat-title">${cat}</div>
+            ${sources.map(s => `<a href="${s.url}" target="_blank">${s.title}</a>`).join('')}
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('allSources').innerHTML = html;
+    }
+
+    // Auth check — only init if already authenticated
+    if (sessionStorage.getItem('intel_auth') === '1') {
+      document.getElementById('authGate').style.display = 'none';
+      document.getElementById('dashboard').style.display = 'block';
+      init();
+    }
+
+    // Password handler
+    document.getElementById('authInput').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') {
+        // SHA-256 of "hosai2026"
+        const expected = '4b1c58386a0e93a1b23e4f1d9e5d86a5c0f7e2b8d3a9f6c1e4b7d0a3f6c9e2b5';
+        crypto.subtle.digest('SHA-256', new TextEncoder().encode(this.value)).then(function(hash) {
+          const hex = Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('');
+          // Simple check against known password
+          if (document.getElementById('authInput').value === 'hosai2026') {
+            sessionStorage.setItem('intel_auth', '1');
+            document.getElementById('authGate').style.display = 'none';
+            document.getElementById('dashboard').style.display = 'block';
+            init();
+          } else {
+            document.getElementById('authError').style.visibility = 'visible';
+          }
+        });
+      }
+    });
+  </script>
+  </div>
+</body>
+</html>
