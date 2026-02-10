@@ -55,7 +55,7 @@ After a day of ideas and theory, Dixon closed with a story about doing. It hit h
 
 <div class="essay-break">·  ·  ·</div>
 
-The boundaries that feel the most fixed are the ones in our heads. Wagner has no choice. Dixon has a problem she can't let go of. Many of us have neither crisis nor obsession to act on. We have a role that works, a career built on expertise the market used to protect, and a growing suspicion that the protection is ending. That suspicion is the *starting point to move.*
+The boundaries that feel the most fixed are the ones in our heads. Wagner has no choice. Dixon has a problem she can't let go of. Many of us have neither crisis nor obsession to act on. We have a role that works, a career built on what the market used to protect, and a growing suspicion that the protection is ending. That suspicion is the *starting point to move.*
 
 Marshall McLuhan studied what technology does to people. He described the blockage to act decades ago: a "deep-seated repugnance" against understanding the forces reshaping our world, because understanding demands "far too much responsibility for our actions." Doom and utopia are appeals to that repugnance. Both say the outcome is decided. Both say responsibility is not yours to take.
 
