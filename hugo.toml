@@ -4,6 +4,10 @@ title = 'Chris Perry'
 theme = 'PaperMod'
 googleAnalytics = 'G-RY4PSWDL8E'
 
+[services]
+  [services.googleAnalytics]
+    ID = 'G-RY4PSWDL8E'
+
 # Build settings
 enableRobotsTXT = true
 buildDrafts = false
