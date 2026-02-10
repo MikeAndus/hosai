@@ -77,6 +77,8 @@ The bank's program manager is still working in two tabs. The $12 million platfor
 
 Build the system around the people already moving. That's a Human OS.
 
+<div class="essay-break">·  ·  ·</div>
+
 <p class="essay-meta" style="margin-top: 2rem;">First in the series: <a href="/renaissance/">Our Third Option</a> — The frame that both doom and utopia miss.</p>
 
 <p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20Human%20OS%20for%20AI&body=Human%20OS%20for%20AI%20%E2%80%94%20The%20overlooked%20bottleneck%20in%20AI%20isn%27t%20technology.%20It%27s%20the%20people%20who%20have%20to%20use%20it.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fmanifesto%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>

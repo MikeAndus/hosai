@@ -66,6 +66,8 @@ It's late Sunday night. I've been inside Claude Code all week, and I think it's 
 
 What I'm working on isn't an essay. It's a mirror.
 
+<div class="essay-break">·  ·  ·</div>
+
 <p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/manifesto/">Human OS for AI</a> — The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
 
 <p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20The%20Authorship%20Watch&body=The%20Authorship%20Watch%20%E2%80%94%20What%20AI%20does%20to%20the%20person%20holding%20the%20pen.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fhuman-element%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>
