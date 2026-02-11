@@ -96,6 +96,12 @@
       "url": "https://techxplore.com/news/2026-02-latam-gpt-latin-american-ai.html",
       "source": "TechXplore AI",
       "addedAt": "2026-02-11T00:04:27.408Z"
+    },
+    {
+      "title": "Is this the way the world ends?",
+      "url": "https://www.ft.com/content/e79fc6dd-554f-451b-a9f3-ed4b24f69218",
+      "source": "ft.com",
+      "addedAt": "2026-02-11T00:24:16.595Z"
     }
   ],
   "analysis": [
@@ -104,6 +110,24 @@
       "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731/",
       "source": "theatlantic.com",
       "addedAt": "2026-02-11T00:02:00.344Z"
+    },
+    {
+      "title": "What Consumers Actually Think About Ads In ChatGPT",
+      "url": "https://www.forrester.com/blogs/what-consumers-actually-think-about-ads-in-chatgpt/",
+      "source": "Forrester",
+      "addedAt": "2026-02-11T00:21:21.267Z"
+    },
+    {
+      "title": "The Robot Posters Aren’t Alive … Yet",
+      "url": "https://nymag.com/intelligencer/article/ai-artificial-intelligence-social-media-awakening-moltbot.html",
+      "source": "nymag.com",
+      "addedAt": "2026-02-11T22:11:46.217Z"
+    },
+    {
+      "title": "Is this the way the world ends?",
+      "url": "https://www.ft.com/content/e79fc6dd-554f-451b-a9f3-ed4b24f69218",
+      "source": "ft.com",
+      "addedAt": "2026-02-11T22:11:54.066Z"
     }
   ],
   "outlook": [
@@ -120,6 +144,12 @@
       "url": "https://www.ft.com/content/1c63983f-5ff0-4b70-ad55-7e4334f59422",
       "source": "FT Tech",
       "addedAt": "2026-02-11T00:02:17.223Z"
+    },
+    {
+      "title": "America Isn’t Ready for What AI Will Do to Jobs",
+      "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731/",
+      "source": "theatlantic.com",
+      "addedAt": "2026-02-11T22:11:56.808Z"
     }
   ]
 }
