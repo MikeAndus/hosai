@@ -20,7 +20,7 @@ schema_description: "What happens to the person holding the pen when AI enters t
 
 <div class="essay-break">·  ·  ·</div>
 
-<span class="drop-cap">I</span> worked nights last week on what AI does to writing, and writers.
+<span class="drop-cap">I</span> spent last week writing about what AI does to writers.
 
 On Friday around 2 AM, I shut it down. Opus 4.5 helped me rework it, tighten language, cut paragraphs I didn't see were dead. The sentences looked clean.
 
