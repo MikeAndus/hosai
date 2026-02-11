@@ -1,722 +1,125 @@
 {
-  "breaking": [
+  "news": [
     {
-      "title": "This A.I. Tool Is Going Viral. Five Ways People Are Using It.",
-      "url": "https://www.nytimes.com/2026/01/23/technology/claude-code.html",
-      "source": "nytimes.com",
-      "addedAt": "2026-02-05T05:09:54.134Z"
-    },
-    {
-      "title": "Opinion Divided on Moltbook Social Network for AI Agents",
-      "url": "https://aibusiness.com/agentic-ai/opinion-divided-on-moltbook-social-network",
-      "source": "AI Business",
-      "addedAt": "2026-02-05T07:19:42.041Z"
-    },
-    {
-      "title": "AI agent adoption and budgets will rise significantly in 2026, despite challenges",
-      "url": "https://www.zdnet.com/article/ai-agent-adoption-will-rise-in-2026/",
-      "source": "ZDNet",
-      "addedAt": "2026-02-05T17:17:04.684Z"
-    },
-    {
-      "title": "AI agents are prompting human boom scrolling",
-      "url": "https://www.ft.com/content/b5022f40-f538-41bd-82c5-199b39924d37",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T17:30:03.915Z"
-    }
-  ],
-  "research": [
-    {
-      "title": "Project Genie: Experimenting with infinite, interactive worlds",
-      "url": "https://deepmind.google/blog/project-genie-experimenting-with-infinite-interactive-worlds/",
-      "source": "DeepMind",
-      "addedAt": "2026-02-05T04:22:43.932Z"
-    },
-    {
-      "title": "Google set to double AI spending to $185bn after strong earnings",
-      "url": "https://www.ft.com/content/22d97d8e-1101-4b1b-8a28-66054dfa363a",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T17:53:13.277Z"
-    },
-    {
-      "title": "When AI Persuades: Adversarial Explanation Attacks on Human Trust in AI-Assisted Decision Making",
-      "url": "https://arxiv.org/abs/2602.04003",
-      "source": "arXiv AI",
-      "addedAt": "2026-02-05T18:30:33.786Z"
-    },
-    {
-      "title": "Vibe AIGC: A New Paradigm for Content Generation via Agentic Orchestration",
-      "url": "https://arxiv.org/abs/2602.04575",
-      "source": "arXiv AI",
-      "addedAt": "2026-02-05T18:38:47.117Z"
-    },
-    {
-      "title": "3 Challenges to Overcome for AI/ML Adoption in Higher Ed",
-      "url": "https://edtechmagazine.com/higher/article/2026/02/3-challenges-overcome-aiml-adoption-higher-ed",
-      "source": "EdTech Magazine",
-      "addedAt": "2026-02-05T23:36:50.998Z"
-    },
-    {
-      "title": "Claude Code Agent Teams",
-      "url": "https://code.claude.com/docs/en/agent-teams",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T23:51:27.639Z"
-    },
-    {
-      "title": "AI decision aids aren't neutral: Why some users become easier to mislead",
-      "url": "https://techxplore.com/news/2026-02-ai-decision-aids-neutral-users.html",
-      "source": "TechXplore AI",
-      "addedAt": "2026-02-10T00:15:01.177Z"
-    },
-    {
-      "title": "How AI trained on birds is surfacing underwater mysteries",
-      "url": "https://research.google/blog/how-ai-trained-on-birds-is-surfacing-underwater-mysteries/",
-      "source": "Google Research",
-      "addedAt": "2026-02-10T00:18:37.599Z"
-    },
-    {
-      "title": "Why are 92% of execs unprepared to lead change?",
-      "url": "https://hrexecutive.com/why-are-92-of-execs-unprepared-to-lead-change/",
-      "source": "HR Executive",
-      "addedAt": "2026-02-10T00:22:37.919Z"
-    },
-    {
-      "title": "New research suggests AI model updates are now \"significant social events\" involving real mourning",
-      "url": "https://the-decoder.com/new-research-suggests-ai-model-updates-are-now-significant-social-events-involving-real-mourning/",
-      "source": "The Decoder",
-      "addedAt": "2026-02-10T00:26:25.797Z"
-    },
-    {
-      "title": "OpenClaw AI chatbots are running amok — these scientists are listening in",
-      "url": "https://www.nature.com/articles/d41586-026-00370-w",
-      "source": "Nature ML",
-      "addedAt": "2026-02-10T00:32:38.820Z"
-    },
-    {
-      "title": "Collaborating on a nationwide randomized study of AI in real-world virtual care",
-      "url": "https://research.google/blog/collaborating-on-a-nationwide-randomized-study-of-ai-in-real-world-virtual-care/",
-      "source": "Google Research",
-      "addedAt": "2026-02-10T00:38:20.414Z"
-    },
-    {
-      "title": "What Counts As A Mind?",
-      "url": "https://www.noemamag.com/what-counts-as-a-mind",
-      "source": "Noema Magazine",
-      "addedAt": "2026-02-10T02:24:30.027Z"
-    }
-  ],
-  "policy": [
-    {
-      "title": "Firefox users didn't want AI, so Mozilla is giving them a way to kill it",
-      "url": "https://www.zdnet.com/article/firefox-turn-off-ai-features-switch-how-to/",
-      "source": "ZDNet",
-      "addedAt": "2026-02-05T18:00:52.914Z"
-    },
-    {
-      "title": "Education Innovation: From The Roots Up",
-      "url": "https://www.hoover.org/research/education-innovation-roots",
-      "source": "Hoover Institution",
-      "addedAt": "2026-02-05T18:29:43.359Z"
-    },
-    {
-      "title": "Unsealed Court Documents Show Teen Addiction Was Big Tech's \"Top Priority\"",
-      "url": "https://techoversight.org/2026/01/25/top-report-mdl-jan-25/",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T23:39:37.118Z"
-    },
-    {
-      "title": "What’s the ROI on AI?",
-      "url": "https://hbr.org/2026/02/whats-the-roi-on-ai",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-10T00:31:07.392Z"
-    },
-    {
-      "title": "Increase of AI bots on the Internet sparks arms race",
-      "url": "https://arstechnica.com/ai/2026/02/increase-of-ai-bots-on-the-internet-sparks-arms-race/",
-      "source": "Ars Technica",
-      "addedAt": "2026-02-10T00:34:34.450Z"
-    },
-    {
-      "title": "The Education Exchange: Public Education’s No Good, Very Bad Century (So Far)",
-      "url": "https://www.educationnext.org/the-education-exchange-public-educations-no-good-very-bad-century-so-far/",
-      "source": "Education Next",
-      "addedAt": "2026-02-10T02:20:38.978Z"
-    }
-  ],
-  "tools": [
-    {
-      "title": "AI is killing B2B SaaS",
-      "url": "https://nmn.gl/blog/ai-killing-b2b-saas",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T04:33:59.494Z"
-    },
-    {
-      "title": "Microsoft's Copilot chatbot is running into problems",
-      "url": "https://www.wsj.com/tech/ai/microsofts-pivotal-ai-product-is-running-into-big-problems-ce235b28",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T04:34:11.635Z"
-    },
-    {
-      "title": "​Sequential Attention: Making AI models leaner and faster without sacrificing accuracy",
-      "url": "https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/",
-      "source": "Google Research",
-      "addedAt": "2026-02-05T16:01:15.124Z"
-    }
-  ],
-  "takes": [
-    {
-      "title": "How to Foster Psychological Safety When AI Erodes Trust on Your Team",
-      "url": "https://hbr.org/2026/02/how-to-foster-psychological-safety-when-ai-erodes-trust-on-your-team",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-05T04:20:08.628Z"
-    },
-    {
-      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
-      "url": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
-      "source": "TechCrunch",
-      "addedAt": "2026-02-05T04:24:00.439Z"
-    },
-    {
-      "title": "Being in the world: rules and risk",
-      "url": "https://aeon.co/videos/true-mastery-demands-going-beyond-the-rules-to-learn-for-yourself?utm_source=rss-feed",
-      "source": "Aeon",
-      "addedAt": "2026-02-05T04:34:47.742Z"
-    },
-    {
-      "title": "Author Talks: How AI could redefine progress and potential",
-      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-ai-could-redefine-progress-and-potential",
-      "source": "McKinsey Insights",
-      "addedAt": "2026-02-05T05:24:56.202Z"
-    }
-  ],
-  "talent": [
-    {
-      "title": "Why More Companies Are Recognizing the Benefits of Keeping Older Employees",
-      "url": "https://longevity.stanford.edu/why-more-companies-are-recognizing-the-benefits-of-keeping-older-employees/",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T04:18:16.702Z"
-    },
-    {
-      "title": "How to Foster Psychological Safety When AI Erodes Trust on Your Team",
-      "url": "https://hbr.org/2026/02/how-to-foster-psychological-safety-when-ai-erodes-trust-on-your-team",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-05T04:19:41.680Z"
-    },
-    {
-      "title": "The Great Reinvention of Human Resources Has Begun",
-      "url": "https://joshbersin.com/2026/01/the-great-reinvention-of-human-resources-has-begun/",
-      "source": "Josh Bersin",
-      "addedAt": "2026-02-05T04:23:04.936Z"
-    },
-    {
-      "title": "I took apart the new AirTag 2 and found a serious flaw in Apple's popular tracker",
-      "url": "https://www.zdnet.com/article/apple-airtag-2-popular-tracker-flaw/",
-      "source": "ZDNet",
-      "addedAt": "2026-02-05T05:20:28.673Z"
-    }
-  ],
-  "industry": [
-    {
-      "title": "Raising a Special Little AI",
-      "url": "https://www.notboring.co/p/raising-a-special-little-ai",
-      "source": "Not Boring",
-      "addedAt": "2026-02-05T04:21:11.827Z"
-    },
-    {
-      "title": "Skills Ontology: What Is It & How To Build One?",
-      "url": "https://www.aihr.com/blog/skills-ontology/",
-      "source": "AIHR Blog",
-      "addedAt": "2026-02-05T04:20:00.778Z"
-    },
-    {
-      "title": "I took apart the new AirTag 2 and found a serious flaw in Apple's popular tracker",
-      "url": "https://www.zdnet.com/article/apple-airtag-2-popular-tracker-flaw/",
-      "source": "ZDNet",
-      "addedAt": "2026-02-05T05:20:22.925Z"
-    },
-    {
-      "title": "New Site Lets AI Rent Human Bodies",
-      "url": "https://futurism.com/artificial-intelligence/ai-rent-human-bodies",
+      "title": "Anthropic Researcher Quits in Cryptic Public Letter",
+      "url": "https://futurism.com/artificial-intelligence/anthropic-researcher-quits-cryptic-letter",
       "source": "Futurism",
-      "addedAt": "2026-02-05T07:20:05.071Z"
+      "addedAt": "2026-02-10T19:00:39.480Z"
     },
     {
-      "title": "Execs’ AI plans fueled by fear of falling behind, not ROI",
-      "url": "https://hrexecutive.com/execs-ai-plans-fueled-by-fear-of-falling-behind-not-roi/",
-      "source": "HR Executive",
-      "addedAt": "2026-02-05T16:27:13.927Z"
+      "title": "Sources: KPMG negotiated a 14% lower fee for its 2025 audit by threatening to find a new accountant if Grant Thornton didn't pass on its cost savings from AI (Stephen Foley/Financial Times)",
+      "url": "http://www.techmeme.com/260210/p43#a260210p43",
+      "source": "Techmeme",
+      "addedAt": "2026-02-10T19:01:18.138Z"
     },
     {
-      "title": "AI workflow tools could change work across the enterprise",
-      "url": "https://www.cio.com/article/4128101/ai-workflow-tools-could-change-work-across-the-enterprise.html",
-      "source": "CIO.com",
-      "addedAt": "2026-02-05T17:54:52.617Z"
-    },
-    {
-      "title": "Nvidia and Dassault Systèmes combine digital twins and AI in industry world models",
-      "url": "https://www.cio.com/article/4127939/nvidia-and-dassault-systemes-combine-digital-twins-and-ai-in-industry-world-models.html",
-      "source": "CIO.com",
-      "addedAt": "2026-02-05T18:06:56.044Z"
-    },
-    {
-      "title": "Where is AI showing up in the productivity data? ",
-      "url": "https://www.ft.com/content/d6fdc04f-85cf-4358-a686-298c3de0e25b",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T18:29:15.872Z"
-    },
-    {
-      "title": "To Drive AI Adoption, Build Your Team’s Product Management Skills",
-      "url": "https://hbr.org/2026/02/hb-to-drive-ai-adoption-build-your-teams-product-management-skills",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-06T00:01:41.462Z"
-    },
-    {
-      "title": "AI companies want you to stop chatting with bots and start managing them",
-      "url": "https://arstechnica.com/information-technology/2026/02/ai-companies-want-you-to-stop-chatting-with-bots-and-start-managing-them/",
-      "source": "Ars Technica",
-      "addedAt": "2026-02-10T00:33:08.368Z"
-    },
-    {
-      "title": "IT leaders grapple with AI agent sprawl",
-      "url": "https://www.ciodive.com/news/it-leaders-grapple-ai-agent-sprawl-integration/811411/",
-      "source": "CIO Dive",
-      "addedAt": "2026-02-10T00:34:43.617Z"
-    },
-    {
-      "title": "What vendors don't tell you about the real cost of AI",
-      "url": "https://www.informationweek.com/machine-learning-ai/what-vendors-don-t-tell-you-about-the-real-cost-of-ai",
-      "source": "InformationWeek",
-      "addedAt": "2026-02-10T00:39:31.252Z"
-    },
-    {
-      "title": "What does trustworthy AI look like in 2026?",
-      "url": "https://www.informationweek.com/machine-learning-ai/what-does-trustworthy-ai-look-like-in-2026-",
-      "source": "InformationWeek",
-      "addedAt": "2026-02-10T02:20:05.158Z"
-    },
-    {
-      "title": "When earnings calls demand AI ROI, how can CIOs meet the challenge?",
-      "url": "https://www.informationweek.com/it-management/when-earnings-calls-demand-ai-roi-how-can-cios-meet-the-challenge-",
-      "source": "InformationWeek",
-      "addedAt": "2026-02-10T02:22:15.115Z"
-    }
-  ],
-  "ideas": [
-    {
-      "title": "AI agents are prompting human boom scrolling",
-      "url": "https://www.ft.com/content/b5022f40-f538-41bd-82c5-199b39924d37",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T17:24:11.832Z"
-    },
-    {
-      "title": "The Absolute Insanity of Moltbook",
-      "url": "https://www.kdnuggets.com/the-absolute-insanity-of-moltbook",
-      "source": "KDnuggets",
-      "addedAt": "2026-02-05T18:05:19.680Z"
-    },
-    {
-      "title": "An Interview with Benedict Evans About AI and Software",
-      "url": "https://stratechery.com/2026/an-interview-with-benedict-evans-about-ai-and-software/",
-      "source": "Stratechery",
-      "addedAt": "2026-02-05T18:07:18.176Z"
-    },
-    {
-      "title": "The beauty of friction ",
-      "url": "https://www.ft.com/content/f9d6e097-93b9-4a8a-9c7a-1b78fdc1e095",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T18:28:55.184Z"
-    },
-    {
-      "title": "Anthropic’s Secret Weapon Is Its Cult of Safety",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-02-05/anthropic-ai-safety-obsession-is-its-secret-weapon",
-      "source": "Parmy Olson",
-      "addedAt": "2026-02-05T23:37:39.440Z"
-    },
-    {
-      "title": "To Drive AI Adoption, Build Your Team’s Product Management Skills",
-      "url": "https://hbr.org/2026/02/hb-to-drive-ai-adoption-build-your-teams-product-management-skills",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-10T00:15:19.826Z"
-    },
-    {
-      "title": "How Liminalism Became the Defining Aesthetic of Our Time",
-      "url": "https://hyperallergic.com/how-liminalism-became-the-defining-aesthetic-of-our-time/",
-      "source": "Hyperallergic",
-      "addedAt": "2026-02-10T00:16:52.192Z"
-    },
-    {
-      "title": "A.I. Is Making Doctors Answer a Question: What Are They Really Good For?",
-      "url": "https://www.nytimes.com/2026/02/09/health/ai-chatbots-doctors-medicine.html",
-      "source": "NYT Tech",
-      "addedAt": "2026-02-10T00:19:13.251Z"
-    },
-    {
-      "title": "Claude AI May Make Analyst Groupthink Even Worse",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-02-09/anthropic-claude-financial-markets-should-brace-for-ai-groupthink",
-      "source": "Parmy Olson",
-      "addedAt": "2026-02-10T00:25:17.629Z"
-    },
-    {
-      "title": "The Only Thing Standing Between Humanity and AI Apocalypse Is … Claude?",
-      "url": "https://www.wired.com/story/the-only-thing-standing-between-humanity-and-ai-apocalypse-is-claude/",
-      "source": "WIRED AI",
-      "addedAt": "2026-02-10T00:29:59.137Z"
-    },
-    {
-      "title": "Best AI Tools for College Students: A Guide for Higher Ed",
-      "url": "https://edtechmagazine.com/higher/article/2026/02/best-ai-tools-college-students-guide-higher-ed-perfcon",
-      "source": "EdTech Magazine",
-      "addedAt": "2026-02-10T00:30:34.961Z"
-    },
-    {
-      "title": "The Olympics mindset and the discipline behind great innovation",
-      "url": "https://www.mckinsey.com/about-us/overview/the-olympics-mindset-and-the-discipline-behind-great-innovation",
-      "source": "McKinsey Insights",
-      "addedAt": "2026-02-10T00:32:04.650Z"
-    },
-    {
-      "title": "Everything Is at Stake",
-      "url": "https://thebaffler.com/latest/everything-is-at-stake-tadepalli?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed",
-      "source": "The Baffler",
-      "addedAt": "2026-02-10T00:36:40.493Z"
-    },
-    {
-      "title": "Information Is Beautiful",
-      "url": "https://informationisbeautiful.net/",
+      "title": "The Singularity will occur on a Tuesday",
+      "url": "https://campedersen.com/singularity",
       "source": "Hacker News",
-      "addedAt": "2026-02-10T00:37:44.302Z"
+      "addedAt": "2026-02-10T19:01:54.245Z"
     },
     {
-      "title": "A Beginner’s Reading List for Large Language Models for 2026",
-      "url": "https://machinelearningmastery.com/a-beginners-reading-list-for-large-language-models-for-2026/",
-      "source": "ML Mastery",
-      "addedAt": "2026-02-10T02:20:22.024Z"
+      "title": "US brokerage shares slide in latest sell-off driven by new AI tool",
+      "url": "https://www.ft.com/content/1c63983f-5ff0-4b70-ad55-7e4334f59422",
+      "source": "FT Tech",
+      "addedAt": "2026-02-10T23:18:21.319Z"
     },
     {
-      "title": "At Age 25, Wikipedia Refuses to Evolve",
-      "url": "https://spectrum.ieee.org/wikipedia-at-25",
-      "source": "IEEE Spectrum",
-      "addedAt": "2026-02-10T02:21:59.261Z"
-    },
-    {
-      "title": "Securing Nonhuman Identities in Higher Education",
-      "url": "https://edtechmagazine.com/higher/article/2026/01/securing-nonhuman-identities-higher-education",
-      "source": "EdTech Magazine",
-      "addedAt": "2026-02-10T02:23:19.894Z"
-    },
-    {
-      "title": "What Counts As A Mind?",
-      "url": "https://www.noemamag.com/what-counts-as-a-mind",
-      "source": "Noema Magazine",
-      "addedAt": "2026-02-10T02:24:11.182Z"
+      "title": "America Isn’t Ready for What AI Will Do to Jobs",
+      "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731/",
+      "source": "theatlantic.com",
+      "addedAt": "2026-02-11T00:00:36.995Z"
     }
   ],
   "signals": [
     {
-      "title": "Reality is losing the deepfake war",
-      "url": "https://www.theverge.com/podcast/874038/ai-deepfakes-war-on-reality-c2pa-labels",
-      "source": "The Verge",
-      "addedAt": "2026-02-05T17:51:11.328Z"
-    },
-    {
-      "title": "Increase of AI bots on the Internet sparks arms race",
-      "url": "https://arstechnica.com/ai/2026/02/increase-of-ai-bots-on-the-internet-sparks-arms-race/",
-      "source": "Ars Technica",
-      "addedAt": "2026-02-05T17:58:12.537Z"
-    },
-    {
-      "title": "Company as Code",
-      "url": "https://blog.42futures.com/p/company-as-code",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T18:04:04.423Z"
-    },
-    {
-      "title": "Arguments for Rapid Economic Shock from AI",
-      "url": "https://www.nextbigfuture.com/2026/02/arguments-for-rapid-economic-shock-from-ai.html",
-      "source": "Next Big Future",
-      "addedAt": "2026-02-05T18:55:35.530Z"
-    },
-    {
-      "title": "Mustafa Suleyman – AI is hacking our empathy circuits",
-      "url": "https://www.exponentialview.co/p/mustafa-suleyman-ai-is-hacking-our",
-      "source": "Exponential View",
-      "addedAt": "2026-02-05T23:40:29.557Z"
-    },
-    {
-      "title": "An AI Bot Is Making Podcasts With Users’ Research. These Scholars Aren’t Impressed.",
-      "url": "https://www.chronicle.com/article/an-ai-bot-is-making-podcasts-with-users-research-these-scholars-arent-impressed",
-      "source": "Chronicle of Higher Ed",
-      "addedAt": "2026-02-06T00:04:17.567Z"
-    },
-    {
-      "title": "Opinion Divided on Moltbook Social Network for AI Agents",
-      "url": "https://aibusiness.com/agentic-ai/opinion-divided-on-moltbook-social-network",
-      "source": "AI Business",
-      "addedAt": "2026-02-06T00:10:33.996Z"
-    },
-    {
-      "title": "How much does chatbot bias influence users? A lot, it turns out",
-      "url": "https://techxplore.com/news/2026-02-chatbot-bias-users-lot.html",
-      "source": "TechXplore AI",
-      "addedAt": "2026-02-10T00:19:43.981Z"
-    },
-    {
-      "title": "The Download: what Moltbook tells us about AI hype, and the rise and rise of AI therapy",
-      "url": "https://www.technologyreview.com/2026/02/09/1132498/the-download-what-moltbook-tells-us-about-ai-hype-and-the-rise-and-rise-of-ai-therapy/",
+      "title": "A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions",
+      "url": "https://www.technologyreview.com/2026/02/10/1132577/a-quitgpt-campaign-is-urging-people-to-cancel-chatgpt-subscriptions/",
       "source": "MIT Tech Review",
-      "addedAt": "2026-02-10T00:22:09.544Z"
-    },
-    {
-      "title": "AI-generated text is overwhelming institutions, setting off a no-win 'arms race' with AI detectors",
-      "url": "https://techxplore.com/news/2026-02-ai-generated-text-overwhelming-arms.html",
-      "source": "TechXplore AI",
-      "addedAt": "2026-02-10T00:27:29.435Z"
-    },
-    {
-      "title": "Moltbook was peak AI theater",
-      "url": "https://www.technologyreview.com/2026/02/06/1132448/moltbook-was-peak-ai-theater/",
-      "source": "MIT Tech Review",
-      "addedAt": "2026-02-10T00:29:43.466Z"
-    },
-    {
-      "title": "The reporter who tried to replace herself with a bot",
-      "url": "https://www.platformer.news/journalism-job-automation-claude/",
-      "source": "Platformer",
-      "addedAt": "2026-02-10T00:32:17.242Z"
-    },
-    {
-      "title": "Hollywood Is Losing Audiences to AI Fatigue",
-      "url": "https://www.wired.com/story/hollywood-is-losing-audiences-to-ai-fatigue/",
-      "source": "WIRED AI",
-      "addedAt": "2026-02-10T00:34:54.671Z"
-    },
-    {
-      "title": "Why the infinite-scroll childhood may be coming to an end",
-      "url": "https://www.platformer.news/social-media-addiction-trial-eu-tiktok-investigation/",
-      "source": "Platformer",
-      "addedAt": "2026-02-10T02:18:59.398Z"
-    },
-    {
-      "title": "Can an AI Tool Help Students Disagree Better?",
-      "url": "https://www.chronicle.com/article/can-an-ai-tool-help-students-disagree-better",
-      "source": "Chronicle of Higher Ed",
-      "addedAt": "2026-02-10T02:21:20.823Z"
-    }
-  ],
-  "news": [
-    {
-      "title": "What the hell is Moltbook, the social network for AI agents?",
-      "url": "https://www.engadget.com/ai/what-the-hell-is-moltbook-the-social-network-for-ai-agents-140000787.html?src=rss",
-      "source": "Engadget",
-      "addedAt": "2026-02-05T18:00:20.278Z"
-    },
-    {
-      "title": "Nanobot: Ultra-Lightweight Alternative to OpenClaw",
-      "url": "https://github.com/HKUDS/nanobot",
-      "source": "Hacker News",
-      "addedAt": "2026-02-05T18:27:47.638Z"
-    },
-    {
-      "title": "Anthropic’s hilarious Super Bowl spot skewers potential AI ads – but OpenAI chief Sam Altman protests",
-      "url": "https://siliconangle.com/2026/02/04/anthropics-hilarious-super-bowl-ad-jibe-chatgpts-ads-hits-nerve/",
-      "source": "SiliconANGLE",
-      "addedAt": "2026-02-05T18:39:56.480Z"
-    },
-    {
-      "title": "1.5 million AI agents are at risk of going rogue",
-      "url": "https://www.cio.com/article/4127774/1-5-million-ai-agents-are-at-risk-of-going-rogue-2.html",
-      "source": "CIO.com",
-      "addedAt": "2026-02-05T18:40:24.680Z"
-    },
-    {
-      "title": "Google Plans to Double Spending Amid A.I. Race",
-      "url": "https://www.nytimes.com/2026/02/04/business/google-earnings-ai.html",
-      "source": "NYT Tech",
-      "addedAt": "2026-02-05T18:40:46.042Z"
-    },
-    {
-      "title": "OpenAI launches a way for enterprises to build and manage AI agents",
-      "url": "https://techcrunch.com/2026/02/05/openai-launches-a-way-for-enterprises-to-build-and-manage-ai-agents/",
-      "source": "TC Enterprise",
-      "addedAt": "2026-02-05T23:35:03.066Z"
-    },
-    {
-      "title": "Anthropic says Opus 4.6 adds \"agent teams\" that can split larger tasks into segmented jobs and integrates Claude directly into PowerPoint via a side panel (Lucas Ropek/TechCrunch)",
-      "url": "http://www.techmeme.com/260205/p35#a260205p35",
-      "source": "Techmeme",
-      "addedAt": "2026-02-05T23:37:11.940Z"
-    },
-    {
-      "title": "Anthropic releases Claude Opus 4.6, which it says can scrutinize company data, regulatory filings, and market info; Anthropic now has 300K+ business users (Rachel Metz/Bloomberg)",
-      "url": "http://www.techmeme.com/260205/p33#a260205p33",
-      "source": "Techmeme",
-      "addedAt": "2026-02-06T00:00:47.144Z"
-    },
-    {
-      "title": "Claude Opus 4.6",
-      "url": "https://www.anthropic.com/news/claude-opus-4-6",
-      "source": "Hacker News",
-      "addedAt": "2026-02-06T00:02:18.544Z"
-    },
-    {
-      "title": "ChatGPT now shows ads to free and Go users, with opt-out cutting daily message limits",
-      "url": "https://the-decoder.com/chatgpt-now-shows-ads-to-free-and-go-users-with-opt-out-cutting-daily-message-limits/",
-      "source": "The Decoder",
-      "addedAt": "2026-02-10T00:17:39.737Z"
-    },
-    {
-      "title": "AI gold rush to drive 2026 IT spending — as IT services get the squeeze",
-      "url": "https://www.cio.com/article/4128960/ai-gold-rush-to-drive-2026-it-spending-as-it-services-get-the-squeeze.html",
-      "source": "CIO.com",
-      "addedAt": "2026-02-10T00:23:46.788Z"
-    },
-    {
-      "title": "Google AI Introduces PaperBanana: An Agentic Framework that Automates Publication Ready Methodology Diagrams and Statistical Plots",
-      "url": "https://www.marktechpost.com/2026/02/07/google-ai-introduces-paperbanana-an-agentic-framework-that-automates-publication-ready-methodology-diagrams-and-statistical-plots/",
-      "source": "MarkTechPost",
-      "addedAt": "2026-02-10T00:27:06.472Z"
-    },
-    {
-      "title": "Google’s $185B bet on rising customer demand for AI",
-      "url": "https://www.ciodive.com/news/google-185b-capex-bet-AI-demand/811549/",
-      "source": "CIO Dive",
-      "addedAt": "2026-02-10T00:33:33.013Z"
-    },
-    {
-      "title": "Moltbook Mania Explained",
-      "url": "https://www.nytimes.com/2026/02/04/podcasts/moltbook-mania-explained.html",
-      "source": "NYT Tech",
-      "addedAt": "2026-02-10T00:36:57.364Z"
-    },
-    {
-      "title": "🔮 Moltbook is the most important place on the internet right now",
-      "url": "https://www.exponentialview.co/p/moltbook-is-the-most-important-place-on-the-internet",
-      "source": "Exponential View",
-      "addedAt": "2026-02-10T02:21:09.616Z"
-    }
-  ],
-  "workforce": [
-    {
-      "title": "Overwhelmed and underperforming: The change fatigue epidemic",
-      "url": "https://hrexecutive.com/overwhelmed-and-underperforming-the-change-fatigue-epidemic/",
-      "source": "HR Executive",
-      "addedAt": "2026-02-05T18:01:51.490Z"
-    },
-    {
-      "title": "Is this the ‘take off’ moment for AI agents?",
-      "url": "https://www.ft.com/content/5ac2ee5f-f8bd-4f39-a759-3c5c50c8b37e",
-      "source": "FT Tech",
-      "addedAt": "2026-02-05T18:05:00.847Z"
-    },
-    {
-      "title": "AI Doesn’t Reduce Work—It Intensifies It",
-      "url": "https://simonwillison.net/2026/Feb/9/ai-intensifies-work/#atom-everything",
-      "source": "Simon Willison",
-      "addedAt": "2026-02-10T00:20:00.897Z"
-    },
-    {
-      "title": "How to Foster Psychological Safety When AI Erodes Trust on Your Team",
-      "url": "https://hbr.org/2026/02/how-to-foster-psychological-safety-when-ai-erodes-trust-on-your-team",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-10T00:20:59.929Z"
-    },
-    {
-      "title": "AI Will Rewrite Employee Experience, And Deep Listening Shows How",
-      "url": "https://www.forrester.com/blogs/ai-will-rewrite-employee-experience-deep-listening-shows-how/",
-      "source": "Forrester",
-      "addedAt": "2026-02-10T00:30:44.495Z"
-    },
-    {
-      "title": "Your Organization’s Unwritten Rules and How to Fix Them",
-      "url": "https://knowledge.wharton.upenn.edu/article/your-organizations-unwritten-rules-and-how-to-fix-them/",
-      "source": "Knowledge at Wharton",
-      "addedAt": "2026-02-10T00:38:53.923Z"
-    },
-    {
-      "title": "Why are 92% of execs unprepared to lead change?",
-      "url": "https://hrexecutive.com/why-are-92-of-execs-unprepared-to-lead-change/",
-      "source": "HR Executive",
-      "addedAt": "2026-02-10T00:42:16.297Z"
-    },
-    {
-      "title": "Is Your Workplace Set Up for AI Agents?",
-      "url": "https://hbr.org/2026/01/is-your-workplace-set-up-for-ai-agents",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-10T02:22:26.890Z"
+      "addedAt": "2026-02-10T19:02:22.357Z"
     }
   ],
   "trends": [
     {
-      "title": "Plug me back in!",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/02/plug-me-back-in.html?utm_source=rss&utm_medium=rss&utm_campaign=plug-me-back-in",
+      "title": "What Every Small Business Needs to Know About Agentic AI",
+      "url": "https://bit.ly/3NWvOYo",
+      "source": "KDnuggets",
+      "addedAt": "2026-02-10T19:00:14.033Z"
+    },
+    {
+      "title": "A third of workers say they want ‘heartbreak leave’",
+      "url": "https://www.hrdive.com/news/workers-want-heartbreak-leave-valentines-day/811742/",
+      "source": "HR Dive",
+      "addedAt": "2026-02-10T23:17:44.934Z"
+    }
+  ],
+  "research": [
+    {
+      "title": "Recursive self-improvement from AI models",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/02/recursive-self-improvement-from-ai-models.html?utm_source=rss&utm_medium=rss&utm_campaign=recursive-self-improvement-from-ai-models",
       "source": "Marginal Revolution",
-      "addedAt": "2026-02-05T18:05:41.956Z"
+      "addedAt": "2026-02-10T18:59:20.650Z"
     },
     {
-      "title": "Enshittification Comes to ‘Smart’ Products",
-      "url": "https://sloanreview.mit.edu/article/enshittification-comes-to-smart-products/",
-      "source": "MIT Sloan Review",
-      "addedAt": "2026-02-05T18:06:18.365Z"
-    },
+      "title": "Beyond one-on-one: Authoring, simulating, and testing dynamic human-AI group conversations",
+      "url": "https://research.google/blog/beyond-one-on-one-authoring-simulating-and-testing-dynamic-human-ai-group-conversations/",
+      "source": "Google Research",
+      "addedAt": "2026-02-10T18:59:37.908Z"
+    }
+  ],
+  "policy": [
     {
-      "title": "Mustafa Suleyman – AI is a hyperobject (and that changes everything)",
-      "url": "https://www.exponentialview.co/p/mustafa-suleyman-ai-is-hacking-our?utm_source=post-email-title&publication_id=2252&post_id=186881781&utm_campaign=email-post-title&isFreemail=false&r=1cj0j&triedRedirect=true&utm_medium=email",
-      "source": "exponentialview.co",
-      "addedAt": "2026-02-05T18:18:14.314Z"
-    },
-    {
-      "title": "Hollywood Is Losing Audiences to AI Fatigue",
-      "url": "https://www.wired.com/story/hollywood-is-losing-audiences-to-ai-fatigue/",
-      "source": "WIRED AI",
-      "addedAt": "2026-02-05T18:22:21.893Z"
-    },
-    {
-      "title": "This is the most misunderstood graph in AI",
-      "url": "https://www.technologyreview.com/2026/02/05/1132254/this-is-the-most-misunderstood-graph-in-ai/",
-      "source": "MIT Tech Review",
-      "addedAt": "2026-02-05T18:27:30.887Z"
-    },
-    {
-      "title": "The future of apps is voice",
-      "url": "https://9to5mac.com/2026/02/04/the-future-of-apps-is-voice/",
-      "source": "9to5Mac",
-      "addedAt": "2026-02-05T18:41:01.780Z"
-    },
-    {
-      "title": "Corporate workers lean on shadow AI to enhance speed",
-      "url": "https://www.ciodive.com/news/corporate-workers-shadow-AI-speed/811770/",
-      "source": "CIO Dive",
-      "addedAt": "2026-02-10T00:15:45.826Z"
-    },
-    {
-      "title": "Human writers face an impossible race against chatbots that finish a book before lunch",
-      "url": "https://the-decoder.com/human-writers-face-an-impossible-race-against-chatbots-that-finish-a-book-before-lunch/",
-      "source": "The Decoder",
-      "addedAt": "2026-02-10T00:20:46.429Z"
-    },
-    {
-      "title": "AI Doesn’t Reduce Work—It Intensifies It",
-      "url": "https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it",
-      "source": "Harvard Business Review",
-      "addedAt": "2026-02-10T00:22:19.677Z"
-    },
-    {
-      "title": "Anthropic’s breakout moment: how Claude cracked AI for business",
-      "url": "https://www.ft.com/content/a75555a6-24c3-4468-aba9-7fe12b5def31",
-      "source": "FT Tech",
-      "addedAt": "2026-02-10T00:28:25.288Z"
-    },
-    {
-      "title": "How Advertising Could Reshape ChatGPT and Digital Marketing",
-      "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/how-advertising-could-reshape-chatgpt-and-digital-marketing/",
+      "title": "Why All Investors Are Vulnerable to ‘Correlation Neglect’",
+      "url": "https://knowledge.wharton.upenn.edu/article/why-all-investors-are-vulnerable-to-correlation-neglect/",
       "source": "Knowledge at Wharton",
-      "addedAt": "2026-02-10T00:35:18.843Z"
+      "addedAt": "2026-02-10T19:02:57.286Z"
+    }
+  ],
+  "industry": [
+    {
+      "title": "AI Agents Explained in 3 Levels of Difficulty",
+      "url": "https://www.kdnuggets.com/ai-agents-explained-in-3-levels-of-difficulty",
+      "source": "KDnuggets",
+      "addedAt": "2026-02-10T19:02:10.592Z"
+    }
+  ],
+  "workforce": [],
+  "ideas": [
+    {
+      "title": "Show HN: I made paperboat.website, a platform for friends and creativity",
+      "url": "https://paperboat.website/home/",
+      "source": "Hacker News",
+      "addedAt": "2026-02-10T19:02:39.949Z"
     },
     {
-      "title": "🔮 Davos 2026 and the end of the rules-based order",
-      "url": "https://www.exponentialview.co/p/davos-2026-and-the-end-of-the-rules",
-      "source": "Exponential View",
-      "addedAt": "2026-02-10T02:23:56.068Z"
+      "title": "Latam-GPT: a Latin American AI to combat US-centric bias",
+      "url": "https://techxplore.com/news/2026-02-latam-gpt-latin-american-ai.html",
+      "source": "TechXplore AI",
+      "addedAt": "2026-02-11T00:04:27.408Z"
+    }
+  ],
+  "analysis": [
+    {
+      "title": "America Isn’t Ready for What AI Will Do to Jobs",
+      "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731/",
+      "source": "theatlantic.com",
+      "addedAt": "2026-02-11T00:02:00.344Z"
+    }
+  ],
+  "outlook": [
+    {
+      "title": "America Isn’t Ready for What AI Will Do to Jobs",
+      "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731/",
+      "source": "theatlantic.com",
+      "addedAt": "2026-02-11T00:02:09.955Z"
+    }
+  ],
+  "briefing": [
+    {
+      "title": "US brokerage shares slide in latest sell-off driven by new AI tool",
+      "url": "https://www.ft.com/content/1c63983f-5ff0-4b70-ad55-7e4334f59422",
+      "source": "FT Tech",
+      "addedAt": "2026-02-11T00:02:17.223Z"
     }
   ]
 }
