@@ -99,7 +99,7 @@
         <button id="iv2-change" class="iv2-change">Change</button>
       </div>
       <div id="iv2-badge" class="iv2-badge"></div>
-      <p class="iv2-feed-count">Your perspective agent surfaced <span id="iv2-count">0</span> signals to watch this week.</p>
+      <p class="iv2-feed-count">Your perspective agent surfaced <span id="iv2-count">0</span> items to watch.</p>
 
       <!-- Action bar -->
       <div class="iv2-action-bar">
@@ -141,60 +141,70 @@
 
 <script>
 (function() {
-  // Tagged intel data
-  const items = [
-    { title: "How to Foster Psychological Safety When AI Erodes Trust on Your Team", url: "https://hbr.org/2026/02/how-to-foster-psychological-safety-when-ai-erodes-trust-on-your-team", source: "Harvard Business Review", topic: "Workforce", fluency: ["practicing","building"], position: ["leader"], domain: ["business"] },
-    { title: "Overwhelmed and underperforming: The change fatigue epidemic", url: "https://hrexecutive.com/overwhelmed-and-underperforming-the-change-fatigue-epidemic/", source: "HR Executive", topic: "Workforce", fluency: ["practicing"], position: ["leader"], domain: ["business"] },
-    { title: "The Great Reinvention of Human Resources Has Begun", url: "https://joshbersin.com/2026/01/the-great-reinvention-of-human-resources-has-begun/", source: "Josh Bersin", topic: "Workforce", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Execs' AI plans fueled by fear of falling behind, not ROI", url: "https://hrexecutive.com/execs-ai-plans-fueled-by-fear-of-falling-behind-not-roi/", source: "HR Executive", topic: "Industry", fluency: ["aware","practicing"], position: ["leader"], domain: ["business"] },
-    { title: "Where is AI showing up in the productivity data?", url: "https://www.ft.com/content/d6fdc04f-85cf-4358-a686-298c3de0e25b", source: "FT Tech", topic: "Research", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Is this the 'take off' moment for AI agents?", url: "https://www.ft.com/content/5ac2ee5f-f8bd-4f39-a759-3c5c50c8b37e", source: "FT Tech", topic: "Signals", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "AI agent adoption and budgets will rise significantly in 2026", url: "https://www.zdnet.com/article/ai-agent-adoption-will-rise-in-2026/", source: "ZDNet", topic: "Industry", fluency: ["aware","practicing"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Microsoft's Copilot chatbot is running into problems", url: "https://www.wsj.com/tech/ai/microsofts-pivotal-ai-product-is-running-into-big-problems-ce235b28", source: "WSJ", topic: "Industry", fluency: ["aware","practicing"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "AI is killing B2B SaaS", url: "https://nmn.gl/blog/ai-killing-b2b-saas", source: "Hacker News", topic: "Industry", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "AI workflow tools could change work across the enterprise", url: "https://www.cio.com/article/4128101/ai-workflow-tools-could-change-work-across-the-enterprise.html", source: "CIO.com", topic: "Industry", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Google set to double AI spending to $185bn after strong earnings", url: "https://www.ft.com/content/22d97d8e-1101-4b1b-8a28-66054dfa363a", source: "FT Tech", topic: "News", fluency: ["aware","practicing"], position: ["leader"], domain: ["business"] },
-    { title: "Google Plans to Double Spending Amid A.I. Race", url: "https://www.nytimes.com/2026/02/04/business/google-earnings-ai.html", source: "NYT Tech", topic: "News", fluency: ["aware","practicing"], position: ["leader"], domain: ["business"] },
-    { title: "Skills Ontology: What Is It & How To Build One?", url: "https://www.aihr.com/blog/skills-ontology/", source: "AIHR", topic: "Practice", fluency: ["building","shaping"], position: ["leader","practitioner"], domain: ["business","education"] },
-    { title: "Arguments for Rapid Economic Shock from AI", url: "https://www.nextbigfuture.com/2026/02/arguments-for-rapid-economic-shock-from-ai.html", source: "Next Big Future", topic: "Signals", fluency: ["practicing","building","shaping"], position: ["leader","citizen"], domain: ["business","policy"] },
-    { title: "This is the most misunderstood graph in AI", url: "https://www.technologyreview.com/2026/02/05/1132254/this-is-the-most-misunderstood-graph-in-ai/", source: "MIT Tech Review", topic: "Research", fluency: ["practicing","building"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Author Talks: How AI could redefine progress and potential", url: "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-ai-could-redefine-progress-and-potential", source: "McKinsey", topic: "Ideas", fluency: ["aware","practicing"], position: ["leader","citizen"], domain: ["business","culture"] },
-    { title: "This A.I. Tool Is Going Viral. Five Ways People Are Using It.", url: "https://www.nytimes.com/2026/01/23/technology/claude-code.html", source: "NYT Tech", topic: "News", fluency: ["aware","practicing"], position: ["practitioner","citizen"], domain: ["business","culture"] },
-    { title: "Raising a Special Little AI", url: "https://www.notboring.co/p/raising-a-special-little-ai", source: "Not Boring", topic: "Ideas", fluency: ["practicing","building"], position: ["practitioner","leader"], domain: ["business","culture"] },
-    { title: "Company as Code", url: "https://blog.42futures.com/p/company-as-code", source: "42 Futures", topic: "Signals", fluency: ["building","shaping"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "An Interview with Benedict Evans About AI and Software", url: "https://stratechery.com/2026/an-interview-with-benedict-evans-about-ai-and-software/", source: "Stratechery", topic: "Ideas", fluency: ["building","shaping"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "Nvidia and Dassault Systemes combine digital twins and AI", url: "https://www.cio.com/article/4127939/nvidia-and-dassault-systemes-combine-digital-twins-and-ai-in-industry-world-models.html", source: "CIO.com", topic: "Industry", fluency: ["building","shaping"], position: ["leader","practitioner"], domain: ["business"] },
-    { title: "The future of apps is voice", url: "https://9to5mac.com/2026/02/04/the-future-of-apps-is-voice/", source: "9to5Mac", topic: "Trends", fluency: ["practicing","building"], position: ["practitioner","leader"], domain: ["business"] },
-    { title: "Sequential Attention: Making AI models leaner and faster", url: "https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/", source: "Google Research", topic: "Research", fluency: ["building","shaping"], position: ["practitioner"], domain: ["business"] },
-    { title: "Project Genie: Experimenting with infinite, interactive worlds", url: "https://deepmind.google/blog/project-genie-experimenting-with-infinite-interactive-worlds/", source: "DeepMind", topic: "Research", fluency: ["building","shaping"], position: ["practitioner","leader"], domain: ["business","culture"] },
-    { title: "Vibe AIGC: A New Paradigm for Content Generation", url: "https://arxiv.org/abs/2602.04575", source: "arXiv", topic: "Research", fluency: ["building","shaping"], position: ["practitioner"], domain: ["business"] },
-    { title: "When AI Persuades: Adversarial Explanation Attacks on Human Trust", url: "https://arxiv.org/abs/2602.04003", source: "arXiv", topic: "Research", fluency: ["shaping"], position: ["practitioner","leader"], domain: ["business","policy"] },
-    { title: "Education Innovation: From The Roots Up", url: "https://www.hoover.org/research/education-innovation-roots", source: "Hoover Institution", topic: "Policy", fluency: ["aware","practicing","building"], position: ["educator","leader"], domain: ["education"] },
-    { title: "How I Get Free Traffic from ChatGPT in 2025", url: "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html", source: "TechCrunch", topic: "Practice", fluency: ["practicing"], position: ["practitioner"], domain: ["business"] },
-    { title: "Why More Companies Are Recognizing the Benefits of Keeping Older Employees", url: "https://longevity.stanford.edu/why-more-companies-are-recognizing-the-benefits-of-keeping-older-employees/", source: "Stanford Longevity", topic: "Workforce", fluency: ["practicing"], position: ["leader"], domain: ["business"] },
-    { title: "AI agents are prompting human boom scrolling", url: "https://www.ft.com/content/b5022f40-f538-41bd-82c5-199b39924d37", source: "FT Tech", topic: "Trends", fluency: ["aware","practicing"], position: ["leader","citizen"], domain: ["business","culture"] },
-    { title: "Reality is losing the deepfake war", url: "https://www.theverge.com/podcast/874038/ai-deepfakes-war-on-reality-c2pa-labels", source: "The Verge", topic: "Signals", fluency: ["aware","practicing"], position: ["citizen","leader"], domain: ["culture","policy"] },
-    { title: "Increase of AI bots on the Internet sparks arms race", url: "https://arstechnica.com/ai/2026/02/increase-of-ai-bots-on-the-internet-sparks-arms-race/", source: "Ars Technica", topic: "Signals", fluency: ["aware","practicing"], position: ["citizen","practitioner"], domain: ["culture","policy"] },
-    { title: "1.5 million AI agents are at risk of going rogue", url: "https://www.cio.com/article/4127774/1-5-million-ai-agents-are-at-risk-of-going-rogue-2.html", source: "CIO.com", topic: "Signals", fluency: ["aware","practicing"], position: ["leader","citizen"], domain: ["business","policy"] },
-    { title: "Firefox users didn't want AI, so Mozilla is giving them a way to kill it", url: "https://www.zdnet.com/article/firefox-turn-off-ai-features-switch-how-to/", source: "ZDNet", topic: "Policy", fluency: ["aware","practicing"], position: ["citizen","practitioner"], domain: ["policy","culture"] },
-    { title: "New Site Lets AI Rent Human Bodies", url: "https://futurism.com/artificial-intelligence/ai-rent-human-bodies", source: "Futurism", topic: "Signals", fluency: ["aware","practicing"], position: ["citizen","leader"], domain: ["culture","policy"] },
-    { title: "Opinion Divided on Moltbook Social Network for AI Agents", url: "https://aibusiness.com/agentic-ai/opinion-divided-on-moltbook-social-network", source: "AI Business", topic: "News", fluency: ["practicing","building"], position: ["practitioner","leader"], domain: ["business","culture"] },
-    { title: "Nanobot: Ultra-Lightweight Alternative to OpenClaw", url: "https://github.com/HKUDS/nanobot", source: "GitHub", topic: "Tools", fluency: ["building","shaping"], position: ["practitioner"], domain: ["business"] },
-    { title: "Anthropic's Super Bowl spot skewers potential AI ads", url: "https://siliconangle.com/2026/02/04/anthropics-hilarious-super-bowl-ad-jibe-chatgpts-ads-hits-nerve/", source: "SiliconANGLE", topic: "News", fluency: ["aware"], position: ["citizen","practitioner"], domain: ["culture","business"] },
-    { title: "Mustafa Suleyman: AI is a hyperobject (and that changes everything)", url: "https://www.exponentialview.co/p/mustafa-suleyman-ai-is-hacking-our", source: "Exponential View", topic: "Ideas", fluency: ["building","shaping"], position: ["leader","practitioner"], domain: ["business","culture"] },
-    { title: "Hollywood Is Losing Audiences to AI Fatigue", url: "https://www.wired.com/story/hollywood-is-losing-audiences-to-ai-fatigue/", source: "WIRED", topic: "Culture", fluency: ["aware"], position: ["citizen","leader"], domain: ["culture"] },
-    { title: "Being in the world: rules and risk", url: "https://aeon.co/videos/true-mastery-demands-going-beyond-the-rules-to-learn-for-yourself", source: "Aeon", topic: "Ideas", fluency: ["aware","practicing","building","shaping"], position: ["leader","educator","citizen"], domain: ["culture"] },
-    { title: "The beauty of friction", url: "https://www.ft.com/content/f9d6e097-93b9-4a8a-9c7a-1b78fdc1e095", source: "FT Tech", topic: "Ideas", fluency: ["practicing","building","shaping"], position: ["leader","educator","citizen"], domain: ["culture"] },
-    { title: "Plug me back in!", url: "https://marginalrevolution.com/marginalrevolution/2026/02/plug-me-back-in.html", source: "Marginal Revolution", topic: "Culture", fluency: ["aware","practicing"], position: ["citizen","leader"], domain: ["culture"] },
-    { title: "Enshittification Comes to Smart Products", url: "https://sloanreview.mit.edu/article/enshittification-comes-to-smart-products/", source: "MIT Sloan Review", topic: "Trends", fluency: ["aware","practicing"], position: ["citizen","leader"], domain: ["business","culture"] }
-  ];
+  // Category-to-scoring defaults: maps reader categories to personalization tags
+  const categoryDefaults = {
+    // New reader categories
+    briefing:   { fluency: ['aware','practicing'], position: ['leader','practitioner'], domain: ['business'] },
+    analysis:   { fluency: ['practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
+    ideas:      { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
+    data:       { fluency: ['building','shaping'], position: ['leader','practitioner'], domain: ['business'] },
+    moves:      { fluency: ['aware','practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
+    regulation: { fluency: ['aware','practicing','building'], position: ['leader','educator','citizen'], domain: ['business','policy'] },
+    outlook:    { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
+    // Legacy categories (for items published under old names)
+    news:       { fluency: ['aware','practicing'], position: ['leader','practitioner'], domain: ['business'] },
+    signals:    { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','policy'] },
+    trends:     { fluency: ['aware','practicing','building'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
+    research:   { fluency: ['building','shaping'], position: ['practitioner','leader'], domain: ['business'] },
+    policy:     { fluency: ['aware','practicing','building'], position: ['leader','educator','citizen'], domain: ['business','policy'] },
+    industry:   { fluency: ['aware','practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
+    workforce:  { fluency: ['practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
+  };
+
+  // Display name mapping (normalize to title case for display)
+  const topicLabel = {
+    briefing: 'Briefing', analysis: 'Analysis', ideas: 'Ideas', data: 'Data',
+    moves: 'Moves', regulation: 'Regulation', outlook: 'Outlook',
+    news: 'Briefing', signals: 'Outlook', trends: 'Outlook',
+    research: 'Data', policy: 'Regulation', industry: 'Moves', workforce: 'Moves',
+  };
+
+  // Build items from Hugo data (intel.json), injected at build time
+  const rawData = {{ site.Data.intel | jsonify }};
+  const TWO_WEEKS = 14 * 24 * 60 * 60 * 1000;
+  const now = Date.now();
+
+  const items = [];
+  const seen = new Set();
+  for (const [category, articles] of Object.entries(rawData)) {
+    if (!Array.isArray(articles)) continue;
+    for (const a of articles) {
+      // 14-day expiry
+      const age = now - new Date(a.addedAt).getTime();
+      if (age > TWO_WEEKS) continue;
+      // Dedupe by URL
+      if (seen.has(a.url)) continue;
+      seen.add(a.url);
+
+      const defaults = categoryDefaults[category] || categoryDefaults.briefing;
+      const topic = topicLabel[category] || category;
+      items.push({
+        title: a.title,
+        url: a.url,
+        source: a.source,
+        topic: topic,
+        fluency: defaults.fluency,
+        position: defaults.position,
+        domain: defaults.domain,
+      });
+    }
+  }
 
   // Topic colors for left borders
   const topicColors = {
-    'Workforce': '#E85D3B', 'Industry': '#1A064B', 'Research': '#4A7C59',
-    'Signals': '#C45B28', 'News': '#6B6B6B', 'Ideas': '#7B5EA7',
-    'Practice': '#2E6B8A', 'Trends': '#8B6914', 'Policy': '#8B4049',
-    'Culture': '#5B7C8A', 'Tools': '#4A6B4A'
+    'Briefing': '#6B6B6B', 'Analysis': '#1A064B', 'Ideas': '#7B5EA7',
+    'Data': '#4A7C59', 'Moves': '#E85D3B', 'Regulation': '#8B4049',
+    'Outlook': '#C45B28',
   };
 
   const READER_BASE = 'https://cperry-reader.netlify.app';
