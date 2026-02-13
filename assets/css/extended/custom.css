@@ -2000,13 +2000,13 @@ body:has(.v2-hero) .main {
 }
 
 .v2-author-role a {
-  color: #6B6B6B;
-  text-decoration: underline;
-  text-underline-offset: 2px;
+  color: #E85D3B;
+  text-decoration: none;
 }
 
 .v2-author-role a:hover {
-  color: #1A064B;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .v2-bio {
