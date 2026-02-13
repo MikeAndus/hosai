@@ -9,7 +9,6 @@
   max-width: 100% !important;
   box-sizing: border-box !important;
   display: block !important;
-  position: relative !important;
 }
 
 /* Nav menu - upper right */
@@ -1895,6 +1894,8 @@ body:has(.v2-hero) .main {
   max-width: 100% !important;
   padding: 0 !important;
   margin: 0 !important;
+  position: relative !important;
+  z-index: 1 !important;
 }
 
 /* ===== ABOVE FOLD: Three columns ===== */
@@ -2236,7 +2237,7 @@ body:has(.v2-hero) .main {
   padding: 1.5rem 0 0 0;
   background: none;
   margin-top: 2rem;
-  border-top: 1px solid #E8E8E8;
+  border-top: 4px solid #E85D3B;
 }
 
 .v2-intel-entry-spaced {
