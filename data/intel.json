@@ -250,6 +250,11 @@
       "url": "https://spectrum.ieee.org/ai-companion-harm-benefit",
       "source": "IEEE Spectrum AI",
       "addedAt": "2026-02-11T22:23:51.471Z"
+    },
+    {
+      "title": "Optimal Timing for Superintelligence",
+      "source": "PDF",
+      "addedAt": "2026-02-13T01:58:43.846Z"
     }
   ],
   "briefing": [
@@ -288,6 +293,24 @@
       "url": "https://www.cio.com/article/4130318/workday-switches-ceos-to-meet-ai-challenges.html",
       "source": "CIO.com",
       "addedAt": "2026-02-11T22:27:23.903Z"
+    },
+    {
+      "title": "IBM will hire your entry-level talent in the age of AI",
+      "url": "https://techcrunch.com/2026/02/12/ibm-will-hire-your-entry-level-talent-in-the-age-of-ai/",
+      "source": "TC Enterprise",
+      "addedAt": "2026-02-13T03:55:16.886Z"
+    },
+    {
+      "title": "A Wave of Unexplained Bot Traffic Is Sweeping the Web",
+      "url": "https://www.wired.com/story/made-in-china-niche-websites-are-seeing-a-surge-of-mysterious-traffic-from-china/",
+      "source": "WIRED AI",
+      "addedAt": "2026-02-13T03:57:44.098Z"
+    },
+    {
+      "title": "Why the AI attack on software has unnerved so many industries",
+      "url": "https://www.ft.com/content/39c5a2d4-01d0-46ce-8943-0591ff9ee77e",
+      "source": "FT Tech",
+      "addedAt": "2026-02-13T03:58:34.770Z"
     }
   ],
   "moves": [
@@ -314,6 +337,18 @@
       "url": "https://www.cio.com/article/4126383/how-the-growing-ai-workforce-is-changing-the-cio-role.html",
       "source": "CIO.com",
       "addedAt": "2026-02-11T22:25:57.725Z"
+    },
+    {
+      "title": "AI Coding Tools for Knowledge Work: What Executives Need to Know",
+      "url": "https://sloanreview.mit.edu/article/ai-coding-tools-for-knowledge-work-what-executives-need-to-know/",
+      "source": "MIT Sloan Review",
+      "addedAt": "2026-02-13T03:58:55.674Z"
+    },
+    {
+      "title": "It will take a large coalition to scale up AI adoption. The AI Impact Summit in New Delhi is the place to start building it.",
+      "url": "https://www.atlanticcouncil.org/uncategorized/it-will-take-a-large-coalition-to-scale-up-ai-adoption-the-ai-impact-summit-in-new-delhi-is-the-place-to-start-building-it/",
+      "source": "Atlantic Council",
+      "addedAt": "2026-02-13T03:59:27.357Z"
     }
   ],
   "data": [
@@ -352,6 +387,12 @@
       "url": "https://arxiv.org/abs/2602.09286",
       "source": "arXiv AI",
       "addedAt": "2026-02-11T22:26:44.618Z"
+    },
+    {
+      "title": "Apple study looks into how people expect to interact with AI agents",
+      "url": "https://9to5mac.com/2026/02/12/apple-study-looks-into-how-people-expect-to-interact-with-ai-agents/",
+      "source": "9to5Mac",
+      "addedAt": "2026-02-13T03:55:41.952Z"
     }
   ],
   "regulation": [
@@ -360,6 +401,12 @@
       "url": "https://www.platformer.news/openai-mission-alignment-team-joshua-achiam/",
       "source": "Platformer",
       "addedAt": "2026-02-11T22:21:35.810Z"
+    },
+    {
+      "title": "Your AI chat may reveal more than you think",
+      "url": "https://techxplore.com/news/2026-02-ai-chat-reveal.html",
+      "source": "TechXplore AI",
+      "addedAt": "2026-02-13T03:56:38.980Z"
     }
   ]
 }
