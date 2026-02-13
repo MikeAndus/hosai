@@ -72,7 +72,7 @@
   <!-- RIGHT: The Intelligence -->
   <div class="v2-right">
     {{ with .Site.Data.signal }}
-    <div class="v2-label-clean">What to read today</div>
+    <div class="v2-label-clean">Signal Pick</div>
     <a href="{{ .url }}" class="v2-signal-link" target="_blank">
       <h3 class="v2-signal-headline">{{ .title }}</h3>
       <span class="v2-signal-source">{{ .source }}</span>
@@ -82,7 +82,7 @@
     {{ end }}
     {{ end }}
 
-    <div class="v2-label-clean v2-label-spaced">From the field</div>
+    <div class="v2-label-clean v2-label-spaced">More in the Field</div>
 
     <div class="v2-intel-preview">
       <a href="{{ (index (index .Site.Data.intel.regulation 1) "url") }}" class="v2-intel-item" target="_blank">
