@@ -2237,7 +2237,7 @@ body:has(.v2-hero) .main {
   padding: 1.5rem 0 0 0;
   background: none;
   margin-top: 2rem;
-  border-top: 4px solid #E85D3B;
+  border-top: 1px solid #E85D3B;
 }
 
 .v2-intel-entry-spaced {
