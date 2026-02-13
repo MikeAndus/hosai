@@ -2120,12 +2120,14 @@ body:has(.v2-hero) .main {
 
 /* ===== CENTER COLUMN: Frame line ===== */
 .v2-frame-line {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px;
-  font-weight: 400;
-  font-style: italic;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
   line-height: 1.4;
-  color: #6B6B6B;
+  color: #1A064B;
   margin: 0 0 1.5rem 0;
 }
 
