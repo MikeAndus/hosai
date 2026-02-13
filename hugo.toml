@@ -50,20 +50,21 @@ buildExpired = false
   [params.editPost]
     disabled = true
 
-# Main navigation menu (disabled for redesign)
-# [menu]
-#   [[menu.main]]
-#     name = "Human OS"
-#     url = "/"
-#     weight = 1
-#   [[menu.main]]
-#     name = "Borrowed Time"
-#     url = "/borrowed-time/"
-#     weight = 2
-#   [[menu.main]]
-#     name = "About"
-#     url = "/about/"
-#     weight = 3
+[menu]
+  [[menu.main]]
+    name = "Essays"
+    url = "/#essays"
+    weight = 1
+  [[menu.main]]
+    name = "Intel"
+    url = "/intel/"
+    weight = 2
+  [[menu.main]]
+    name = "Subscribe"
+    url = "https://cperry248.substack.com/subscribe"
+    weight = 3
+    [menu.main.params]
+      external = true
 
 # Output formats
 [outputs]
