@@ -2604,14 +2604,10 @@ body:has(.v2-hero) .main {
   margin: 0 auto;
   padding: 2.5rem 2.5rem;
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
-  gap: 1rem;
+  gap: 2rem;
   border-top: 1px solid #E8E8E8;
-}
-
-.v2-close iframe {
-  max-width: 400px;
 }
 
 .v2-close-text {
