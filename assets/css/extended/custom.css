@@ -15,9 +15,9 @@
 .nav {
   position: fixed !important;
   top: 1rem !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  right: auto !important;
+  left: auto !important;
+  transform: none !important;
+  right: 2rem !important;
   display: block !important;
   z-index: 9999 !important;
   background: #FFFFFF !important;
@@ -47,13 +47,13 @@
   color: #E85D3B !important;
 }
 
-/* Subscribe link in nav - red */
+/* Subscribe link in nav - same as others */
 .nav .menu li:last-child a {
-  color: #E85D3B !important;
+  color: #1A064B !important;
 }
 
 .nav .menu li:last-child a:hover {
-  color: #1A064B !important;
+  color: #E85D3B !important;
 }
 
 /* Masthead - logo + tagline */

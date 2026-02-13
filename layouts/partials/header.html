@@ -1,11 +1,11 @@
+<nav class="nav">
+    <ul class="menu">
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL | absLangURL }}"{{ with .Params.external }} target="_blank"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+    </ul>
+</nav>
 <header class="header">
-    <nav class="nav">
-        <ul class="menu">
-            {{- range site.Menus.main }}
-            <li><a href="{{ .URL | absLangURL }}"{{ with .Params.external }} target="_blank"{{ end }}>{{ .Name }}</a></li>
-            {{- end }}
-        </ul>
-    </nav>
     <div class="masthead">
         <div class="masthead-rule">
             <span class="masthead-line"></span>
