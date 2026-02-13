@@ -170,7 +170,7 @@
   };
 
   // Build items from Hugo data (intel.json), injected at build time
-  const rawData = {{ site.Data.intel | jsonify }};
+  const rawData = {{ site.Data.intel | jsonify | safeJS }};
   const TWO_WEEKS = 14 * 24 * 60 * 60 * 1000;
   const now = Date.now();
 
