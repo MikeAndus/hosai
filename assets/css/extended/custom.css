@@ -2234,10 +2234,11 @@ body:has(.v2-hero) .main {
 
 /* ===== Intel Entry Point ===== */
 .v2-intel-entry {
-  padding: 1.5rem 0 0 0;
+  padding: 0 0 0 1rem;
   background: none;
   margin-top: 2rem;
-  border-top: 1px solid #E85D3B;
+  border-top: none;
+  border-left: 2px solid #E85D3B;
 }
 
 .v2-intel-entry-spaced {
@@ -2248,6 +2249,7 @@ body:has(.v2-hero) .main {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 15px;
   font-weight: 400;
+  font-style: italic;
   line-height: 1.55;
   color: #1A064B;
   margin: 0 0 1rem 0;
