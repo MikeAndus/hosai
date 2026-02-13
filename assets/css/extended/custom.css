@@ -2233,9 +2233,10 @@ body:has(.v2-hero) .main {
 
 /* ===== Intel Entry Point ===== */
 .v2-intel-entry {
-  padding: 1.5rem;
-  background: #1A064B;
+  padding: 1.5rem 0 0 0;
+  background: none;
   margin-top: 2rem;
+  border-top: 1px solid #E8E8E8;
 }
 
 .v2-intel-entry-spaced {
@@ -2244,10 +2245,10 @@ body:has(.v2-hero) .main {
 
 .v2-intel-entry-text {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.55;
-  color: #FFFFFF;
+  color: #1A064B;
   margin: 0 0 1rem 0;
 }
 
@@ -2263,7 +2264,7 @@ body:has(.v2-hero) .main {
 }
 
 .v2-intel-entry-link:hover {
-  color: #FFFFFF;
+  color: #1A064B;
 }
 
 .v2-intel-desc {
