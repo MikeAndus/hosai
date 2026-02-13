@@ -2270,6 +2270,15 @@ body:has(.v2-hero) .main {
   color: #1A064B;
 }
 
+.v2-intel-entry-date {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: #6B6B6B;
+  margin: 0.75rem 0 0 0;
+}
+
 .v2-intel-desc {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 13px;
