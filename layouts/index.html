@@ -101,9 +101,9 @@
 
     <div class="v2-intel-entry">
       <p class="v2-intel-entry-text">People I trust regularly ask me what to read on AI. Tell me what you work on. <strong>I'll direct you to the place.</strong></p>
+      <a href="/intel/" class="v2-intel-entry-link">Your personalized briefing →</a>
       {{ $d1 := time (index (index .Site.Data.intel.regulation 1) "addedAt") }}{{ $d2 := time (index (index .Site.Data.intel.analysis 2) "addedAt") }}{{ $d3 := time (index (index .Site.Data.intel.analysis 0) "addedAt") }}{{ $latest := $d1 }}{{ if gt $d2.Unix $latest.Unix }}{{ $latest = $d2 }}{{ end }}{{ if gt $d3.Unix $latest.Unix }}{{ $latest = $d3 }}{{ end }}
       <p class="v2-intel-entry-date">Last updated {{ $latest.Format "01/02/2006 3:04 PM" }}</p>
-      <a href="/intel/" class="v2-intel-entry-link">Your personalized briefing →</a>
     </div>
 
   </div>
