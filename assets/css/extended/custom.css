@@ -239,7 +239,7 @@ body:has(.editorial-layout) .header {
 .essays-label {
   font-family: "IBM Plex Mono", monospace;
   font-size: 10px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: #E6007A;
@@ -313,7 +313,7 @@ body:has(.editorial-layout) .header {
 .editorial-label {
   font-family: "IBM Plex Mono", monospace;
   font-size: 10px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: #E6007A;
@@ -1962,7 +1962,7 @@ body:has(.v2-hero) .main {
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #1A064B;
+  color: #0014A8;
   margin-bottom: 1.25rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid #E5E5E5;
@@ -1975,7 +1975,7 @@ body:has(.v2-hero) .main {
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #1A064B;
+  color: #0014A8;
   margin-bottom: 1rem;
 }
 
@@ -2133,7 +2133,7 @@ body:has(.v2-hero) .main {
   letter-spacing: 0.15em;
   text-transform: uppercase;
   line-height: 1.4;
-  color: #1A064B;
+  color: #0014A8;
   margin: 0 0 1.5rem 0;
 }
 
