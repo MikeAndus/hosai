@@ -71,8 +71,16 @@
 
   <!-- RIGHT: The Intelligence -->
   <div class="v2-right">
+    <div class="v2-label-clean">Your Personalized Briefing +</div>
+    <div class="v2-intel-entry v2-intel-entry-top">
+      <p class="v2-intel-entry-text">People I trust regularly ask me what to read on AI. Tell me what you work on. <strong>I'll direct you to the place.</strong></p>
+      <a href="/intel/" class="v2-intel-entry-link">Get your briefing →</a>
+      {{ $d1 := time (index (index .Site.Data.intel.regulation 1) "addedAt") }}{{ $d2 := time (index (index .Site.Data.intel.analysis 2) "addedAt") }}{{ $d3 := time (index (index .Site.Data.intel.analysis 0) "addedAt") }}{{ $latest := $d1 }}{{ if gt $d2.Unix $latest.Unix }}{{ $latest = $d2 }}{{ end }}{{ if gt $d3.Unix $latest.Unix }}{{ $latest = $d3 }}{{ end }}
+      <p class="v2-intel-entry-date">Last update {{ $latest.Format "01/02/2006 3:04 pm" }}</p>
+    </div>
+
     {{ with .Site.Data.signal }}
-    <div class="v2-label-clean">Signal Pick</div>
+    <div class="v2-label-clean v2-label-spaced">Signal Pick</div>
     <a href="{{ .url }}" class="v2-signal-link" target="_blank">
       <h3 class="v2-signal-headline">{{ .title }}</h3>
       <span class="v2-signal-source">{{ .source }}</span>
@@ -97,13 +105,6 @@
         <span class="v2-intel-headline">{{ (index (index .Site.Data.intel.analysis 0) "title") }}</span>
         <span class="v2-intel-source">{{ (index (index .Site.Data.intel.analysis 0) "source") }}</span>
       </a>
-    </div>
-
-    <div class="v2-intel-entry">
-      <p class="v2-intel-entry-text">People I trust regularly ask me what to read on AI. Tell me what you work on. <strong>I'll direct you to the place.</strong></p>
-      <a href="/intel/" class="v2-intel-entry-link">Your personalized briefing →</a>
-      {{ $d1 := time (index (index .Site.Data.intel.regulation 1) "addedAt") }}{{ $d2 := time (index (index .Site.Data.intel.analysis 2) "addedAt") }}{{ $d3 := time (index (index .Site.Data.intel.analysis 0) "addedAt") }}{{ $latest := $d1 }}{{ if gt $d2.Unix $latest.Unix }}{{ $latest = $d2 }}{{ end }}{{ if gt $d3.Unix $latest.Unix }}{{ $latest = $d3 }}{{ end }}
-      <p class="v2-intel-entry-date">Last updated {{ $latest.Format "01/02/2006 3:04 PM" }}</p>
     </div>
 
   </div>
