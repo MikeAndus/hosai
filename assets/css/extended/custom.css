@@ -91,24 +91,19 @@
   background: #D0D0D0;
 }
 
-.site-wordmark-link {
+.masthead a {
   display: inline-block !important;
   flex-shrink: 0;
-  text-decoration: none !important;
 }
 
-.site-wordmark-link:hover {
+.masthead a:hover {
   opacity: 0.8;
 }
 
-.site-wordmark {
-  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif !important;
-  font-size: 42px !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
-  color: #1A064B !important;
-  text-decoration: none !important;
-  white-space: nowrap !important;
+.site-logo {
+  width: 400px !important;
+  height: auto !important;
+  max-width: 100% !important;
 }
 
 .masthead-tagline {
