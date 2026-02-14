@@ -104,7 +104,7 @@
 .site-wordmark {
   font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif !important;
   font-size: 42px !important;
-  font-weight: 400 !important;
+  font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   color: #1A064B !important;
   text-decoration: none !important;
@@ -119,7 +119,7 @@
   text-transform: uppercase !important;
   line-height: 1.5 !important;
   color: #1A064B !important;
-  margin: -0.5rem auto 0 auto !important;
+  margin: 0.75rem auto 0 auto !important;
   padding: 0 !important;
   white-space: nowrap !important;
 }
