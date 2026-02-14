@@ -1988,10 +1988,10 @@ body:has(.v2-hero) .main {
 .v2-author-name {
   font-family: "IBM Plex Mono", monospace;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #1A064B;
+  color: #0014A8;
   margin: 0 0 0.25rem 0;
 }
 
