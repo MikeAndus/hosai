@@ -2216,7 +2216,7 @@ body:has(.v2-hero) .main {
 .v2-essay-title {
   font-family: "IBM Plex Mono", monospace !important;
   font-size: 22px !important;
-  font-weight: 700 !important;
+  font-weight: 400 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   color: #1A064B !important;
