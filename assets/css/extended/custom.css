@@ -2265,7 +2265,7 @@ body:has(.v2-hero) .main {
   font-style: italic;
   line-height: 1.55;
   color: #1A064B;
-  margin: 0 0 1rem 0;
+  margin: 0 0 0.5rem 0;
 }
 
 .v2-intel-entry-link {
@@ -2277,6 +2277,7 @@ body:has(.v2-hero) .main {
   color: #E6007A;
   text-decoration: none;
   display: inline-block;
+  margin-bottom: 0.15rem;
 }
 
 .v2-intel-entry-link:hover {
