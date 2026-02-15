@@ -144,6 +144,35 @@
       "url": "https://www.cio.com/article/4130183/predicting-the-future-is-easy-deciding-what-to-do-is-the-hard-part.html",
       "source": "CIO.com",
       "addedAt": "2026-02-11T22:26:10.237Z"
+    },
+    {
+      "title": "Optimal Timing for Superintelligence",
+      "source": "PDF",
+      "addedAt": "2026-02-14T22:43:45.039Z"
+    },
+    {
+      "title": "Man Lets AI Rent His Body",
+      "url": "https://futurism.com/artificial-intelligence/ai-rent-human",
+      "source": "Futurism",
+      "addedAt": "2026-02-15T14:30:43.301Z"
+    },
+    {
+      "title": "The AI Jobs Non-Apocalypse: An Update",
+      "url": "https://www.aei.org/economics/the-ai-jobs-non-apocalypse-an-update/",
+      "source": "AEI",
+      "addedAt": "2026-02-15T14:32:36.172Z"
+    },
+    {
+      "title": "🔮 Building with agents",
+      "url": "https://www.exponentialview.co/p/building-with-agents",
+      "source": "Exponential View",
+      "addedAt": "2026-02-15T14:33:14.235Z"
+    },
+    {
+      "title": "AI agents turned Super Bowl viewers into one high-IQ team — now imagine this in the enterprise",
+      "url": "https://venturebeat.com/orchestration/ai-agents-turned-super-bowl-viewers-into-one-high-iq-team-now-imagine-this",
+      "source": "VentureBeat",
+      "addedAt": "2026-02-15T14:33:50.127Z"
     }
   ],
   "analysis": [
@@ -212,6 +241,24 @@
       "url": "https://futurism.com/artificial-intelligence/ai-agent-job-board",
       "source": "Futurism",
       "addedAt": "2026-02-11T22:22:01.813Z"
+    },
+    {
+      "title": "The AI Jobs Non-Apocalypse: An Update",
+      "url": "https://www.aei.org/economics/the-ai-jobs-non-apocalypse-an-update/",
+      "source": "AEI",
+      "addedAt": "2026-02-15T14:33:00.781Z"
+    },
+    {
+      "title": "Why ads are coming to your AI chatbot",
+      "url": "https://www.ft.com/content/c9acd1f7-4864-4bd7-9ada-d2e13f05b906",
+      "source": "FT Tech",
+      "addedAt": "2026-02-15T14:33:35.260Z"
+    },
+    {
+      "title": "2026.07: Aggregators and AI",
+      "url": "https://stratechery.com/2026/aggregators-and-ai/",
+      "source": "Stratechery",
+      "addedAt": "2026-02-15T14:34:16.002Z"
     }
   ],
   "outlook": [
@@ -255,6 +302,24 @@
       "title": "Optimal Timing for Superintelligence",
       "source": "PDF",
       "addedAt": "2026-02-13T01:58:43.846Z"
+    },
+    {
+      "title": "Dario Amodei — &quot;We are near the end of the exponential&quot;",
+      "url": "https://www.dwarkesh.com/p/dario-amodei-2",
+      "source": "dwarkesh.com",
+      "addedAt": "2026-02-14T22:43:36.915Z"
+    },
+    {
+      "title": "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
+      "url": "https://www.lennysnewsletter.com/p/sequoia-ceo-coach-why-its-never-been",
+      "source": "Lenny Rachitsky",
+      "addedAt": "2026-02-15T14:27:05.852Z"
+    },
+    {
+      "title": "🎯 Magnitudes of intelligence",
+      "url": "https://www.exponentialview.co/p/the-hundred-million-token-day",
+      "source": "Exponential View",
+      "addedAt": "2026-02-15T14:31:20.068Z"
     }
   ],
   "briefing": [
@@ -311,6 +376,30 @@
       "url": "https://www.ft.com/content/39c5a2d4-01d0-46ce-8943-0591ff9ee77e",
       "source": "FT Tech",
       "addedAt": "2026-02-13T03:58:34.770Z"
+    },
+    {
+      "title": "India plans AI 'data city' on staggering scale",
+      "url": "https://techxplore.com/news/2026-02-india-ai-city-staggering-scale.html",
+      "source": "TechXplore AI",
+      "addedAt": "2026-02-15T14:27:59.008Z"
+    },
+    {
+      "title": "Google’s AI Overviews Can Scam You. Here’s How to Stay Safe",
+      "url": "https://www.wired.com/story/googles-ai-overviews-can-scam-you-heres-how-to-stay-safe/",
+      "source": "WIRED AI",
+      "addedAt": "2026-02-15T14:28:10.250Z"
+    },
+    {
+      "title": "The AI productivity take-off is finally visible",
+      "url": "https://www.ft.com/content/4b51d0b4-bbfe-4f05-b50a-1d485d419dc5",
+      "source": "FT Tech",
+      "addedAt": "2026-02-15T14:29:18.090Z"
+    },
+    {
+      "title": "What kind of AI disruption victim are you?",
+      "url": "https://www.ft.com/content/320c14a2-1428-4904-b978-6fe06b3e25bf",
+      "source": "FT Tech",
+      "addedAt": "2026-02-15T14:31:43.847Z"
     }
   ],
   "moves": [
