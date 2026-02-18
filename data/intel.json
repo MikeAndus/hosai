@@ -173,6 +173,30 @@
       "url": "https://venturebeat.com/orchestration/ai-agents-turned-super-bowl-viewers-into-one-high-iq-team-now-imagine-this",
       "source": "VentureBeat",
       "addedAt": "2026-02-15T14:33:50.127Z"
+    },
+    {
+      "title": "Teaching AI to read a map",
+      "url": "https://research.google/blog/teaching-ai-to-read-a-map/",
+      "source": "Google Research",
+      "addedAt": "2026-02-18T00:48:30.416Z"
+    },
+    {
+      "title": "  Why AI Writing Is So Generic, Boring, and Dangerous:... ",
+      "url": "https://kottke.org/26/02/0048377-why-ai-writing-is-so",
+      "source": "kottke.org",
+      "addedAt": "2026-02-18T00:49:19.057Z"
+    },
+    {
+      "title": "With Rise of Agents, We Are Entering the World of Identic AI",
+      "url": "https://hbr.org/podcast/2026/02/with-rise-of-agents-we-are-entering-the-world-of-identic-ai",
+      "source": "Harvard Business Review",
+      "addedAt": "2026-02-18T00:50:02.378Z"
+    },
+    {
+      "title": "The Journal for AI Generated Papers",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/02/the-journal-for-ai-generated-papers.html?utm_source=rss&utm_medium=rss&utm_campaign=the-journal-for-ai-generated-papers",
+      "source": "Marginal Revolution",
+      "addedAt": "2026-02-18T00:50:55.140Z"
     }
   ],
   "analysis": [
@@ -320,6 +344,12 @@
       "url": "https://www.exponentialview.co/p/the-hundred-million-token-day",
       "source": "Exponential View",
       "addedAt": "2026-02-15T14:31:20.068Z"
+    },
+    {
+      "title": " The K-Shaped Economy ",
+      "url": "https://kottke.org/26/02/the-k-shaped-economy",
+      "source": "kottke.org",
+      "addedAt": "2026-02-18T00:49:04.205Z"
     }
   ],
   "briefing": [
@@ -400,6 +430,18 @@
       "url": "https://www.ft.com/content/320c14a2-1428-4904-b978-6fe06b3e25bf",
       "source": "FT Tech",
       "addedAt": "2026-02-15T14:31:43.847Z"
+    },
+    {
+      "title": "Introducing Claude Sonnet 4.6",
+      "url": "https://simonwillison.net/2026/Feb/17/claude-sonnet-46/#atom-everything",
+      "source": "Simon Willison",
+      "addedAt": "2026-02-18T00:47:37.558Z"
+    },
+    {
+      "title": "With just a few words, AI can tell what kind of person you are",
+      "url": "https://www.futurity.org/artificial-intelligence-personality-3322602/?utm_source=rss&utm_medium=rss&utm_campaign=artificial-intelligence-personality-3322602",
+      "source": "Futurity",
+      "addedAt": "2026-02-18T00:51:08.682Z"
     }
   ],
   "moves": [
