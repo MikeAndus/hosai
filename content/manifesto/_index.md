@@ -30,7 +30,7 @@ Executives have something to prove in 2026. That AI investments were sound. That
 
 <div class="essay-break">·  ·  ·</div>
 
-Digital transformations produce the same split: the mandated system and the workarounds where people get things done. AI made the gap visible far quicker than any ERP or CRM rollout. It leaves no role, no task untouched. Leaders realize it. But they respond with the same change management playbooks they've been running with for twenty years.
+Digital transformations produce the same split: the mandated system and the workarounds where people get things done. AI made the gap visible far quicker than any ERP or CRM rollout. AI touches every role, every task. Leaders realize it. But they respond with the same change management playbooks they've been running with for twenty years.
 
 Energy surges at launch. AI days, a sprint, a program sponsor tracking adoption. For a few weeks, the momentum is real. Then the sprint ends and nothing sustains it. Nobody designed it to last. The analyst drifts back to the $20 GPT tab. The official platform, built for everyone, fits no one. Usage becomes compliance. Compliance isn't adoption.
 
@@ -86,6 +86,12 @@ The bank's program manager is still working in two tabs. She was ahead the whole
 
 <div class="essay-break">·  ·  ·</div>
 
-<p class="essay-meta" style="margin-top: 2rem;">Start the series: <a href="/renaissance/">Our Third Option</a> — The frame that both doom and utopia miss.</p>
-
-<p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20Human%20OS%20for%20AI&body=Human%20OS%20for%20AI%20%E2%80%94%20The%20overlooked%20bottleneck%20in%20AI%20isn%27t%20technology.%20It%27s%20the%20people%20who%20have%20to%20use%20it.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fmanifesto%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>
+<div class="essay-cta-block">
+<p class="essay-cta-series">Part 3 of "Three Essays on AI and People" · <a href="/essays/">Read all three →</a></p>
+<p class="essay-cta-next">Start the series: <a href="/renaissance/">Our Third Option</a> — The frame that both doom and utopia miss.</p>
+<hr style="border: none; height: 1px; background: #E5E5E5; margin: 1.5rem 0;">
+<p class="essay-cta-diagnostic">Where does your organization stand? <a href="/diagnostic/">Take the Human Readiness Assessment →</a></p>
+<p class="essay-cta-subscribe"><a href="https://cperry248.substack.com/subscribe" target="_blank">Subscribe</a> for weekly intelligence on AI and human readiness.</p>
+<p class="essay-cta-share"><a href="mailto:?subject=Worth%20reading%3A%20Human%20OS%20for%20AI&body=Human%20OS%20for%20AI%20%E2%80%94%20The%20overlooked%20bottleneck%20in%20AI%20isn%27t%20technology.%20It%27s%20the%20people%20who%20have%20to%20use%20it.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fmanifesto%2F%0A%0ABy%20Chris%20Perry%20%C2%B7%20Andus%20Labs%20">Share this essay →</a></p>
+</div>
+<p class="essay-cta-credential">Chris Perry · Andus Labs · 339 sources · 300+ diagnostics · 30 years in the field</p>

@@ -1,7 +1,10 @@
 {
-  "title": "What Counts As A Mind?",
-  "source": "Noema Magazine",
-  "url": "https://www.noemamag.com/what-counts-as-a-mind/",
-  "category": "Thinking",
-  "annotation": "Before we decide what AI can do, we need to settle what a mind actually is. Nobody has."
+  "issue": "No. 2",
+  "weekOf": "February 23, 2026",
+  "editorial": "This week the mask slipped. Behind every humanoid robot is a human operator. Behind every vibe-coded app is someone who understands what they're building. The question isn't whether AI works. It's who's doing the actual work, and whether we're willing to see it.",
+  "techTake": "Code is cheap now. Simon Willison said it plainly. Claude's security surface area is causing a SaaS reckoning. And the human labor hidden behind humanoid robots got exposed. The tools are accelerating. The honesty about what they require isn't keeping pace.",
+  "humanTake": "AI literacy hit the schools. Newark is teaching it like driver's ed. Anthropic published a fluency index. A new ethic is emerging quietly among people who refuse to outsource their thinking. The backlash isn't anti-technology. It's pro-agency.",
+  "hybridTake": "OpenAI called in the consultants. Forrester says the GTM illusion is cracking. CIO.com says AI isn't failing, people are failing with AI. The pattern: organizations that blame the tool are avoiding the harder conversation about readiness.",
+  "prompt": "The human work behind humanoid robots is being hidden.",
+  "promptAttr": "MIT Technology Review, February 23, 2026"
 }

@@ -1,6 +1,6 @@
 baseURL = 'https://humanreadiness.org/'
 languageCode = 'en-us'
-title = 'Chris Perry'
+title = 'Human Readiness'
 theme = 'PaperMod'
 googleAnalytics = 'G-LPTSL4FK1P'
 
@@ -17,11 +17,11 @@ buildExpired = false
 [params]
   env = "production"
   author = "Chris Perry"
-  description = "One person's accumulated thinking on the Human OS problem, built in public."
+  description = "AI readiness intelligence for leaders who know the technology works. The people are the bottleneck."
 
   [params.footer]
     hideCopyright = true
-    text = "© 2026 Chris Perry"
+    text = "© 2026 Chris Perry · Andus Labs"
 
   # Reading time and metadata
   ShowReadingTime = false
@@ -38,8 +38,6 @@ buildExpired = false
   disableThemeToggle = true
   disableScrollToTop = true
 
-  # Home page
-
   # Cover image settings
   [params.cover]
     hidden = true
@@ -52,19 +50,21 @@ buildExpired = false
 
 [menu]
   [[menu.main]]
-    name = "Essays"
-    url = "/#essays"
+    name = "Signals"
+    url = "/intel/"
     weight = 1
   [[menu.main]]
-    name = "Intel"
-    url = "/intel/"
+    name = "Diagnostic"
+    url = "/diagnostic/"
     weight = 2
   [[menu.main]]
-    name = "Subscribe"
-    url = "https://cperry248.substack.com/subscribe"
+    name = "Field Notes"
+    url = "/essays/"
     weight = 3
-    [menu.main.params]
-      external = true
+  [[menu.main]]
+    name = "Andus Labs"
+    url = "/about/"
+    weight = 4
 
 # Output formats
 [outputs]
