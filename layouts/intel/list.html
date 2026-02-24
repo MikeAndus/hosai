@@ -340,32 +340,7 @@
       profile.domain = parsed.domain;
       showFeed();
     } else {
-      // Check for diagnostic profile auto-population
-      const dxPersonal = localStorage.getItem('dx-personal');
-      if (dxPersonal) {
-        try {
-          const dx = JSON.parse(dxPersonal);
-          if (dx.fluencyMapping) {
-            profile.fluency = dx.fluencyMapping;
-            // Show step 1 as pre-filled, skip to step 2
-            const fluencyCard = document.querySelector('.iv2-card[data-axis="fluency"][data-value="' + dx.fluencyMapping + '"]');
-            if (fluencyCard) fluencyCard.classList.add('iv2-card-selected');
-            // Auto-advance to step 2 (position)
-            document.getElementById('step-1').classList.remove('iv2-step-active');
-            currentStep = 2;
-            document.getElementById('step-2').classList.add('iv2-step-active');
-            // Add diagnostic badge
-            const profileEl = document.getElementById('iv2-profile');
-            if (profileEl) {
-              const badge = document.createElement('div');
-              badge.className = 'iv2-dx-badge';
-              badge.innerHTML = '<span class="iv2-dx-badge-text">Profile from your readiness assessment (' + dx.tier.toUpperCase() + ')</span>';
-              profileEl.insertBefore(badge, profileEl.firstChild);
-            }
-            trackEvent('dx_profile_ingested', { tier: dx.tier, fluency: dx.fluencyMapping });
-          }
-        } catch(e) {}
-      }
+      // Diagnostic auto-populate disabled for now
     }
   }
 
