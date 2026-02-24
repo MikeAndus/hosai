@@ -1,19 +1,10 @@
-<nav class="nav">
-    <ul class="menu">
-        {{- range site.Menus.main }}
-        <li><a href="{{ .URL | absLangURL }}"{{ with .Params.external }} target="_blank"{{ end }}>{{ .Name }}</a></li>
-        {{- end }}
-    </ul>
-</nav>
-<header class="header">
-    <div class="masthead">
-        <div class="masthead-rule">
-            <span class="masthead-line"></span>
-            <a href="{{ "" | absLangURL }}">
-                <img src="/images/human-readiness-wordmark-2.png" alt="Human Readiness" class="site-logo">
-            </a>
-            <span class="masthead-line"></span>
-        </div>
-        <p class="masthead-tagline">Field notes from the edge. Where AI and human judgment collide.</p>
-    </div>
+<header class="site-header">
+    <a href="{{ "" | absLangURL }}" class="site-masthead">Human Readiness</a>
+    <nav class="site-nav">
+        <ul>
+            {{- range site.Menus.main }}
+            <li><a href="{{ .URL | absLangURL }}"{{ with .Params.external }} target="_blank"{{ end }}>{{ .Name }}</a></li>
+            {{- end }}
+        </ul>
+    </nav>
 </header>

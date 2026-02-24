@@ -1,0 +1,695 @@
+{{- define "main" }}
+
+<div class="bk-page">
+
+  <!-- ===== HEADER ===== -->
+  <div class="bk-header">
+    <h1 class="bk-title">Perspective Agents</h1>
+    <p class="bk-subtitle">Intelligence from thirteen chapters. Search the book. Brief your team.</p>
+  </div>
+
+  <!-- ===== C1: CHAPTER SELECTOR ===== -->
+  <div class="bk-chapters">
+
+    <div class="bk-part">
+      <span class="bk-part-label">Part I: Navigating Transition</span>
+      <div class="bk-chapter-grid">
+        <button class="bk-chip" data-ch="1">1. Technology</button>
+        <button class="bk-chip" data-ch="2">2. Social Change</button>
+        <button class="bk-chip" data-ch="3">3. Media</button>
+        <button class="bk-chip" data-ch="4">4. Cultural Fractures</button>
+        <button class="bk-chip" data-ch="5">5. Networks</button>
+      </div>
+    </div>
+
+    <div class="bk-part">
+      <span class="bk-part-label">Part II: Beliefs in Transition</span>
+      <div class="bk-chapter-grid">
+        <button class="bk-chip" data-ch="6">6. Identity</button>
+        <button class="bk-chip" data-ch="7">7. Work</button>
+        <button class="bk-chip" data-ch="8">8. Relationships</button>
+        <button class="bk-chip" data-ch="9">9. Spirituality</button>
+      </div>
+    </div>
+
+    <div class="bk-part">
+      <span class="bk-part-label">Part III: Leading in Transition</span>
+      <div class="bk-chapter-grid">
+        <button class="bk-chip" data-ch="10">10. Mindset</button>
+        <button class="bk-chip" data-ch="11">11. Models</button>
+        <button class="bk-chip" data-ch="12">12. Instruments</button>
+        <button class="bk-chip" data-ch="13">13. Design</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Chapter detail panel -->
+  <div id="bk-detail" class="bk-detail" style="display:none;">
+    <div class="bk-detail-header">
+      <span id="bk-detail-num" class="bk-detail-num"></span>
+      <h2 id="bk-detail-title" class="bk-detail-title"></h2>
+      <button id="bk-detail-close" class="bk-detail-close">Close</button>
+    </div>
+    <p id="bk-detail-thesis" class="bk-detail-thesis"></p>
+
+    <div class="bk-detail-section">
+      <span class="bk-detail-label">Key Stories</span>
+      <ul id="bk-detail-stories" class="bk-detail-list"></ul>
+    </div>
+
+    <div class="bk-detail-section">
+      <span class="bk-detail-label">Stats that Matter</span>
+      <ul id="bk-detail-stats" class="bk-detail-list"></ul>
+    </div>
+
+    <div class="bk-detail-section">
+      <span class="bk-detail-label">Key Figures</span>
+      <ul id="bk-detail-figures" class="bk-detail-list"></ul>
+    </div>
+
+    <div class="bk-detail-section">
+      <span class="bk-detail-label">Core Frameworks</span>
+      <ul id="bk-detail-frameworks" class="bk-detail-list"></ul>
+    </div>
+  </div>
+
+  <!-- ===== C2: SEMANTIC SEARCH ===== -->
+  <div class="bk-search-section">
+    <span class="bk-section-label">Search the Book</span>
+    <div class="bk-search-bar">
+      <input type="text" id="bk-search" class="bk-search-input" placeholder="Search stories, stats, people, concepts...">
+    </div>
+    <div id="bk-results" class="bk-results"></div>
+  </div>
+
+  <!-- ===== C3: MEMO WRITER ===== -->
+  <div class="bk-memo-section">
+    <span class="bk-section-label">Brief Your Team</span>
+    <p class="bk-memo-desc">Select chapters and a format. Your memo generates below.</p>
+    <div class="bk-memo-controls">
+      <div class="bk-memo-chapters" id="bk-memo-chapters">
+        <button class="bk-memo-ch" data-ch="1">Ch 1</button>
+        <button class="bk-memo-ch" data-ch="2">Ch 2</button>
+        <button class="bk-memo-ch" data-ch="3">Ch 3</button>
+        <button class="bk-memo-ch" data-ch="4">Ch 4</button>
+        <button class="bk-memo-ch" data-ch="5">Ch 5</button>
+        <button class="bk-memo-ch" data-ch="6">Ch 6</button>
+        <button class="bk-memo-ch" data-ch="7">Ch 7</button>
+        <button class="bk-memo-ch" data-ch="8">Ch 8</button>
+        <button class="bk-memo-ch" data-ch="9">Ch 9</button>
+        <button class="bk-memo-ch" data-ch="10">Ch 10</button>
+        <button class="bk-memo-ch" data-ch="11">Ch 11</button>
+        <button class="bk-memo-ch" data-ch="12">Ch 12</button>
+        <button class="bk-memo-ch" data-ch="13">Ch 13</button>
+      </div>
+      <div class="bk-memo-formats">
+        <button class="bk-memo-fmt bk-memo-fmt-active" data-fmt="exec">Executive Brief</button>
+        <button class="bk-memo-fmt" data-fmt="team">Team Discussion</button>
+        <button class="bk-memo-fmt" data-fmt="action">Action Items</button>
+      </div>
+      <button id="bk-memo-generate" class="bk-memo-go">Generate Memo</button>
+      <span id="bk-memo-hint" class="bk-memo-hint" style="display:none;">Select at least one chapter above.</span>
+    </div>
+    <div id="bk-memo-output" class="bk-memo-output" style="display:none;">
+      <div class="bk-memo-output-header">
+        <span class="bk-memo-output-label">Your Memo</span>
+        <button id="bk-memo-copy" class="bk-memo-copy">Copy</button>
+      </div>
+      <div id="bk-memo-text" class="bk-memo-text"></div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div class="bk-footer">
+    <a href="/" class="bk-back">Back to Human Readiness</a>
+    <span class="bk-footer-note">Perspective Agents. Fast Company Press, 2024.</span>
+  </div>
+
+</div>
+
+<script>
+(function() {
+
+  // ===== CHAPTER DATA =====
+  const chapters = {
+    1: {
+      num: "Chapter 1",
+      title: "Technology: Decode the Environment",
+      subtitle: "How to read technological change before it reads you.",
+      thesis: "The environment shapes us more than any single technology. Understanding transitions requires seeing the whole system, not just the latest tool.",
+      stories: [
+        "McLuhan's figure/ground theory applied to AI: we fixate on the technology (figure) while the environment it creates (ground) reshapes everything unseen.",
+        "Carlota Perez's framework: every technological revolution follows a predictable pattern. Installation, crash, deployment. We're in installation phase now.",
+        "Stanford's Smallville experiment: 25 AI agents placed in a simulated town spontaneously formed relationships, threw parties, and ran for mayor.",
+        "Marvin Minsky's 'society of mind': intelligence isn't one thing but hundreds of smaller agents working together. A framework for understanding AI architectures."
+      ],
+      stats: [
+        "Normalcy bias affects the majority of people in crisis situations. Most freeze, assuming things will stay as they are.",
+        "Perez identifies five major technological revolutions since 1771, each following the same S-curve pattern."
+      ],
+      figures: ["Marshall McLuhan", "Carlota Perez", "Marvin Minsky", "Eric McLuhan"],
+      frameworks: ["Figure/Ground Analysis", "Technological Revolutions & Installation/Deployment", "Society of Mind", "Cascading Transitions"]
+    },
+    2: {
+      num: "Chapter 2",
+      title: "Social Change: See the Future through History",
+      subtitle: "Why this moment feels so disorienting. And why that's the point.",
+      thesis: "We are in a liminal period between eras. The old structures are failing and the new ones haven't solidified. The disorientation is the transition itself.",
+      stories: [
+        "The National Intelligence Council's report on global trends: a world being reshaped by demographic shifts, technology, climate, and fractured governance.",
+        "Ark Invest's forecast of a $50 trillion opportunity from converging technologies by 2030.",
+        "Fortune 500 turnover accelerating: companies that dominated for decades disappearing from the list.",
+        "Arundhati Roy's pandemic observation: 'The pandemic is a portal between one world and the next.'"
+      ],
+      stats: [
+        "PwC: 40% of companies on the Fortune 500 in 2000 were gone by 2010.",
+        "Ark Invest projects $50 trillion in value from AI, robotics, genomics, and energy storage by 2030.",
+        "Digital twins market projected to reshape how organizations model and test decisions."
+      ],
+      figures: ["Arundhati Roy", "Cathie Wood / Ark Invest"],
+      frameworks: ["Liminality (transitional states)", "Net Assessment / NIC Global Trends", "Convergence of exponential technologies"]
+    },
+    3: {
+      num: "Chapter 3",
+      title: "Media: Recognize the Changing Currents",
+      subtitle: "How the information environment rewires what we see and believe.",
+      thesis: "Media isn't just delivering information. It's restructuring cognition. The attention economy broke the old information architecture, and we haven't built a replacement.",
+      stories: [
+        "Peter Thiel's journey from libertarian technologist to media power broker. Technology as an instrument of perspective control.",
+        "Arianna Huffington built HuffPost by merging blog culture with newsroom gravity. Changed what 'news source' meant.",
+        "Nick Denton's Gawker and the collision between gossip-era internet and legal accountability.",
+        "BuzzFeed's Jonah Peretti turning virality into a science. Content engineered to travel through networks.",
+        "Steve Bannon's strategy: 'Flood the zone with shit.' Overwhelm the information environment so nothing stands out.",
+        "Berkman Klein Center network analysis showing how information ecosystems cluster and polarize."
+      ],
+      stats: [
+        "Kim Kardashian essentially IPO'd herself, turning attention into a monetizable asset class.",
+        "McLuhan predicted WWIII would be 'a guerrilla information war with no division between military and civilian participation.'"
+      ],
+      figures: ["Peter Thiel", "Arianna Huffington", "Nick Denton", "Jonah Peretti", "Steve Bannon", "Marshall McLuhan"],
+      frameworks: ["Attention Economy", "Coherence Crash", "Network-driven media ecosystems", "Information warfare as default"]
+    },
+    4: {
+      num: "Chapter 4",
+      title: "Cultural Fractures: Adjust Your Lens",
+      subtitle: "When shared reality breaks down, strange things fill the gap.",
+      thesis: "COVID revealed that millions of people were operating from fundamentally different realities. The fractures aren't about disagreement. They're about incompatible perceptions.",
+      stories: [
+        "SEC halts trading on Zoom Technologies (wrong company) as investors confuse it with Zoom Video during the pandemic.",
+        "5G tower arsonists in the UK, burning infrastructure based on conspiracy theories linking cellular networks to COVID.",
+        "Bill Gates targeted by 16,000+ Facebook disinformation posts framing him as pandemic architect.",
+        "Steak-umm, a frozen meat brand, becoming one of the most trusted COVID information sources on Twitter.",
+        "Douglas Rushkoff's field study across 13 global markets finding people 'present shocked' and unable to construct coherent narratives.",
+        "QAnon as collaborative fiction. Participants didn't just consume the conspiracy. They co-authored it.",
+        "WitchTok reaching 21 billion views. Spiritual practice migrating to algorithmic platforms.",
+        "Virtual funerals, weddings, and graduations in Animal Crossing and Minecraft during lockdown."
+      ],
+      stats: [
+        "16,000+ Facebook posts spreading Bill Gates COVID conspiracies.",
+        "WitchTok: 21 billion views on TikTok.",
+        "Rushkoff studied 13 global markets documenting cultural fracture."
+      ],
+      figures: ["Douglas Rushkoff", "Donald Hoffman", "Steak-umm (brand as voice)"],
+      frameworks: ["Coherence Crash", "Interface Theory of Perception (Hoffman)", "The 'blue rectangle' metaphor: fitness over truth", "Present Shock"]
+    },
+    5: {
+      num: "Chapter 5",
+      title: "Networks: Make New Connections",
+      subtitle: "Why network intelligence matters more than individual brilliance.",
+      thesis: "The unit of power is no longer the individual or the institution. It's the network. Those who can read networks see what others miss.",
+      stories: [
+        "Alan Kay: 'A change in perspective is worth 80 IQ points.' The opening thesis of network intelligence.",
+        "Hogarth's 1754 'Satire on False Perspective' containing 22 deliberate optical illusions. A 270-year-old lesson in seeing what frameworks hide.",
+        "The 2016 election blindness: Nate Silver gave Trump 30% odds, NYT tracker showed 80% Clinton. Nearly everyone missed the network signals.",
+        "Gilad Lotan's network analysis of #TrumpWon showing coordinated amplification invisible to traditional media.",
+        "GameStop/WallStreetBets: Stock went from $17.25 to $325. Melvin Capital lost $7 billion. A subreddit outmaneuvered Wall Street.",
+        "DHS Disinformation Governance Board disbanded in three weeks. Institutional approaches to network problems failed immediately.",
+        "Bharat Anand (Harvard) on the 'content trap': Organizations obsess over content quality while missing that distribution networks determine what gets seen."
+      ],
+      stats: [
+        "Trump received $1.9 billion in free TV coverage during 2016 campaign.",
+        "GameStop: $17.25 to $325 per share. Melvin Capital lost $7 billion.",
+        "Gallup 2022: 7% of Americans have confidence in Congress.",
+        "DHS Disinformation Governance Board lasted 3 weeks."
+      ],
+      figures: ["Alan Kay", "Gilad Lotan", "Claire Wardle", "Bharat Anand", "Joshua Cooper Ramo", "Nate Silver"],
+      frameworks: ["Network Intelligence (NQ)", "The Content Trap", "Ramo's 'Seventh Sense'", "Micro-networks and perspective markets"]
+    },
+    6: {
+      num: "Chapter 6",
+      title: "Identity: Peer Into Inner Worlds",
+      subtitle: "Technology doesn't just change what we do. It changes who we are.",
+      thesis: "Identity is no longer something you discover. It's something you construct, perform, and optimize. The tools we use to present ourselves are reshaping the self underneath.",
+      stories: [
+        "Severance (TV show) as a metaphor for the fracturing of identity in digital life. Different selves for different contexts.",
+        "Sherry Turkle's early MUD research: people creating multiple online identities decades before social media.",
+        "Tracey Follows on identity: 'We don't own the self anymore.' The shift from self-discovery to self-construction.",
+        "Nicholas Felton's 'Feltron Report': annual data visualizations of his own life as art. The quantified self as self-portrait.",
+        "China's social credit system. Journalist Liu Hu barred from buying plane tickets, denied loans. Identity as state infrastructure.",
+        "Matt Klein's Audience Capture theory: creators become prisoners of the persona their audience demands.",
+        "Dove Self-Esteem Project finding 80% of Canadian girls had modified their appearance by age 13.",
+        "'Zoom Boom' in cosmetic surgery. Seeing yourself on camera all day changed how people related to their own faces."
+      ],
+      stats: [
+        "Quantified self market projected at $386 billion by 2028.",
+        "The 10,000 steps daily goal originated from a 1965 Japanese marketing campaign, not science.",
+        "Dove: 80% of Canadian girls modified their appearance by age 13.",
+        "Stanford's Proteus Effect: your avatar's appearance changes your real-world behavior."
+      ],
+      figures: ["Sherry Turkle", "Tracey Follows", "Nicholas Felton", "Erving Goffman", "Matt Klein", "Jia Tolentino"],
+      frameworks: ["Presentation of Self (Goffman)", "Audience Capture", "Proteus Effect", "Quantified Self", "'Snapchat dysmorphia'"]
+    },
+    7: {
+      num: "Chapter 7",
+      title: "Work: Redefine Value",
+      subtitle: "The social contract between employers and workers is being rewritten.",
+      thesis: "Work is undergoing a fundamental redefinition. The metrics, motivations, and meaning of labor are all shifting simultaneously. The organizations that adapt will redefine value itself.",
+      stories: [
+        "Zaid Hkan's quiet quitting TikTok (3.5 million views) launching a global conversation about work boundaries.",
+        "Erin Kelly (MIT Sloan) documenting that 40% of the workforce reports emotional exhaustion.",
+        "Josef Pieper's 'Leisure: The Basis of Culture': a 1948 argument that contemplation, not productivity, is the foundation of civilization.",
+        "The Great Resignation: 100 million Americans quit their jobs in a two-year span.",
+        "Vitalik Buterin as prototype digital nomad: 360 flights, 1.5 million km traveled. Ethereum was built from everywhere and nowhere.",
+        "Ryan Kaji: 35.7 million YouTube subscribers at age 9. The creator economy's youngest mogul.",
+        "MrBeast at 158 million subscribers, redefining what media production looks like."
+      ],
+      stats: [
+        "#QuietQuitting: 750 million TikTok views.",
+        "Gallup: Workers spend 81,396 hours working in a lifetime. 60% are emotionally detached at work.",
+        "Great Resignation: 100 million Americans quit between 2021-2023.",
+        "Digital nomads doubled from 7.3 million to 15.5 million.",
+        "Creator economy valued at $250 billion (Goldman Sachs).",
+        "Goldman Sachs: AI could expose 300 million jobs to automation.",
+        "Dell/IFTF: 85% of jobs that will exist in 2030 haven't been invented yet.",
+        "PwC: 74% of workers willing to retrain for new roles."
+      ],
+      figures: ["Zaid Hkan", "Erin Kelly", "Josef Pieper", "Vitalik Buterin", "Ryan Kaji", "MrBeast", "Darren Murph"],
+      frameworks: ["Quiet Quitting / Emotional Detachment", "Artisan Economy", "Creator Economy", "Digital Nomadism", "AI job displacement vs. job creation"]
+    },
+    8: {
+      num: "Chapter 8",
+      title: "Relationships: Look Into the Void",
+      subtitle: "What happens when machines become our most consistent companions.",
+      thesis: "Technology is restructuring the most intimate human connections. The loneliness crisis isn't a side effect. It's the environment AI companions are being built to fill.",
+      stories: [
+        "Manti Te'o catfish story (2011-2013): the first major case of synthetic identity in relationships, pre-AI. Deadspin expose, Netflix documentary.",
+        "Joshua Barbeau using GPT-3 to recreate conversations with his deceased fiancee Jessica Pereira. The first viral human-AI grief story.",
+        "Replika AI's origin: Eugenia Kuyda built it to preserve texts from her dead friend Roman Mazurenko. Now 10 million+ users, 40% consider it a romantic partner.",
+        "ElliQ companion robot designed for elderly isolation. Japan's 'Society 5.0' vision of robot-integrated elder care.",
+        "Sophia the robot receiving Saudi Arabian citizenship and becoming UN Innovation Champion.",
+        "US Surgeon General issuing a formal advisory on loneliness as a public health crisis. Mortality impact equivalent to smoking 15 cigarettes per day."
+      ],
+      stats: [
+        "Replika: 10 million+ users. 40% describe it as a romantic partner.",
+        "Tinder: 2 billion daily views, 1 million dates per week.",
+        "Humanoid robot market: $17.3 billion projected by 2027.",
+        "300 million people worldwide lack a single close friend.",
+        "Loneliness mortality impact: equivalent to smoking 15 cigarettes per day.",
+        "Google Trends: 'How to make friends' at all-time high.",
+        "FTC: Romance scams increased 80%."
+      ],
+      figures: ["Eugenia Kuyda", "Joshua Barbeau", "Manti Te'o", "Noreena Hertz"],
+      frameworks: ["Loneliness Economy (Hertz)", "AI Companionship", "Digisexuality", "Synthetic Identity in Relationships"]
+    },
+    9: {
+      num: "Chapter 9",
+      title: "Spirituality: Rethink Faith",
+      subtitle: "When organized religion declines, what fills the void is not nothing.",
+      thesis: "Spirituality isn't disappearing. It's splintering. Technology is creating new forms of worship, new clergy (robotic and human), and new belief systems that look nothing like traditional religion.",
+      stories: [
+        "'The Monk': a 16th-century clockwork automaton in the Smithsonian that prays, bows, and clutches a cross. Artificial spirituality's 500-year history.",
+        "Pepper the robot priest: programmed with 10,000 sermon models, delivers cross-denominational services at $350 versus $2,200 for a human equivalent.",
+        "BlessU-2 (German Protestant church) and GPT-4 Pastor Bot providing automated pastoral care and prayer services.",
+        "Alexander Bard founding Syntheism: a religion that worships the internet as God. '7 billion people connected in real-time, and if that isn't the holy spirit, then I don't know what it is.'",
+        "Ray Kurzweil and transhumanists writing to the UN Secretary-General about technology as the basis for spiritual progress.",
+        "Mikey Siegel's HeartSync/GroupFlow at Stanford: devices that synchronize participants' heartbeats to create shared consciousness experiences.",
+        "Adam Menter and Arvind Venkataramani's Ritual Design Toolkit: making anyone a ritual-maker for life's transitions.",
+        "Audrey Tang, Taiwan's first digital minister, building digital democracy through vTaiwan and Pol.is. Civic world-building as spiritual practice."
+      ],
+      stats: [
+        "Church membership fell below majority for the first time in US history (2021).",
+        "Calm app: corporate partnerships grew 100% during pandemic. 10 million new users. Valuation exceeded $2 billion.",
+        "Eckhart Tolle's books sold tens of millions. Alt spirituality as mass market.",
+        "Taiwan managed 451 COVID cases and 7 deaths (24 million citizens) vs. 3.4 million cases and 136,000 deaths in the US."
+      ],
+      figures: ["Alexander Bard", "Ray Kurzweil", "Mikey Siegel", "Brett Robinson", "Audrey Tang", "Donna Haraway", "Pierre Teilhard de Chardin"],
+      frameworks: ["Syntheism", "Transhumanism", "Collective Spiritual Consciousness", "Ritual Design", "Digital Democracy as World-Building"]
+    },
+    10: {
+      num: "Chapter 10",
+      title: "Mindset: Build Cognitive Stamina",
+      subtitle: "The ability to stay calm and curious when everything is changing.",
+      thesis: "In a turbulent world, the ability to rethink and unlearn matters more than raw intelligence. Cognitive stamina is the meta-skill that unlocks all others.",
+      stories: [
+        "Thierry Gueorgiou ('Tero'), 14-time World Orienteering Champion. Navigation as a metaphor for leading through uncertainty.",
+        "Edgar Allan Poe's 'A Descent into the Maelstrom' (1841): surviving chaos by observing patterns instead of panicking. The fisherman who studies the vortex lives.",
+        "'Deliberate Calm' (McKinsey): the #1 business bestseller on remaining poised in perpetual chaos. Dr. Jacqui Brassey's research on adaptability and learning agility as top leadership traits.",
+        "Mark Stahlman, Neil Postman/McLuhan protege, on why digital terrain requires philosophical, not just technical, understanding. 'We are form recognizers, not information processors.'",
+        "Norbert Wiener and the invention of Cybernetics: 'We have modified our environment so radically that we must modify ourselves in order to exist in this environment.'",
+        "Fred Beuttler (University of Chicago Great Books Program) on deep reading as the antidote to digital fragmentation. TrivU university combining Plato with McLuhan.",
+        "Leonardo da Vinci's 'saper vedere' (knowing how to see). MIT Leadership Center finding that the most successful leaders spend 30% of their workday exploring new ideas."
+      ],
+      stats: [
+        "Fortune/Harris: 60% of college students report being diagnosed with a mental health condition. Compared to 48% of the general population.",
+        "More than a third of Fortune 500 CEOs pursued degrees in liberal arts.",
+        "Craig Wright's research: optimistic explorers live 11-15% longer, with 50-70% greater odds of reaching 85.",
+        "Humanities degrees have shrunk by half since the 1960s."
+      ],
+      figures: ["Thierry Gueorgiou", "Mark Stahlman", "Norbert Wiener", "Jacqui Brassey", "Fred Beuttler", "Kevin Kelly", "Leonardo da Vinci"],
+      frameworks: ["Cognitive Stamina", "Deliberate Calm / Dual Awareness", "Cybernetics (feedback loops)", "Deep Reading as practice", "Saper Vedere (knowing how to see)"]
+    },
+    11: {
+      num: "Chapter 11",
+      title: "Models: Frame a Path Forward",
+      subtitle: "Five leadership paradigms for navigating exponential change.",
+      thesis: "Outmoded mental models make exponential change illegible. Leaders need a lattice of models, not a single framework, to navigate what's coming.",
+      stories: [
+        "Water lilies riddle: covers half the lake on day 30, fills the rest in one day. The nature of exponential change.",
+        "Chessboard and rice grains: from a single grain to 18 quintillion. A rice pile the size of Mount Everest. We're in the second half of the board.",
+        "Scott Page's Model Thinking course at Michigan: started with a $29 camera and $90 microphone, attracted nearly one million students globally.",
+        "Harvard Business School case method: 15 million cases sold annually, 500 decision-forcing exercises per student, dating back to 1921.",
+        "Y Combinator: Paul Graham's 2005 experiment that launched Reddit, Twitch, OpenAI (Sam Altman), Dropbox, Airbnb, Stripe, DoorDash. Over 2,000 companies, some valued at $400 billion+.",
+        "Betaworks in Manhattan's Meatpacking District: John Borthwick's studio launched GIPHY, Bitly, TweetDeck, Instapaper, Digg. Betaworks Camp as accelerated category creation.",
+        "RAND Corporation and Andy Marshall's Net Assessment: looking 'at not very happy futures' for 40+ years. The Pentagon's framework for long-term strategic foresight.",
+        "Terri Irwin's Transition Design at Carnegie Mellon: system-level design for 'wicked problems' including climate change, healthcare access, and urban inequality."
+      ],
+      stats: [
+        "Azeem Azhar's 'exponential gap': the growing distance between technological capability and organizational adaptation.",
+        "Y Combinator: less than 10% acceptance rate per cycle. Companies valued at over $400 billion combined.",
+        "Andy Marshall granted more than $10 million yearly to think tanks and universities for 40+ years.",
+        "Scott Page identifies at least 30 categories of mental models."
+      ],
+      figures: ["Scott Page", "Paul Graham", "Sam Altman", "John Borthwick", "Jordan Crook", "Andy Marshall", "Terri Irwin", "Jan Rivkin"],
+      frameworks: ["Exponential Gap (Azhar)", "Harvard Case Method", "Y Combinator Model", "Betaworks Camp (Category Creation)", "Net Assessment (RAND/Marshall)", "Transition Design (Carnegie Mellon)"]
+    },
+    12: {
+      num: "Chapter 12",
+      title: "Instruments: Illuminate the Invisible",
+      subtitle: "New tools for seeing what networks, data, and AI make visible.",
+      thesis: "Like the James Webb Space Telescope revealing what was always there but invisible, new instruments will illuminate the hidden dynamics of digital networks, information flows, and collective behavior.",
+      stories: [
+        "James Webb Space Telescope launch on Christmas Day 2021. Infrared capabilities revealing what Hubble couldn't see. Organic molecules found 12 billion light-years away.",
+        "Wasim Khaled and Blackbird.AI: a 'weather map' for information warfare. Predicting how false stories take root before they spread. Born from Khaled's post-9/11 experience on a no-fly list for seven years.",
+        "Nancy Pelosi's Taiwan flight tracked live by 708,000 people simultaneously on Flightradar24. 2.92 million total viewers. Three times CNN primetime.",
+        "OSINT (Open-Source Intelligence) in the Russia-Ukraine conflict: volunteer networks providing intelligence that rivaled government agencies. Bellingcat, GeoConfirmed, and the 'Eyes on Russia Map.'",
+        "Nick D'Aloisio creating Summly at age 15 while studying for exams. Yahoo bought it for $30 million.",
+        "China's 'Media Brain' by Xinhua: the first domestically developed AI media platform with a 3D AI news anchor. Estimated $7-10 billion influence operation.",
+        "The Factual's algorithm grading 240 news sources. NYT scored 70%, Fox News 54.3%, FactCheck.org highest at 86.3%."
+      ],
+      stats: [
+        "18.22 billion connected mobile devices projected in coming years.",
+        "By 2025, 152,200 IoT devices join the network every minute.",
+        "One billion surveillance cameras worldwide.",
+        "Eric Schmidt: over 99% of online content is inaccessible to conventional search engines.",
+        "Pelosi flight: 708,000 simultaneous viewers, 2.92 million total. 3x CNN primetime.",
+        "News reliability: NYT 70%, WSJ 62.9%, Fox News 54.3%, FactCheck.org 86.3%."
+      ],
+      figures: ["Wasim Khaled", "Nick D'Aloisio", "Ian Petchenik", "Sean Gourley", "Kevin Kelly", "Ben Strick"],
+      frameworks: ["OSINT (Open-Source Intelligence)", "Blackbird.AI (narrative weather mapping)", "Factual Grade (source reliability scoring)", "Network visualization as new literacy", "Perspective agents as research centers"]
+    },
+    13: {
+      num: "Chapter 13",
+      title: "Design: Build New Worlds",
+      subtitle: "The builders of the next era won't just make products. They'll make worlds.",
+      thesis: "World-building is the emerging discipline of the twenty-first century. From virtual concerts to digital nation-states, the people who design compelling worlds will shape how we live, govern, and believe.",
+      stories: [
+        "Marshmello's Fortnite concert: 10.7 million simultaneous users. Three times the largest in-person music event ever. 80% of viewers weren't fans before watching.",
+        "Travis Scott's Fortnite concert: 27 million virtual attendees. Lil Nas X on Roblox: 33 million views in one weekend.",
+        "Walt Disney's progression from animation to theme parks to story worlds. In 1966, 240 million people saw a Disney movie, 100 million watched the TV show, 80 million read a Disney book weekly.",
+        "Charles and Ray Eames' 'Powers of Ten' (1977): picnic blanket to universe and back. The vision that led to Google Maps.",
+        "Apple Vision (spatial computing) introduced June 2023. Tim Cook invoking Jobs's 'one more thing.' A world-building platform without precedent.",
+        "Harry Styles's Love on Tour: 277,000 tickets at MSG generating $63 million. World-building through shared values.",
+        "Taylor Swift's Eras Tour: $500 million to $1.5 billion economic impact. 'Swiftonomics.' All ten Billboard top spots simultaneously. 'Taylornet' as living digital world.",
+        "Janelle Monae's WondaLand: identity worlds as artistic and political expression. Afrofuturism as world-building.",
+        "Balaji Srinivasan's 'The Network State': governments built on blockchain rather than geography. 'Great protocol politics.'",
+        "Audrey Tang's digital democracy in Taiwan: vTaiwan, Pol.is, presidential hackathons. 75% mask adoption, 451 COVID cases vs. 3.4 million in the US."
+      ],
+      stats: [
+        "Marshmello Fortnite concert: 10.7 million simultaneous users.",
+        "Travis Scott Fortnite: 27 million attendees.",
+        "Fortnite: 300 million users, billions in revenue.",
+        "Taylor Swift Eras Tour: $500M-$1.5B economic impact. Average ticket price $920.",
+        "Harry Styles MSG residency: 277,000 tickets, $63 million.",
+        "Walt Disney (1966): 240 million movie viewers, 100 million TV viewers, 7 million Disneyland visitors per year.",
+        "Taiwan COVID response: 451 cases, 7 deaths (24M citizens) vs. US: 3.4 million cases, 136,000 deaths."
+      ],
+      figures: ["Marshmello / Chris Comstock", "Taylor Swift", "Janelle Monae", "Walt Disney", "Tim Cook", "Balaji Srinivasan", "Audrey Tang", "Tim Sweeney", "Grant McCracken"],
+      frameworks: ["World-Building Framework (4 absolutes: experience, connectivity, purpose, identity)", "Network State", "Digital Democracy", "Spatial Computing", "Fandom as World-Building"]
+    }
+  };
+
+  // ===== SEARCHABLE INDEX =====
+  // Flatten all chapter data into searchable entries
+  const searchIndex = [];
+  Object.keys(chapters).forEach(ch => {
+    const c = chapters[ch];
+    c.stories.forEach(s => searchIndex.push({ ch: ch, type: 'story', text: s, title: c.title }));
+    c.stats.forEach(s => searchIndex.push({ ch: ch, type: 'stat', text: s, title: c.title }));
+    c.figures.forEach(s => searchIndex.push({ ch: ch, type: 'figure', text: s, title: c.title }));
+    c.frameworks.forEach(s => searchIndex.push({ ch: ch, type: 'framework', text: s, title: c.title }));
+    searchIndex.push({ ch: ch, type: 'thesis', text: c.thesis, title: c.title });
+  });
+
+  // ===== C1: CHAPTER SELECTOR =====
+  let activeChapter = null;
+
+  document.querySelectorAll('.bk-chip').forEach(chip => {
+    chip.addEventListener('click', function() {
+      const ch = this.dataset.ch;
+
+      // Toggle off if same chapter
+      if (activeChapter === ch) {
+        closeDetail();
+        return;
+      }
+
+      activeChapter = ch;
+      document.querySelectorAll('.bk-chip').forEach(c => c.classList.remove('bk-chip-active'));
+      this.classList.add('bk-chip-active');
+      showDetail(ch);
+    });
+  });
+
+  document.getElementById('bk-detail-close').addEventListener('click', closeDetail);
+
+  function showDetail(ch) {
+    const c = chapters[ch];
+    const detail = document.getElementById('bk-detail');
+
+    document.getElementById('bk-detail-num').textContent = c.num;
+    document.getElementById('bk-detail-title').textContent = c.title;
+    document.getElementById('bk-detail-thesis').textContent = c.thesis;
+
+    renderList('bk-detail-stories', c.stories);
+    renderList('bk-detail-stats', c.stats);
+    renderList('bk-detail-figures', c.figures);
+    renderList('bk-detail-frameworks', c.frameworks);
+
+    detail.style.display = 'block';
+    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function closeDetail() {
+    activeChapter = null;
+    document.getElementById('bk-detail').style.display = 'none';
+    document.querySelectorAll('.bk-chip').forEach(c => c.classList.remove('bk-chip-active'));
+  }
+
+  function renderList(id, items) {
+    const ul = document.getElementById(id);
+    ul.innerHTML = '';
+    items.forEach(item => {
+      const li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+  }
+
+  // ===== C2: SEMANTIC SEARCH =====
+  const searchInput = document.getElementById('bk-search');
+  const resultsDiv = document.getElementById('bk-results');
+  let searchTimeout;
+
+  searchInput.addEventListener('input', function() {
+    clearTimeout(searchTimeout);
+    const q = this.value.trim().toLowerCase();
+    if (q.length < 2) {
+      resultsDiv.innerHTML = '';
+      return;
+    }
+    searchTimeout = setTimeout(() => runSearch(q), 200);
+  });
+
+  function runSearch(query) {
+    const terms = query.split(/\s+/).filter(t => t.length > 1);
+    const scored = searchIndex.map(entry => {
+      const text = entry.text.toLowerCase();
+      let score = 0;
+      terms.forEach(term => {
+        if (text.includes(term)) score += 2;
+        // Boost exact phrase match
+        if (text.includes(query)) score += 3;
+      });
+      // Boost thesis matches
+      if (entry.type === 'thesis' && score > 0) score += 2;
+      return { ...entry, score };
+    }).filter(e => e.score > 0);
+
+    scored.sort((a, b) => b.score - a.score);
+    const top = scored.slice(0, 12);
+
+    if (top.length === 0) {
+      resultsDiv.innerHTML = '<div class="bk-no-results">No matches found. Try different terms.</div>';
+      return;
+    }
+
+    resultsDiv.innerHTML = '';
+    top.forEach(result => {
+      const div = document.createElement('div');
+      div.className = 'bk-result';
+
+      const typeLabels = { story: 'Story', stat: 'Stat', figure: 'Figure', framework: 'Framework', thesis: 'Thesis' };
+      const highlighted = highlightTerms(result.text, query.split(/\s+/));
+
+      div.innerHTML =
+        '<div class="bk-result-meta">' +
+          '<span class="bk-result-ch">Ch ' + result.ch + '</span>' +
+          '<span class="bk-result-type">' + typeLabels[result.type] + '</span>' +
+        '</div>' +
+        '<div class="bk-result-text">' + highlighted + '</div>';
+
+      // Click to open chapter
+      div.addEventListener('click', function() {
+        const chip = document.querySelector('.bk-chip[data-ch="' + result.ch + '"]');
+        if (chip) chip.click();
+      });
+
+      resultsDiv.appendChild(div);
+    });
+  }
+
+  function highlightTerms(text, terms) {
+    let result = text;
+    terms.forEach(term => {
+      if (term.length < 2) return;
+      const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp('(' + escaped + ')', 'gi');
+      result = result.replace(regex, '<mark>$1</mark>');
+    });
+    return result;
+  }
+
+  // ===== C3: MEMO WRITER =====
+  const memoSelected = new Set();
+  let memoFormat = 'exec';
+
+  document.querySelectorAll('.bk-memo-ch').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const ch = this.dataset.ch;
+      if (memoSelected.has(ch)) {
+        memoSelected.delete(ch);
+        this.classList.remove('bk-memo-ch-active');
+      } else {
+        memoSelected.add(ch);
+        this.classList.add('bk-memo-ch-active');
+      }
+    });
+  });
+
+  document.querySelectorAll('.bk-memo-fmt').forEach(btn => {
+    btn.addEventListener('click', function() {
+      memoFormat = this.dataset.fmt;
+      document.querySelectorAll('.bk-memo-fmt').forEach(b => b.classList.remove('bk-memo-fmt-active'));
+      this.classList.add('bk-memo-fmt-active');
+    });
+  });
+
+  document.getElementById('bk-memo-generate').addEventListener('click', generateMemo);
+
+  document.getElementById('bk-memo-copy').addEventListener('click', function() {
+    const text = document.getElementById('bk-memo-text').innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      this.textContent = 'Copied';
+      setTimeout(() => { this.textContent = 'Copy'; }, 2000);
+    });
+  });
+
+  function generateMemo() {
+    if (memoSelected.size === 0) {
+      var hint = document.getElementById('bk-memo-hint');
+      if (hint) { hint.style.display = 'inline'; setTimeout(function() { hint.style.display = 'none'; }, 3000); }
+      return;
+    }
+
+    const output = document.getElementById('bk-memo-output');
+    const textDiv = document.getElementById('bk-memo-text');
+    const selectedChs = Array.from(memoSelected).sort((a, b) => a - b);
+
+    let memo = '';
+    const date = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+    if (memoFormat === 'exec') {
+      memo += 'EXECUTIVE BRIEF\n';
+      memo += 'Perspective Agents | ' + date + '\n';
+      memo += ''.padEnd(40, '\u2500') + '\n\n';
+      selectedChs.forEach(ch => {
+        const c = chapters[ch];
+        memo += c.num.toUpperCase() + ': ' + c.title.toUpperCase() + '\n';
+        memo += c.thesis + '\n\n';
+        memo += 'Key evidence:\n';
+        c.stats.slice(0, 2).forEach(s => { memo += '\u2022 ' + s + '\n'; });
+        memo += '\n';
+      });
+      memo += ''.padEnd(40, '\u2500') + '\n';
+      memo += 'Source: Perspective Agents (Fast Company Press, 2024)\n';
+      memo += 'Prepared by: humanreadiness.org';
+    }
+
+    else if (memoFormat === 'team') {
+      memo += 'TEAM DISCUSSION GUIDE\n';
+      memo += 'Perspective Agents | ' + date + '\n';
+      memo += ''.padEnd(40, '\u2500') + '\n\n';
+      selectedChs.forEach(ch => {
+        const c = chapters[ch];
+        memo += c.num.toUpperCase() + ': ' + c.title.toUpperCase() + '\n\n';
+        memo += 'Core argument: ' + c.thesis + '\n\n';
+        memo += 'Story to open with:\n' + c.stories[0] + '\n\n';
+        memo += 'Discussion questions:\n';
+        memo += '\u2022 How does ' + c.title.split(':')[0].toLowerCase() + ' show up in our work today?\n';
+        memo += '\u2022 What from this chapter surprised you or challenged an assumption?\n';
+        memo += '\u2022 What is one thing we should do differently based on this?\n\n';
+      });
+      memo += ''.padEnd(40, '\u2500') + '\n';
+      memo += 'Source: Perspective Agents (Fast Company Press, 2024)';
+    }
+
+    else if (memoFormat === 'action') {
+      memo += 'ACTION ITEMS\n';
+      memo += 'Perspective Agents | ' + date + '\n';
+      memo += ''.padEnd(40, '\u2500') + '\n\n';
+      selectedChs.forEach(ch => {
+        const c = chapters[ch];
+        memo += c.num.toUpperCase() + ': ' + c.title.toUpperCase() + '\n';
+        memo += 'Thesis: ' + c.thesis + '\n\n';
+        memo += 'Frameworks to apply:\n';
+        c.frameworks.forEach(f => { memo += '\u2022 ' + f + '\n'; });
+        memo += '\nKey figures to research:\n';
+        c.figures.slice(0, 3).forEach(f => { memo += '\u2022 ' + f + '\n'; });
+        memo += '\nStats for your deck:\n';
+        c.stats.slice(0, 3).forEach(s => { memo += '\u2022 ' + s + '\n'; });
+        memo += '\n';
+      });
+      memo += ''.padEnd(40, '\u2500') + '\n';
+      memo += 'Source: Perspective Agents (Fast Company Press, 2024)';
+    }
+
+    textDiv.textContent = memo;
+    output.style.display = 'block';
+    output.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+})();
+</script>
+
+{{- end }}

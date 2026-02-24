@@ -1,0 +1,1407 @@
+{{- define "main" }}
+
+<div class="dx-page">
+
+  <!-- ===== TRACK SELECTOR (HERO) ===== -->
+  <div id="dx-selector" class="dx-selector">
+    <div class="dx-selector-header">
+      <span class="hp2-section-label">Human Readiness Profile</span>
+      <h2 class="dx-headline">You know AI works.<br>You don't know where your people are.</h2>
+      <p class="dx-sub">Built on 300+ organizational diagnostics. Two profiles. One personal. One organizational. Both show you where the gaps are.</p>
+    </div>
+    <div class="dx-tracks">
+      <div class="dx-track-card">
+        <span class="dx-track-tag">Personal</span>
+        <h3 class="dx-track-title">Where do you stand?</h3>
+        <p class="dx-track-desc">Identity and fluency. How you relate to AI, how you think with it, and whether your self-assessment matches reality.</p>
+        <div class="dx-track-meta">
+          <span>8 questions</span>
+          <span class="dx-track-dot"></span>
+          <span>5 minutes</span>
+          <span class="dx-track-dot"></span>
+          <span>Free. No email.</span>
+        </div>
+        <button id="dx-start-a" class="dx-start-btn">Start Personal Profile</button>
+      </div>
+      <div class="dx-track-card dx-track-card-org">
+        <span class="dx-track-tag">Organizational</span>
+        <h3 class="dx-track-title">Where does your org stand?</h3>
+        <p class="dx-track-desc">Permission, infrastructure, and culture. Whether people can move, whether systems hold, and whether the organization learns.</p>
+        <div class="dx-track-meta">
+          <span>12 questions</span>
+          <span class="dx-track-dot"></span>
+          <span>8 minutes</span>
+          <span class="dx-track-dot"></span>
+          <span>Benchmarked</span>
+        </div>
+        <button id="dx-start-b" class="dx-start-btn">Start Org Profile</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== TRACK A: PERSONAL READINESS ===== -->
+  <div id="dx-track-a" class="dx-assessment" style="display:none;">
+
+    <div class="dx-progress">
+      <div class="dx-progress-track">
+        <div id="dx-progress-bar-a" class="dx-progress-bar" style="width: 12.5%;"></div>
+      </div>
+      <span id="dx-progress-text-a" class="dx-progress-text">1 of 8</span>
+    </div>
+
+    <div class="dx-section-label">Your Readiness</div>
+
+    <div id="dx-questions-a" class="dx-questions">
+
+      <!-- P1: Displacement Response -->
+      <div id="dx-pa-0" class="dx-question dx-question-active" data-dim="identity" data-signal="displacement-response">
+        <p class="dx-q-text">When AI produces work that matches yours in quality, your first response is:</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="0" data-v="0" data-score="1">Threat. It diminishes what I've built.</button>
+          <button class="dx-option" data-q="0" data-v="1" data-score="2">Discomfort. I'm not sure where that leaves me.</button>
+          <button class="dx-option" data-q="0" data-v="2" data-score="3">Curiosity. I want to understand where it falls short.</button>
+          <button class="dx-option" data-q="0" data-v="3" data-score="4">Opportunity. My value shifts to what AI can't judge.</button>
+        </div>
+      </div>
+
+      <!-- P2: Devaluation Anxiety (Likert, reverse-scored) -->
+      <div id="dx-pa-1" class="dx-question" data-dim="identity" data-signal="devaluation-anxiety">
+        <p class="dx-q-text">In the last six months, I've questioned whether my professional expertise still matters.</p>
+        <div class="dx-likert">
+          <button class="dx-likert-btn" data-q="1" data-v="0" data-score="4">Strongly Agree</button>
+          <button class="dx-likert-btn" data-q="1" data-v="1" data-score="3">Agree</button>
+          <button class="dx-likert-btn" data-q="1" data-v="2" data-score="2">Neutral</button>
+          <button class="dx-likert-btn" data-q="1" data-v="3" data-score="1">Disagree</button>
+          <button class="dx-likert-btn" data-q="1" data-v="4" data-score="0">Strongly Disagree</button>
+        </div>
+      </div>
+
+      <!-- P3: Identity Anchor -->
+      <div id="dx-pa-2" class="dx-question" data-dim="identity" data-signal="identity-anchor">
+        <p class="dx-q-text">My professional identity is anchored in:</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="2" data-v="0" data-score="1">My title and the role I hold.</button>
+          <button class="dx-option" data-q="2" data-v="1" data-score="2">Skills I've built, though I see them shifting.</button>
+          <button class="dx-option" data-q="2" data-v="2" data-score="3">Problems I solve, regardless of how.</button>
+          <button class="dx-option" data-q="2" data-v="3" data-score="4">Judgment and perspective that compound with experience.</button>
+        </div>
+      </div>
+
+      <!-- P4: Interaction Depth -->
+      <div id="dx-pa-3" class="dx-question" data-dim="fluency" data-signal="interaction-depth">
+        <p class="dx-q-text">When you use AI for substantive work, how does the interaction typically go?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="3" data-v="0" data-score="1">I prompt once and use what comes back.</button>
+          <button class="dx-option" data-q="3" data-v="1" data-score="2">A few rounds until it's close enough.</button>
+          <button class="dx-option" data-q="3" data-v="2" data-score="3">Structured exchange. I push back on weak reasoning.</button>
+          <button class="dx-option" data-q="3" data-v="3" data-score="4">Thinking partner. My position first, then challenge and extend.</button>
+        </div>
+      </div>
+
+      <!-- P5: Critical Calibration -->
+      <div id="dx-pa-4" class="dx-question" data-dim="fluency" data-signal="critical-calibration">
+        <p class="dx-q-text">When AI gives you a confident, well-structured answer:</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="4" data-v="0" data-score="1">I trust it if it reads well.</button>
+          <button class="dx-option" data-q="4" data-v="1" data-score="2">I verify when the stakes are high.</button>
+          <button class="dx-option" data-q="4" data-v="2" data-score="3">I spot-check and have caught significant errors.</button>
+          <button class="dx-option" data-q="4" data-v="3" data-score="4">I assume it's wrong until verified. Fluency isn't accuracy.</button>
+        </div>
+      </div>
+
+      <!-- P6: Judgment Application (Scenario / Objective) -->
+      <div id="dx-pa-5" class="dx-question" data-dim="fluency" data-signal="judgment-application">
+        <p class="dx-q-text">An AI tool summarizes a quarterly report for your team. The summary is well-written and includes three key findings. Which of these would concern you most?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="5" data-v="0" data-score="1">The summary doesn't match the tone your team expects.</button>
+          <button class="dx-option" data-q="5" data-v="1" data-score="4">You can't tell whether the findings are complete or cherry-picked.</button>
+          <button class="dx-option" data-q="5" data-v="2" data-score="1">The summary is longer than you'd prefer.</button>
+          <button class="dx-option" data-q="5" data-v="3" data-score="2">A colleague already sent a similar summary.</button>
+        </div>
+      </div>
+
+      <!-- P7: Self-Assessed Competence (cross-validation) -->
+      <div id="dx-pa-6" class="dx-question" data-dim="calibration" data-signal="self-assessed-competence">
+        <p class="dx-q-text">Rate your ability to identify when AI output contains factual errors or reasoning gaps.</p>
+        <div class="dx-likert">
+          <button class="dx-likert-btn" data-q="6" data-v="0" data-score="1">Novice</button>
+          <button class="dx-likert-btn" data-q="6" data-v="1" data-score="2">Developing</button>
+          <button class="dx-likert-btn" data-q="6" data-v="2" data-score="3">Competent</button>
+          <button class="dx-likert-btn" data-q="6" data-v="3" data-score="4">Proficient</button>
+          <button class="dx-likert-btn" data-q="6" data-v="4" data-score="5">Expert</button>
+        </div>
+      </div>
+
+      <!-- P8: Technical Calibration (Objective) -->
+      <div id="dx-pa-7" class="dx-question" data-dim="calibration" data-signal="technical-calibration">
+        <p class="dx-q-text">Which of these statements about current AI language models is true?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="7" data-v="0" data-score="1">They access real-time information from the internet during every response.</button>
+          <button class="dx-option" data-q="7" data-v="1" data-score="1">They can reliably perform multi-step mathematical reasoning without errors.</button>
+          <button class="dx-option" data-q="7" data-v="2" data-score="4">They generate text by predicting likely next tokens based on training patterns.</button>
+          <button class="dx-option" data-q="7" data-v="3" data-score="1">They understand the meaning of text the same way humans do.</button>
+        </div>
+      </div>
+
+    </div>
+
+    <button id="dx-back-a" class="dx-back" style="display:none;">&larr; Back</button>
+  </div>
+
+  <!-- ===== TRACK B: ORGANIZATIONAL READINESS ===== -->
+  <div id="dx-track-b" class="dx-assessment" style="display:none;">
+
+    <div class="dx-progress">
+      <div class="dx-progress-track">
+        <div id="dx-progress-bar-b" class="dx-progress-bar" style="width: 8.3%;"></div>
+      </div>
+      <span id="dx-progress-text-b" class="dx-progress-text">1 of 12</span>
+    </div>
+
+    <div class="dx-section-label">Your Organization</div>
+
+    <div id="dx-questions-b" class="dx-questions">
+
+      <!-- O1: Shadow Usage (choice) — permission -->
+      <div id="dx-pb-0" class="dx-question dx-question-active" data-dim="permission" data-signal="shadow-usage">
+        <p class="dx-q-text">Are people on your team using AI tools that leadership hasn't approved?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="0" data-v="0" data-score="1">Yes, including me.</button>
+          <button class="dx-option" data-q="0" data-v="1" data-score="1">Probably, but nobody discusses it openly.</button>
+          <button class="dx-option" data-q="0" data-v="2" data-score="2">I don't know.</button>
+          <button class="dx-option" data-q="0" data-v="3" data-score="4">No. Our tools and policies are clear.</button>
+        </div>
+      </div>
+
+      <!-- O2: Surveillance Anxiety (choice) — permission -->
+      <div id="dx-pb-1" class="dx-question" data-dim="permission" data-signal="surveillance-anxiety">
+        <p class="dx-q-text">If your organization tracked exactly how each person uses AI, would people change their behavior?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="1" data-v="0" data-score="1">Yes. People would stop using it entirely.</button>
+          <button class="dx-option" data-q="1" data-v="1" data-score="2">Yes. People would hide what they're actually doing.</button>
+          <button class="dx-option" data-q="1" data-v="2" data-score="3">Somewhat, but most AI use is already visible.</button>
+          <button class="dx-option" data-q="1" data-v="3" data-score="4">No. Usage is transparent and encouraged.</button>
+        </div>
+      </div>
+
+      <!-- O3: Learning Safety (scenario) — permission -->
+      <div id="dx-pb-2" class="dx-question" data-dim="permission" data-signal="learning-safety">
+        <p class="dx-q-text">A new team member asks in a group meeting how to get better results from the AI tool everyone else seems comfortable with.</p>
+        <p class="dx-q-subtext">What actually happens next?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="2" data-v="0" data-score="1">The room goes quiet. Nobody wants to be the one who also admits they're struggling.</button>
+          <button class="dx-option" data-q="2" data-v="1" data-score="2">Someone changes the subject. The question gets answered later in a private message.</button>
+          <button class="dx-option" data-q="2" data-v="2" data-score="3">A couple people share tips. The conversation is helpful but brief.</button>
+          <button class="dx-option" data-q="2" data-v="3" data-score="4">It becomes a real discussion. Three other people admit they have the same question.</button>
+        </div>
+      </div>
+
+      <!-- O4: Leadership Signal (choice) — permission -->
+      <div id="dx-pb-3" class="dx-question" data-dim="permission" data-signal="leadership-signal">
+        <p class="dx-q-text">How do the people who influence your team's priorities view AI adoption?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="3" data-v="0" data-score="1">They haven't expressed a clear position.</button>
+          <button class="dx-option" data-q="3" data-v="1" data-score="2">They're enthusiastic but not providing support.</button>
+          <button class="dx-option" data-q="3" data-v="2" data-score="3">They're setting expectations and providing some resources.</button>
+          <button class="dx-option" data-q="3" data-v="3" data-score="4">They're modeling AI use themselves and investing in capability.</button>
+        </div>
+      </div>
+
+      <!-- O5: Adoption Maturity (choice) — infrastructure -->
+      <div id="dx-pb-4" class="dx-question" data-dim="infrastructure" data-signal="adoption-maturity">
+        <p class="dx-q-text">How is your team actually working with AI right now?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="4" data-v="0" data-score="1">Most people use it for simple tasks. Email rewrites, summaries.</button>
+          <button class="dx-option" data-q="4" data-v="1" data-score="2">A few power users do real work with it. Most use it casually.</button>
+          <button class="dx-option" data-q="4" data-v="2" data-score="3">The team is experimenting across workflows, but nothing systematic.</button>
+          <button class="dx-option" data-q="4" data-v="3" data-score="4">AI is embedded in how we work. We've changed processes, not just tools.</button>
+        </div>
+      </div>
+
+      <!-- O6: Integration Depth (Likert, reverse-scored) — infrastructure [NEW] -->
+      <div id="dx-pb-5" class="dx-question" data-dim="infrastructure" data-signal="integration-depth">
+        <p class="dx-q-text">Our AI tools sit alongside existing systems rather than being built into how we actually work.</p>
+        <div class="dx-likert">
+          <button class="dx-likert-btn" data-q="5" data-v="0" data-score="1">Strongly Agree</button>
+          <button class="dx-likert-btn" data-q="5" data-v="1" data-score="2">Agree</button>
+          <button class="dx-likert-btn" data-q="5" data-v="2" data-score="3">Neutral</button>
+          <button class="dx-likert-btn" data-q="5" data-v="3" data-score="3">Disagree</button>
+          <button class="dx-likert-btn" data-q="5" data-v="4" data-score="4">Strongly Disagree</button>
+        </div>
+      </div>
+
+      <!-- O7: Expectation-Reality Gap (choice) — infrastructure -->
+      <div id="dx-pb-6" class="dx-question" data-dim="infrastructure" data-signal="expectation-reality-gap">
+        <p class="dx-q-text">How aligned are leadership's AI expectations with your team's actual capability?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="6" data-v="0" data-score="1">Leadership thinks we're further along than we are.</button>
+          <button class="dx-option" data-q="6" data-v="1" data-score="2">Leadership has mandates but no support system.</button>
+          <button class="dx-option" data-q="6" data-v="2" data-score="3">There's a gap, but we're working to close it.</button>
+          <button class="dx-option" data-q="6" data-v="3" data-score="4">Leadership understands where we are and is investing accordingly.</button>
+        </div>
+      </div>
+
+      <!-- O8: Entropy Gardens (scenario) — infrastructure -->
+      <div id="dx-pb-7" class="dx-question" data-dim="infrastructure" data-signal="entropy-gardens">
+        <p class="dx-q-text">Your organization ran three AI pilots last quarter. One saves 40 hours a month. One was built entirely by a single person who just gave notice. One produced impressive demos but no workflow change. Leadership wants a status report.</p>
+        <p class="dx-q-subtext">What do you present?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="7" data-v="0" data-score="1">All three are wins. The demos were compelling and leadership will want to expand.</button>
+          <button class="dx-option" data-q="7" data-v="1" data-score="4">One works. One is a personnel risk. One is theater. Here's what we actually learned.</button>
+          <button class="dx-option" data-q="7" data-v="2" data-score="2">We need more time. It's too early to draw conclusions.</button>
+          <button class="dx-option" data-q="7" data-v="3" data-score="1">The pilots proved AI works. Now we need budget to scale all three.</button>
+        </div>
+      </div>
+
+      <!-- O9: Capability Divide (choice) — culture -->
+      <div id="dx-pb-8" class="dx-question" data-dim="culture" data-signal="capability-divide">
+        <p class="dx-q-text">On your team, is there a visible gap between people who use AI effectively and those who don't?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="8" data-v="0" data-score="1">Yes, and it's widening. It's becoming a performance issue.</button>
+          <button class="dx-option" data-q="8" data-v="1" data-score="2">Yes, but management hasn't acknowledged or addressed it.</button>
+          <button class="dx-option" data-q="8" data-v="2" data-score="3">Somewhat, but it's not creating real friction yet.</button>
+          <button class="dx-option" data-q="8" data-v="3" data-score="4">No. Capability is relatively even across the team.</button>
+        </div>
+      </div>
+
+      <!-- O10: Talk-Action Gap (Likert, reverse-scored) — culture -->
+      <div id="dx-pb-9" class="dx-question" data-dim="culture" data-signal="talk-action-gap">
+        <p class="dx-q-text">In the last three months, I've heard more talk about AI in my organization than I've seen actual changes in how people work.</p>
+        <div class="dx-likert">
+          <button class="dx-likert-btn" data-q="9" data-v="0" data-score="1">Strongly Agree</button>
+          <button class="dx-likert-btn" data-q="9" data-v="1" data-score="2">Agree</button>
+          <button class="dx-likert-btn" data-q="9" data-v="2" data-score="3">Neutral</button>
+          <button class="dx-likert-btn" data-q="9" data-v="3" data-score="3">Disagree</button>
+          <button class="dx-likert-btn" data-q="9" data-v="4" data-score="4">Strongly Disagree</button>
+        </div>
+      </div>
+
+      <!-- O11: Learning Velocity (time-anchored) — culture -->
+      <div id="dx-pb-10" class="dx-question" data-dim="culture" data-signal="learning-velocity">
+        <p class="dx-q-text">When one person on your team discovers an AI practice that actually works, how long before the rest of the team knows about it?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="10" data-v="0" data-score="1">It doesn't spread. Knowledge stays with individuals.</button>
+          <button class="dx-option" data-q="10" data-v="1" data-score="2">Weeks or months. Someone eventually mentions it in passing.</button>
+          <button class="dx-option" data-q="10" data-v="2" data-score="3">Days. We have informal channels where people share what they find.</button>
+          <button class="dx-option" data-q="10" data-v="3" data-score="4">Hours. We have a system that captures and distributes what works.</button>
+        </div>
+      </div>
+
+      <!-- O12: Mandate Response (scenario) — culture [NEW] -->
+      <div id="dx-pb-11" class="dx-question" data-dim="culture" data-signal="mandate-response">
+        <p class="dx-q-text">Your CEO sends an all-hands email: "Every team identifies three workflows to transform with AI by Q3." Your team meets the next morning.</p>
+        <p class="dx-q-subtext">What actually happens?</p>
+        <div class="dx-options">
+          <button class="dx-option" data-q="11" data-v="0" data-score="1">People list the easiest tasks to check the box. The real work doesn't change.</button>
+          <button class="dx-option" data-q="11" data-v="1" data-score="2">Half the team is energized. The other half has seen mandates like this before. Nobody says that out loud.</button>
+          <button class="dx-option" data-q="11" data-v="2" data-score="2">The team starts brainstorming. Good energy, but nobody questions whether these are the right workflows.</button>
+          <button class="dx-option" data-q="11" data-v="3" data-score="4">Someone says: "Before we pick three, which workflows would actually benefit?" The conversation shifts from compliance to impact.</button>
+        </div>
+      </div>
+
+    </div>
+
+    <button id="dx-back-b" class="dx-back" style="display:none;">&larr; Back</button>
+  </div>
+
+  <!-- ===== TRACK A RESULTS ===== -->
+  <div id="dx-results-a" class="dx-results" style="display:none;">
+
+    <span class="hp2-section-label">Your Personal Readiness Profile</span>
+
+    <!-- Posture -->
+    <div class="dx-score-block">
+      <span id="dx-tier-a" class="dx-score-tier">ENGAGING</span>
+      <p id="dx-tier-oneliner-a" class="dx-tier-oneliner"></p>
+    </div>
+
+    <!-- Posture Ladder -->
+    <div class="dx-tier-ladder">
+      <div class="dx-ladder-track">
+        <div id="dx-ladder-marker-a" class="dx-ladder-marker"></div>
+      </div>
+      <div class="dx-ladder-labels">
+        <span class="dx-ladder-label" data-tier="exposed">Reacting</span>
+        <span class="dx-ladder-label" data-tier="aware">Watching</span>
+        <span class="dx-ladder-label" data-tier="moving">Engaging</span>
+        <span class="dx-ladder-label" data-tier="steering">Shaping</span>
+      </div>
+    </div>
+
+    <p id="dx-tier-desc-a" class="dx-tier-desc"></p>
+
+    <!-- Finding (recognition moment) -->
+    <p id="dx-finding-a" class="dx-personal-lead"></p>
+
+    <!-- Your Pattern (evidence) -->
+    <div class="dx-signals">
+      <h3 class="dx-signals-title">Your Pattern</h3>
+      <p class="dx-signals-sub">What your responses reflect.</p>
+      <p id="dx-pattern-a" class="dx-pattern-text"></p>
+    </div>
+
+    <!-- Identity vs Fluency comparison -->
+    <div class="dx-dim-comparison">
+      <h3 class="dx-signals-title">Identity vs. Fluency</h3>
+      <p class="dx-signals-sub">Which dimension is stronger?</p>
+      <div class="dx-dim-scores">
+        <div class="dx-dim-row">
+          <span class="dx-dim-name">Identity</span>
+          <div class="dx-dim-track">
+            <div id="dx-bar-a-identity" class="dx-dim-fill" style="width: 0%;"></div>
+          </div>
+          <span id="dx-val-a-identity" class="dx-dim-val">0</span>
+        </div>
+        <div class="dx-dim-row">
+          <span class="dx-dim-name">Fluency</span>
+          <div class="dx-dim-track">
+            <div id="dx-bar-a-fluency" class="dx-dim-fill" style="width: 0%;"></div>
+          </div>
+          <span id="dx-val-a-fluency" class="dx-dim-val">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Readiness Signals -->
+    <div class="dx-signals">
+      <h3 class="dx-signals-title">Your Readiness Signals</h3>
+      <p class="dx-signals-sub">The patterns that emerged from your responses.</p>
+      <div id="dx-signals-a" class="dx-signals-list"></div>
+    </div>
+
+    <!-- Calibration Reflection -->
+    <div id="dx-calibration-flag" class="dx-flags" style="display:none;">
+      <div class="dx-flag">
+        <span class="dx-flag-label">Something Worth Examining</span>
+        <p class="dx-flag-desc">You rated yourself Proficient or Expert at detecting AI errors. Your answer to the technical question suggests a gap between confidence and demonstrated knowledge. This is the most common blind spot in AI readiness. It's worth examining.</p>
+      </div>
+    </div>
+
+    <!-- Closing Question (mirror's last reflection) -->
+    <p id="dx-closing-a" class="dx-closing-question"></p>
+
+    <!-- Intel Integration CTA -->
+    <div class="dx-intel-cta">
+      <h3 class="dx-signals-title">Your Content Feed</h3>
+      <p class="dx-signals-sub">Your readiness profile filters what matters most to you.</p>
+      <a href="/intel/" class="dx-start-btn" id="dx-intel-link">See your personalized intelligence feed &rarr;</a>
+    </div>
+
+    <!-- CTAs -->
+    <div class="dx-results-cta">
+      <button id="dx-share-a" class="dx-start-btn">Share Your Profile</button>
+      <button id="dx-start-b-from-a" class="dx-tier-link">Take the organizational profile &rarr;</button>
+      <a href="https://cperry248.substack.com/subscribe" class="dx-tier-link" target="_blank">Subscribe for weekly intelligence &rarr;</a>
+    </div>
+
+    <div class="dx-results-footer">
+      <a href="/diagnostic/" class="dx-back-link">&larr; Back to Profile</a>
+    </div>
+
+  </div>
+
+  <!-- ===== TRACK B EMAIL GATE ===== -->
+  <div id="dx-gate-b" class="dx-gate" style="display:none;">
+    <span class="hp2-section-label">Your Profile Is Ready</span>
+    <h2 class="dx-gate-headline">Your Organizational Readiness Profile</h2>
+    <p class="dx-gate-sub">Enter your email to see your full profile across three dimensions, with pattern analysis and a conversation framework for your leadership team.</p>
+    <div class="dx-gate-form">
+      <input type="email" id="dx-email-b" class="dx-email" placeholder="you@company.com" autocomplete="email">
+      <button id="dx-gate-submit-b" class="dx-start-btn">See My Profile</button>
+    </div>
+    <p class="dx-gate-note">We'll send your profile and notify you when team assessments launch. No spam.</p>
+  </div>
+
+  <!-- ===== TRACK B RESULTS ===== -->
+  <div id="dx-results-b" class="dx-results" style="display:none;">
+
+    <span class="hp2-section-label">Your Organizational Readiness Profile</span>
+
+    <!-- Posture -->
+    <div class="dx-score-block">
+      <span id="dx-tier-b" class="dx-score-tier">ENGAGING</span>
+      <p id="dx-tier-oneliner-b" class="dx-tier-oneliner"></p>
+    </div>
+
+    <!-- Posture Ladder -->
+    <div class="dx-tier-ladder">
+      <div class="dx-ladder-track">
+        <div id="dx-ladder-marker-b" class="dx-ladder-marker"></div>
+      </div>
+      <div class="dx-ladder-labels">
+        <span class="dx-ladder-label" data-tier="exposed">Reacting</span>
+        <span class="dx-ladder-label" data-tier="aware">Watching</span>
+        <span class="dx-ladder-label" data-tier="moving">Engaging</span>
+        <span class="dx-ladder-label" data-tier="steering">Shaping</span>
+      </div>
+    </div>
+
+    <p id="dx-tier-desc-b" class="dx-tier-desc"></p>
+
+    <!-- Finding (recognition moment) -->
+    <p id="dx-finding-b" class="dx-personal-lead"></p>
+
+    <!-- Conversation Starters (PRIMARY OUTPUT) -->
+    <div id="dx-conversation" class="dx-conversation" style="display:none;">
+      <h3 class="dx-signals-title">Three Questions Your Leadership Team Isn't Asking</h3>
+      <p class="dx-signals-sub">Based on what your responses revealed.</p>
+      <div id="dx-conversation-list" class="dx-conversation-list"></div>
+    </div>
+
+    <!-- Grove Patterns -->
+    <div id="dx-grove-patterns" class="dx-grove-patterns">
+      <h3 class="dx-signals-title">What Your Responses Suggest</h3>
+      <p class="dx-signals-sub">Named patterns from 300+ organizational diagnostics.</p>
+      <div id="dx-grove-list" class="dx-grove-list"></div>
+    </div>
+
+    <!-- Three-Dimension Breakdown (NO benchmarks) -->
+    <div class="dx-dim-comparison">
+      <h3 class="dx-signals-title">Three Dimensions</h3>
+      <p class="dx-signals-sub">Permission vs. Infrastructure vs. Culture</p>
+      <div class="dx-dim-scores">
+        <div class="dx-dim-row">
+          <span class="dx-dim-name">Permission</span>
+          <div class="dx-dim-track">
+            <div id="dx-bar-b-permission" class="dx-dim-fill" style="width: 0%;"></div>
+          </div>
+          <span id="dx-val-b-permission" class="dx-dim-val"></span>
+        </div>
+        <div class="dx-dim-row">
+          <span class="dx-dim-name">Infrastructure</span>
+          <div class="dx-dim-track">
+            <div id="dx-bar-b-infrastructure" class="dx-dim-fill" style="width: 0%;"></div>
+          </div>
+          <span id="dx-val-b-infrastructure" class="dx-dim-val"></span>
+        </div>
+        <div class="dx-dim-row">
+          <span class="dx-dim-name">Culture</span>
+          <div class="dx-dim-track">
+            <div id="dx-bar-b-culture" class="dx-dim-fill" style="width: 0%;"></div>
+          </div>
+          <span id="dx-val-b-culture" class="dx-dim-val"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Readiness Signals -->
+    <div class="dx-signals">
+      <h3 class="dx-signals-title">Your Readiness Signals</h3>
+      <p class="dx-signals-sub">The organizational patterns that emerged.</p>
+      <div id="dx-signals-b" class="dx-signals-list"></div>
+    </div>
+
+    <!-- Patterns Worth Examining (reframed flags) -->
+    <div id="dx-flags-b" class="dx-flags" style="display:none;">
+      <div id="dx-flags-b-list" class="dx-flags-list"></div>
+    </div>
+
+    <!-- Closing Question (mirror's last reflection) -->
+    <p id="dx-closing-b" class="dx-closing-question"></p>
+
+    <!-- CTAs -->
+    <div class="dx-results-cta">
+      <button id="dx-share-b" class="dx-start-btn">Share Your Profile</button>
+      <a href="mailto:cperry@anduslabs.com?subject=Team%20Assessment%20Inquiry" class="dx-tier-link">Get your team assessed &rarr;</a>
+      <a href="https://cperry248.substack.com/subscribe" class="dx-tier-link" target="_blank">Subscribe to the Readiness Scan &rarr;</a>
+    </div>
+
+    <div class="dx-results-footer">
+      <a href="/diagnostic/" class="dx-back-link">&larr; Back to Profile</a>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(function() {
+
+  // ===== TRACK A DATA =====
+
+  var TOTAL_A = 8;
+  var A_DIMS = {
+    identity: [0, 1, 2],
+    fluency: [3, 4, 5]
+  };
+  var A_SCORED_INDICES = [0, 1, 2, 3, 4, 5];
+  var A_CALIBRATION_SELF = 6;
+  var A_CALIBRATION_OBJ = 7;
+
+  var A_SIGNALS = {
+    'displacement-response': {
+      name: 'Displacement Response',
+      desc: 'Your identity feels threatened by AI capability. This is the most common first response. The professionals who move past it redefine their value around judgment, not execution.'
+    },
+    'devaluation-anxiety': {
+      name: 'Devaluation Anxiety',
+      desc: 'You\'re questioning whether your expertise retains its value. The concern is valid. The response matters. Expertise becomes more valuable when applied to what AI can\'t judge.'
+    },
+    'identity-anchor': {
+      name: 'Identity Anchor',
+      desc: 'Your professional identity is tied to your role or fixed skills. When roles shift, identity fragments. The professionals who adapt anchor to capabilities, not titles.'
+    },
+    'interaction-depth': {
+      name: 'Interaction Depth',
+      desc: 'Your AI interactions are transactional, not collaborative. The gap between prompting and thinking with AI is where the real capability lives.'
+    },
+    'critical-calibration': {
+      name: 'Critical Calibration',
+      desc: 'You\'re trusting AI output based on how it reads, not what it says. Fluent language masks factual errors. The ability to catch what sounds right but isn\'t is the new literacy.'
+    },
+    'judgment-application': {
+      name: 'Judgment Application',
+      desc: 'When AI produces polished output, you\'re evaluating surface quality instead of structural integrity. The real question is never whether it reads well. It\'s whether it\'s complete and honest.'
+    },
+    'self-assessed-competence': {
+      name: 'Self-Assessed Competence',
+      desc: 'Your confidence in detecting AI errors may not match your actual ability. Self-assessment of competence is the least reliable measure in the readiness profile.'
+    },
+    'technical-calibration': {
+      name: 'Technical Calibration',
+      desc: 'Your understanding of how AI actually works has gaps. Misconceptions about AI capabilities lead to both over-trust and under-use.'
+    }
+  };
+
+  // Cross-dimensional tension findings (identity x fluency, 3x3 matrix)
+  // Keys: 'low' = avg <= 2.0, 'mid' = avg <= 3.0, 'high' = avg > 3.0
+  var A_FINDINGS = {
+    'low_low': 'AI is challenging both how you see yourself and how you work with it. That\'s the hardest starting position. It\'s also the most common.',
+    'low_mid': 'You\'re building fluency with AI, but your professional identity hasn\'t caught up. The skill is ahead of the story you tell yourself about what you do.',
+    'low_high': 'You\'re fluent with AI but uncertain about what that means for who you are. The tools are ahead of the identity. That tension has a cost.',
+    'mid_low': 'You\'re working through what AI means for your role, but you haven\'t built the fluency to match. You\'re asking the right questions without the right tools yet.',
+    'mid_mid': 'You\'re in the middle on both fronts. That\'s not a failing. It\'s the starting position for most professionals who are paying attention.',
+    'mid_high': 'Your AI fluency is strong. Your identity is still adjusting. You can do the work. You\'re still deciding what the work means.',
+    'high_low': 'You know who you are in relationship to AI. You just haven\'t built the working relationship yet. The foundation is solid. The practice isn\'t.',
+    'high_mid': 'Your identity is resilient and your fluency is building. The gap is narrowing. The question now is whether you systematize what you\'re learning.',
+    'high_high': 'You see AI clearly and you know who you are in relationship to it. That\'s rare. Your challenge isn\'t readiness. It\'s helping others get here.'
+  };
+
+  var A_CLOSINGS = {
+    'low_low': 'What would it take for you to see AI as an extension of your judgment rather than a replacement for it?',
+    'low_mid': 'You can use AI. Do you know why it unsettles you?',
+    'low_high': 'You\'re fluent with AI. But who are you becoming because of it?',
+    'mid_low': 'The distance between knowing AI matters and knowing how to use it. What\'s actually in the way?',
+    'mid_mid': 'Most people stop here. Watching. What would make you move?',
+    'mid_high': 'You can do the work with AI. Have you decided what the work means?',
+    'high_low': 'You know who you are. When will you learn to work with the thing that\'s changing everything around you?',
+    'high_mid': 'The foundation is there. Will you build on it or wait?',
+    'high_high': 'You\'re one of the few who\'s ready. Who on your team isn\'t. And what are you doing about it?'
+  };
+
+  // Track B cross-dimensional findings (weakest two dims)
+  var B_FINDINGS = {
+    'permission_infrastructure': 'Your people can\'t move openly and your systems can\'t hold what they build. That\'s not an AI problem. It\'s an organizational architecture problem.',
+    'permission_culture': 'People are hiding how they use AI and the culture isn\'t spreading what works. You have a trust deficit before you have a capability deficit.',
+    'infrastructure_culture': 'Your systems can\'t sustain adoption and your culture can\'t spread it. The will may be there. The architecture isn\'t.',
+    'infrastructure_permission': 'Your systems aren\'t ready but the deeper issue is permission. People who don\'t feel safe experimenting won\'t use the systems you build.',
+    'culture_permission': 'Your culture isn\'t learning and people don\'t feel safe being honest about it. Permission is the gate. Everything else waits behind it.',
+    'culture_infrastructure': 'The culture isn\'t compounding and the infrastructure isn\'t there to help. You\'re missing both the habit and the system.',
+    'permission_permission': 'Permission is the bottleneck. Everything else waits behind it.',
+    'infrastructure_infrastructure': 'Infrastructure is the bottleneck. The systems to sustain AI adoption don\'t exist yet.',
+    'culture_culture': 'Culture is the bottleneck. Your organization isn\'t learning from what people are doing with AI.'
+  };
+
+  var B_CLOSINGS = {
+    'permission': 'If you tracked how people actually use AI. Not whether they use it. What would you learn?',
+    'infrastructure': 'How many of your AI initiatives will still be running in six months? What would it take to know?',
+    'culture': 'When one person on your team discovers what works with AI, what happens to that knowledge?'
+  };
+
+  // Answer labels for pattern narrative
+  var A_ANSWER_LABELS = {
+    0: ['threat — a sense that what you\'ve built is diminished',
+        'discomfort — uncertainty about where that leaves you',
+        'curiosity — a drive to understand where AI falls short',
+        'opportunity — a shift toward what AI can\'t judge'],
+    2: ['your title and the role you hold',
+        'skills you\'ve built, though you see them shifting',
+        'problems you solve, regardless of method',
+        'judgment and perspective that compound with experience'],
+    3: ['single-prompt — using what comes back',
+        'iterative — refining until close enough',
+        'structured exchange — pushing back on weak reasoning',
+        'thinking partnership — leading with your position, then challenging and extending'],
+    4: ['trusting output that reads well',
+        'verifying when the stakes are high',
+        'spot-checking — and catching significant errors',
+        'assuming it\'s wrong until verified']
+  };
+
+  var A_POSTURES = {
+    exposed: {
+      label: 'REACTING',
+      range: [0, 14],
+      oneliner: 'AI is happening to you, not with you.',
+      desc: 'Your relationship with AI is passive or absent. The gap between where you are and where the field is moving creates exposure you may not see yet.'
+    },
+    aware: {
+      label: 'WATCHING',
+      range: [15, 20],
+      oneliner: 'You see the shift but haven\'t moved into it.',
+      desc: 'Attention without action. Most professionals stall here. The distance between watching and engaging is shorter than it feels.'
+    },
+    moving: {
+      label: 'ENGAGING',
+      range: [21, 26],
+      oneliner: 'You\'re in it. The gaps are specific. That means they\'re fixable.',
+      desc: 'You\'re building capability but haven\'t systematized it yet. You\'re ahead of most. The difference between engaging and shaping is consistency.'
+    },
+    steering: {
+      label: 'SHAPING',
+      range: [27, 32],
+      oneliner: 'You\'re using AI to extend your judgment, not replace it.',
+      desc: 'You\'re in the small percentage who treat AI as a thinking partner. Your challenge now is helping others get here.'
+    }
+  };
+
+  // ===== TRACK B DATA =====
+
+  var TOTAL_B = 12;
+  var B_DIMS = {
+    permission: [0, 1, 2, 3],
+    infrastructure: [4, 5, 6, 7],
+    culture: [8, 9, 10, 11]
+  };
+
+  var B_SIGNALS = {
+    'shadow-usage': {
+      name: 'Shadow Usage',
+      desc: 'Your team is using AI tools leadership doesn\'t see. This isn\'t defiance. It\'s a signal that the official system doesn\'t serve actual needs. The gap between what\'s sanctioned and what\'s real is where risk accumulates.'
+    },
+    'surveillance-anxiety': {
+      name: 'Surveillance Anxiety',
+      desc: 'People in your organization would change their AI behavior if tracked. This signals a permission problem. When people hide how they work, the organization can\'t learn from what they\'re doing.'
+    },
+    'learning-safety': {
+      name: 'Learning Safety',
+      desc: 'Asking for help with AI carries social cost on your team. When the room goes quiet after an honest question, the message is clear: figure it out alone or don\'t ask. Capability gaps widen in that silence.'
+    },
+    'leadership-signal': {
+      name: 'Leadership Signal',
+      desc: 'Leadership is either absent from AI adoption or mandating without modeling. The organizations that move fastest have leaders who use AI themselves and invest in others\' capability.'
+    },
+    'adoption-maturity': {
+      name: 'Adoption Maturity',
+      desc: 'Your team is using AI for simple tasks but hasn\'t changed how it works. Usage isn\'t adoption. The gap between using AI and transforming work with AI is where most organizations stall.'
+    },
+    'integration-depth': {
+      name: 'Integration Depth',
+      desc: 'AI sits alongside your systems, not inside them. Bolt-on looks like adoption but behaves like decoration. Until AI changes how you work — not just what tools you open — the transformation is cosmetic.'
+    },
+    'expectation-reality-gap': {
+      name: 'Expectation-Reality Gap',
+      desc: 'Leadership\'s expectations and your team\'s actual capability are misaligned. This gap produces mandates without support, which produces compliance without adoption.'
+    },
+    'entropy-gardens': {
+      name: 'Entropy Gardens',
+      desc: 'A thousand flowers. A million-dollar weeding bill. Your organization launches pilots without a system to distinguish the ones that work from the ones that just demo well. The cost of the pilot is low. The cost of unmeasured infrastructure is terminal.'
+    },
+    'capability-divide': {
+      name: 'Capability Divide',
+      desc: 'A visible performance gap is emerging between people who use AI effectively and those who don\'t. This gap compounds. Without intervention, it becomes structural.'
+    },
+    'talk-action-gap': {
+      name: 'Talk-Action Gap',
+      desc: 'More talk than change. Your organization is spending energy on AI announcements, strategy decks, and enthusiasm cycles while the actual work stays the same. Hype drains the reserves your team needs for real adoption.'
+    },
+    'learning-velocity': {
+      name: 'Learning Velocity',
+      desc: 'When someone on your team discovers what actually works with AI, the knowledge stays locked in their head. Without a system to capture and spread what people learn, every person reinvents the wheel and no institutional capability compounds.'
+    },
+    'mandate-response': {
+      name: 'Mandate Response',
+      desc: 'When leadership mandates AI transformation, your team responds with compliance, not impact. Panic buys motion, not progress. The organizations that transform are the ones where teams redirect mandates toward outcomes that matter.'
+    }
+  };
+
+  var B_POSTURES = {
+    exposed: {
+      label: 'REACTING',
+      range: [0, 20],
+      oneliner: 'Your organization is reacting. People are moving without support.',
+      desc: 'AI adoption is happening whether leadership sees it or not. The gap between what people are doing and what the organization enables creates risk that compounds quietly.'
+    },
+    aware: {
+      label: 'WATCHING',
+      range: [21, 30],
+      oneliner: 'Your organization sees the need but hasn\'t built the system.',
+      desc: 'Acknowledgment without infrastructure. Enthusiasm without sustainability. The gap between intention and execution is where most AI programs stall.'
+    },
+    moving: {
+      label: 'ENGAGING',
+      range: [31, 39],
+      oneliner: 'Your organization is building. The gaps are visible and addressable.',
+      desc: 'Systems are emerging. Leadership is engaged. The challenge now is consistency and depth. Organizations that engage become organizations that shape when learning becomes institutional.'
+    },
+    steering: {
+      label: 'SHAPING',
+      range: [40, 48],
+      oneliner: 'Your organization treats AI as a capability, not a project.',
+      desc: 'AI is embedded in how your organization works, learns, and evolves. Your challenge now is sustaining it and helping the field catch up.'
+    }
+  };
+
+  // Grove-attributed patterns per dimension
+  var B_GROVE_PATTERNS = {
+    permission: {
+      low: {
+        name: 'Shadow System',
+        text: 'People are adapting faster than policy. AI use is happening, but not where leadership can see it. In 300+ organizational diagnostics, this pattern correlates with two outcomes: the shadow behavior gets formalized, or it gets discovered and punished. The difference is almost always a leadership decision.',
+        source: 'Shadow Agency, Fear of the Log'
+      },
+      mid: {
+        name: 'Conditional Permission',
+        text: 'Permission exists in some spaces but not others. People calibrate their AI honesty to the room they\'re in. When usage changes based on who\'s watching, the organization learns less than it could from what people are actually doing.',
+        source: 'Fear of the Log, Institutional Drag'
+      },
+      high: {
+        name: 'Open Field',
+        text: 'People use AI openly, ask for help without social cost, and leadership models the behavior it expects. This is the rarest pattern in the diagnostic database.',
+        source: 'Shadow Agency'
+      }
+    },
+    infrastructure: {
+      low: {
+        name: 'Bolt-On',
+        text: 'AI is layered on top of existing systems, not built into how work actually moves. Most usage is simple tasks. The gap between using AI and transforming work with AI is where your organization has stalled. Usage is not adoption.',
+        source: 'Proficiency Paradox, Bake In vs. Bolt On'
+      },
+      mid: {
+        name: 'Pilot Culture',
+        text: 'Your organization experiments but doesn\'t systematize. Energy goes into launching initiatives, not sustaining them. A thousand flowers. A million-dollar weeding bill. The question isn\'t whether to experiment. It\'s whether you can distinguish what works from what demos well.',
+        source: 'Entropy Gardens, Panic-Driven Experimentation'
+      },
+      high: {
+        name: 'Embedded',
+        text: 'AI is in the workflow, not beside it. Expectations match capability. Leadership invests based on where the team actually is. This is where the compound returns begin.',
+        source: 'Proficiency Paradox, Bake In vs. Bolt On'
+      }
+    },
+    culture: {
+      low: {
+        name: 'Drift',
+        text: 'The capability gap is widening and nobody is addressing it. Knowledge stays locked with individuals. Talk exceeds action. Mandates produce compliance, not transformation. Without learning systems, every person reinvents the wheel.',
+        source: 'AI Exhaustion, Proficiency Paradox'
+      },
+      mid: {
+        name: 'Uneven Terrain',
+        text: 'Pockets of capability exist but don\'t spread. Some people are engaged, others are waiting it out. The talk-to-action ratio runs high. Your organization needs learning velocity more than it needs enthusiasm.',
+        source: 'AI Exhaustion, Change Fitness'
+      },
+      high: {
+        name: 'Learning Culture',
+        text: 'Knowledge spreads. Gaps are acknowledged and addressed. When someone discovers what works, the team learns it in days, not months. This is the cultural foundation that makes everything else possible.',
+        source: 'Proficiency Paradox, Change Fitness'
+      }
+    }
+  };
+
+  var B_CONVERSATION_STARTERS = {
+    permission: [
+      'Are we tracking AI usage to learn or to control? If people would change their behavior under observation, we have a trust problem.',
+      'Do people on this team feel safe saying they don\'t understand an AI tool? If not, our capability gaps are growing in silence.',
+      'When was the last time leadership modeled AI use, not just mandated it?'
+    ],
+    infrastructure: [
+      'How many AI initiatives have we launched that stalled after initial energy? What was missing?',
+      'Are our AI expectations calibrated to our actual capability, or are we mandating outcomes without building systems?',
+      'What is our process for moving from AI experimentation to AI integration? If there isn\'t one, that\'s the gap.'
+    ],
+    culture: [
+      'Is the gap between our most AI-capable people and the rest widening? What are we doing about it?',
+      'In the last quarter, how much of our AI activity was talk and how much was actual workflow change? Be specific.',
+      'When one person figures out something that works with AI, how long does it take for the rest of the team to learn it? If the answer is weeks, we don\'t have a learning system.'
+    ]
+  };
+
+  // ===== STATE =====
+
+  var currentA = 0;
+  var answersA = new Array(TOTAL_A);
+  var currentB = 0;
+  var answersB = new Array(TOTAL_B);
+
+  // ===== DOM =====
+
+  var selectorEl = document.getElementById('dx-selector');
+  var trackAEl = document.getElementById('dx-track-a');
+  var trackBEl = document.getElementById('dx-track-b');
+  var resultsAEl = document.getElementById('dx-results-a');
+  var gateBEl = document.getElementById('dx-gate-b');
+  var resultsBEl = document.getElementById('dx-results-b');
+
+  // ===== START BUTTONS =====
+
+  document.getElementById('dx-start-a').addEventListener('click', function() {
+    selectorEl.style.display = 'none';
+    trackAEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    trackEvent('personal_started');
+  });
+
+  document.getElementById('dx-start-b').addEventListener('click', function() {
+    selectorEl.style.display = 'none';
+    trackBEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    trackEvent('org_started');
+  });
+
+  document.getElementById('dx-start-b-from-a').addEventListener('click', function() {
+    resultsAEl.style.display = 'none';
+    trackBEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    trackEvent('org_started_from_personal');
+  });
+
+  // ===== TRACK A: OPTION CLICKS =====
+
+  document.querySelectorAll('#dx-questions-a .dx-option, #dx-questions-a .dx-likert-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var q = parseInt(this.dataset.q);
+      var v = parseInt(this.dataset.v);
+      var score = parseInt(this.dataset.score);
+      var questionEl = document.getElementById('dx-pa-' + q);
+      var signal = questionEl.dataset.signal;
+      var dim = questionEl.dataset.dim;
+
+      answersA[q] = { value: v, score: score, signal: signal, dim: dim };
+
+      questionEl.querySelectorAll('.dx-option, .dx-likert-btn').forEach(function(o) {
+        o.classList.remove('dx-option-selected');
+        o.classList.remove('dx-likert-selected');
+      });
+      this.classList.add(this.classList.contains('dx-likert-btn') ? 'dx-likert-selected' : 'dx-option-selected');
+
+      setTimeout(function() {
+        if (q < TOTAL_A - 1) {
+          goToQuestionA(q + 1);
+        } else {
+          showResultsA();
+        }
+      }, 200);
+    });
+  });
+
+  // ===== TRACK A: NAVIGATION =====
+
+  function goToQuestionA(idx) {
+    document.getElementById('dx-pa-' + currentA).classList.remove('dx-question-active');
+    document.getElementById('dx-pa-' + idx).classList.add('dx-question-active');
+    currentA = idx;
+
+    var pct = ((idx + 1) / TOTAL_A * 100).toFixed(1);
+    document.getElementById('dx-progress-bar-a').style.width = pct + '%';
+    document.getElementById('dx-progress-text-a').textContent = (idx + 1) + ' of ' + TOTAL_A;
+
+    document.getElementById('dx-back-a').style.display = idx > 0 ? 'block' : 'none';
+
+    if (answersA[idx]) {
+      var prev = document.querySelector('#dx-pa-' + idx + ' [data-v="' + answersA[idx].value + '"]');
+      if (prev) prev.classList.add(prev.classList.contains('dx-likert-btn') ? 'dx-likert-selected' : 'dx-option-selected');
+    }
+
+    window.scrollTo({ top: trackAEl.offsetTop - 20, behavior: 'smooth' });
+  }
+
+  document.getElementById('dx-back-a').addEventListener('click', function() {
+    if (currentA > 0) goToQuestionA(currentA - 1);
+  });
+
+  // ===== TRACK B: OPTION CLICKS =====
+
+  document.querySelectorAll('#dx-questions-b .dx-option, #dx-questions-b .dx-likert-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var q = parseInt(this.dataset.q);
+      var v = parseInt(this.dataset.v);
+      var score = parseInt(this.dataset.score);
+      var questionEl = document.getElementById('dx-pb-' + q);
+      var signal = questionEl.dataset.signal;
+      var dim = questionEl.dataset.dim;
+
+      answersB[q] = { value: v, score: score, signal: signal, dim: dim };
+
+      questionEl.querySelectorAll('.dx-option, .dx-likert-btn').forEach(function(o) {
+        o.classList.remove('dx-option-selected');
+        o.classList.remove('dx-likert-selected');
+      });
+      this.classList.add(this.classList.contains('dx-likert-btn') ? 'dx-likert-selected' : 'dx-option-selected');
+
+      setTimeout(function() {
+        if (q < TOTAL_B - 1) {
+          goToQuestionB(q + 1);
+        } else {
+          showGateB();
+        }
+      }, 200);
+    });
+  });
+
+  // ===== TRACK B: NAVIGATION =====
+
+  function goToQuestionB(idx) {
+    document.getElementById('dx-pb-' + currentB).classList.remove('dx-question-active');
+    document.getElementById('dx-pb-' + idx).classList.add('dx-question-active');
+    currentB = idx;
+
+    var pct = ((idx + 1) / TOTAL_B * 100).toFixed(1);
+    document.getElementById('dx-progress-bar-b').style.width = pct + '%';
+    document.getElementById('dx-progress-text-b').textContent = (idx + 1) + ' of ' + TOTAL_B;
+
+    document.getElementById('dx-back-b').style.display = idx > 0 ? 'block' : 'none';
+
+    if (answersB[idx]) {
+      var prev = document.querySelector('#dx-pb-' + idx + ' [data-v="' + answersB[idx].value + '"]');
+      if (prev) prev.classList.add(prev.classList.contains('dx-likert-btn') ? 'dx-likert-selected' : 'dx-option-selected');
+    }
+
+    window.scrollTo({ top: trackBEl.offsetTop - 20, behavior: 'smooth' });
+  }
+
+  document.getElementById('dx-back-b').addEventListener('click', function() {
+    if (currentB > 0) goToQuestionB(currentB - 1);
+  });
+
+  // ===== TRACK B: EMAIL GATE =====
+
+  function showGateB() {
+    trackBEl.style.display = 'none';
+    gateBEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    trackEvent('org_gate_shown');
+  }
+
+  document.getElementById('dx-gate-submit-b').addEventListener('click', function() {
+    var email = document.getElementById('dx-email-b').value.trim();
+    if (!email || !email.includes('@')) {
+      document.getElementById('dx-email-b').style.borderColor = '#C45A1C';
+      return;
+    }
+    localStorage.setItem('dx-email', email);
+    trackEvent('org_email_captured', { email: email });
+    showResultsB();
+  });
+
+  document.getElementById('dx-email-b').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') document.getElementById('dx-gate-submit-b').click();
+  });
+
+  // ===== TRACK A: RESULTS =====
+
+  function showResultsA() {
+    trackAEl.style.display = 'none';
+    resultsAEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Internal score (not displayed)
+    var total = 0;
+    A_SCORED_INDICES.forEach(function(i) {
+      total += answersA[i] ? answersA[i].score : 0;
+    });
+    total += answersA[A_CALIBRATION_OBJ] ? answersA[A_CALIBRATION_OBJ].score : 0;
+    var p7score = answersA[A_CALIBRATION_SELF] ? Math.min(answersA[A_CALIBRATION_SELF].score, 4) : 0;
+    total += p7score;
+
+    // Posture
+    var tierKey;
+    if (total <= 14) tierKey = 'exposed';
+    else if (total <= 20) tierKey = 'aware';
+    else if (total <= 26) tierKey = 'moving';
+    else tierKey = 'steering';
+
+    var posture = A_POSTURES[tierKey];
+    document.getElementById('dx-tier-a').textContent = posture.label;
+    document.getElementById('dx-tier-a').className = 'dx-score-tier dx-tier-' + tierKey;
+    document.getElementById('dx-tier-oneliner-a').textContent = posture.oneliner;
+    document.getElementById('dx-tier-desc-a').textContent = posture.desc;
+
+    // Ladder marker
+    var ladderPct;
+    if (total <= 14) ladderPct = (total / 14) * 25;
+    else if (total <= 20) ladderPct = 25 + ((total - 14) / 6) * 25;
+    else if (total <= 26) ladderPct = 50 + ((total - 20) / 6) * 25;
+    else ladderPct = 75 + ((total - 26) / 6) * 25;
+    ladderPct = Math.min(ladderPct, 98);
+    document.getElementById('dx-ladder-marker-a').style.left = ladderPct + '%';
+
+    resultsAEl.querySelectorAll('.dx-ladder-label').forEach(function(el) {
+      el.classList.remove('dx-ladder-label-active');
+      if (el.dataset.tier === tierKey) el.classList.add('dx-ladder-label-active');
+    });
+
+    // Pattern narrative
+    var patternParts = [];
+    if (answersA[0]) patternParts.push('You described your displacement response as ' + A_ANSWER_LABELS[0][answersA[0].value] + '.');
+    if (answersA[1]) {
+      var p2s = answersA[1].score;
+      if (p2s >= 3) patternParts.push('You report significant questioning of whether your professional expertise still matters.');
+      else if (p2s >= 2) patternParts.push('You\'re watchful about your expertise\'s relevance but not in active anxiety.');
+      else patternParts.push('You feel secure in the ongoing value of your professional expertise.');
+    }
+    if (answersA[2]) patternParts.push('Your professional identity is anchored in ' + A_ANSWER_LABELS[2][answersA[2].value] + '.');
+    if (answersA[3]) patternParts.push('Your AI interaction pattern is ' + A_ANSWER_LABELS[3][answersA[3].value] + '.');
+    if (answersA[4]) patternParts.push('When AI gives you confident output, your default is ' + A_ANSWER_LABELS[4][answersA[4].value] + '.');
+    document.getElementById('dx-pattern-a').textContent = patternParts.join(' ');
+
+    // Identity vs Fluency
+    var identityTotal = 0;
+    A_DIMS.identity.forEach(function(i) {
+      identityTotal += answersA[i] ? answersA[i].score : 0;
+    });
+    var fluencyTotal = 0;
+    A_DIMS.fluency.forEach(function(i) {
+      fluencyTotal += answersA[i] ? answersA[i].score : 0;
+    });
+
+    var identityAvg = (identityTotal / A_DIMS.identity.length).toFixed(1);
+    var fluencyAvg = (fluencyTotal / A_DIMS.fluency.length).toFixed(1);
+    var identityPct = (identityAvg / 4 * 100).toFixed(0);
+    var fluencyPct = (fluencyAvg / 4 * 100).toFixed(0);
+
+    document.getElementById('dx-bar-a-identity').style.width = identityPct + '%';
+    document.getElementById('dx-val-a-identity').textContent = identityAvg;
+    document.getElementById('dx-bar-a-fluency').style.width = fluencyPct + '%';
+    document.getElementById('dx-val-a-fluency').textContent = fluencyAvg;
+
+    colorBar('dx-bar-a-identity', identityAvg);
+    colorBar('dx-bar-a-fluency', fluencyAvg);
+
+    // Finding (cross-dimensional tension)
+    var idLevel = parseFloat(identityAvg) <= 2.0 ? 'low' : (parseFloat(identityAvg) <= 3.0 ? 'mid' : 'high');
+    var flLevel = parseFloat(fluencyAvg) <= 2.0 ? 'low' : (parseFloat(fluencyAvg) <= 3.0 ? 'mid' : 'high');
+    var findingKey = idLevel + '_' + flLevel;
+    document.getElementById('dx-finding-a').textContent = A_FINDINGS[findingKey] || '';
+
+    // Closing question
+    document.getElementById('dx-closing-a').textContent = A_CLOSINGS[findingKey] || '';
+
+    // Signals (top 2 lowest from scored items)
+    var scored = [];
+    for (var j = 0; j < 6; j++) {
+      if (answersA[j]) scored.push({ idx: j, score: answersA[j].score, signal: answersA[j].signal });
+    }
+    scored.sort(function(a, b) { return a.score - b.score; });
+    var topSignals = scored.slice(0, 2);
+
+    var signalsListA = document.getElementById('dx-signals-a');
+    signalsListA.innerHTML = '';
+    topSignals.forEach(function(s) {
+      var sig = A_SIGNALS[s.signal];
+      if (!sig) return;
+      var div = document.createElement('div');
+      div.className = 'dx-signal';
+      div.innerHTML = '<h4 class="dx-signal-name">' + sig.name + '</h4>' +
+        '<p class="dx-signal-desc">' + sig.desc + '</p>';
+      signalsListA.appendChild(div);
+    });
+
+    // Calibration reflection
+    var p7val = answersA[A_CALIBRATION_SELF] ? answersA[A_CALIBRATION_SELF].score : 0;
+    var p8val = answersA[A_CALIBRATION_OBJ] ? answersA[A_CALIBRATION_OBJ].score : 0;
+    if (p7val >= 4 && p8val <= 1) {
+      document.getElementById('dx-calibration-flag').style.display = 'block';
+    }
+
+    // Store in localStorage
+    var fluencyTierMap = { exposed: 'aware', aware: 'practicing', moving: 'building', steering: 'shaping' };
+    var dxPersonal = {
+      tier: tierKey,
+      posture: posture.label,
+      identity: parseFloat(identityAvg),
+      fluency: parseFloat(fluencyAvg),
+      score: total,
+      signals: topSignals.map(function(s) { return s.signal; }),
+      fluencyMapping: fluencyTierMap[tierKey],
+      timestamp: new Date().toISOString()
+    };
+    localStorage.setItem('dx-personal', JSON.stringify(dxPersonal));
+
+    trackEvent('personal_completed', {
+      score: total,
+      tier: tierKey,
+      posture: posture.label,
+      identity: identityAvg,
+      fluency: fluencyAvg,
+      signals: topSignals.map(function(s) { return s.signal; }),
+      calibrationGap: (p7val >= 4 && p8val <= 1)
+    });
+  }
+
+  // ===== TRACK B: RESULTS =====
+
+  function showResultsB() {
+    gateBEl.style.display = 'none';
+    resultsBEl.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Internal score (not displayed)
+    var total = 0;
+    for (var i = 0; i < TOTAL_B; i++) {
+      total += answersB[i] ? answersB[i].score : 0;
+    }
+
+    // Posture
+    var tierKey;
+    if (total <= 20) tierKey = 'exposed';
+    else if (total <= 30) tierKey = 'aware';
+    else if (total <= 39) tierKey = 'moving';
+    else tierKey = 'steering';
+
+    var posture = B_POSTURES[tierKey];
+    document.getElementById('dx-tier-b').textContent = posture.label;
+    document.getElementById('dx-tier-b').className = 'dx-score-tier dx-tier-' + tierKey;
+    document.getElementById('dx-tier-oneliner-b').textContent = posture.oneliner;
+    document.getElementById('dx-tier-desc-b').textContent = posture.desc;
+
+    // Ladder marker
+    var ladderPct;
+    if (total <= 20) ladderPct = (total / 20) * 25;
+    else if (total <= 30) ladderPct = 25 + ((total - 20) / 10) * 25;
+    else if (total <= 39) ladderPct = 50 + ((total - 30) / 9) * 25;
+    else ladderPct = 75 + ((total - 39) / 9) * 25;
+    ladderPct = Math.min(ladderPct, 98);
+    document.getElementById('dx-ladder-marker-b').style.left = ladderPct + '%';
+
+    resultsBEl.querySelectorAll('.dx-ladder-label').forEach(function(el) {
+      el.classList.remove('dx-ladder-label-active');
+      if (el.dataset.tier === tierKey) el.classList.add('dx-ladder-label-active');
+    });
+
+    // Three dimensions
+    var dimScores = {};
+    var weakestDim = null;
+    var weakestAvg = 5;
+    var dimOrder = [];
+    ['permission', 'infrastructure', 'culture'].forEach(function(dim) {
+      var indices = B_DIMS[dim];
+      var dimTotal = 0;
+      indices.forEach(function(idx) {
+        dimTotal += answersB[idx] ? answersB[idx].score : 0;
+      });
+      var avg = (dimTotal / indices.length).toFixed(1);
+      var pct = (avg / 4 * 100).toFixed(0);
+      dimScores[dim] = parseFloat(avg);
+
+      document.getElementById('dx-bar-b-' + dim).style.width = pct + '%';
+      document.getElementById('dx-val-b-' + dim).textContent = avg;
+      colorBar('dx-bar-b-' + dim, avg);
+
+      dimOrder.push({ dim: dim, avg: parseFloat(avg) });
+
+      if (parseFloat(avg) < weakestAvg) {
+        weakestAvg = parseFloat(avg);
+        weakestDim = dim;
+      }
+    });
+
+    // Sort dimensions weakest first
+    dimOrder.sort(function(a, b) { return a.avg - b.avg; });
+
+    // Finding (cross-dimensional tension from weakest two)
+    var findKeyB = dimOrder[0].dim + '_' + dimOrder[1].dim;
+    var findingB = B_FINDINGS[findKeyB] || B_FINDINGS[dimOrder[0].dim + '_' + dimOrder[0].dim] || '';
+    document.getElementById('dx-finding-b').textContent = findingB;
+
+    // Conversation starters (PRIMARY — from weakest 2 dimensions)
+    var weakest2 = [dimOrder[0].dim, dimOrder[1].dim];
+    var conversationList = document.getElementById('dx-conversation-list');
+    conversationList.innerHTML = '';
+    var questionIdx = 1;
+    weakest2.forEach(function(dim) {
+      var starters = B_CONVERSATION_STARTERS[dim];
+      if (!starters) return;
+      var div = document.createElement('div');
+      div.className = 'dx-conversation-item';
+      div.innerHTML = '<span class="dx-conversation-num">' + questionIdx + '</span>' +
+        '<p class="dx-conversation-text">' + starters[0] + '</p>';
+      conversationList.appendChild(div);
+      questionIdx++;
+    });
+    // Third from weakest dimension's second question
+    if (B_CONVERSATION_STARTERS[dimOrder[0].dim] && B_CONVERSATION_STARTERS[dimOrder[0].dim][1]) {
+      var div = document.createElement('div');
+      div.className = 'dx-conversation-item';
+      div.innerHTML = '<span class="dx-conversation-num">' + questionIdx + '</span>' +
+        '<p class="dx-conversation-text">' + B_CONVERSATION_STARTERS[dimOrder[0].dim][1] + '</p>';
+      conversationList.appendChild(div);
+    }
+    document.getElementById('dx-conversation').style.display = 'block';
+
+    // Grove patterns
+    var groveList = document.getElementById('dx-grove-list');
+    groveList.innerHTML = '';
+    var dimLabels = { permission: 'Permission', infrastructure: 'Infrastructure', culture: 'Culture' };
+    ['permission', 'infrastructure', 'culture'].forEach(function(dim) {
+      var level;
+      if (dimScores[dim] <= 2.0) level = 'low';
+      else if (dimScores[dim] <= 3.0) level = 'mid';
+      else level = 'high';
+
+      var pattern = B_GROVE_PATTERNS[dim][level];
+      var div = document.createElement('div');
+      div.className = 'dx-grove-pattern';
+      div.innerHTML = '<span class="dx-grove-dim-label">' + dimLabels[dim] + '</span>' +
+        '<h4 class="dx-grove-pattern-name">' + pattern.name + '</h4>' +
+        '<p class="dx-grove-pattern-text">' + pattern.text + '</p>' +
+        '<span class="dx-grove-source">From the Andus Labs diagnostic database: ' + pattern.source + '</span>';
+      groveList.appendChild(div);
+    });
+
+    // Signals (top 3)
+    var scoredB = [];
+    for (var j = 0; j < TOTAL_B; j++) {
+      if (answersB[j]) scoredB.push({ idx: j, score: answersB[j].score, signal: answersB[j].signal });
+    }
+    scoredB.sort(function(a, b) { return a.score - b.score; });
+    var topSignalsB = scoredB.slice(0, 3);
+
+    var signalsListB = document.getElementById('dx-signals-b');
+    signalsListB.innerHTML = '';
+    topSignalsB.forEach(function(s) {
+      var sig = B_SIGNALS[s.signal];
+      if (!sig) return;
+      var div = document.createElement('div');
+      div.className = 'dx-signal';
+      div.innerHTML = '<h4 class="dx-signal-name">' + sig.name + '</h4>' +
+        '<p class="dx-signal-desc">' + sig.desc + '</p>';
+      signalsListB.appendChild(div);
+    });
+
+    // Patterns worth examining (reframed flags)
+    var flagsListB = document.getElementById('dx-flags-b-list');
+    var flagsContainerB = document.getElementById('dx-flags-b');
+    flagsListB.innerHTML = '';
+    var hasFlags = false;
+
+    // Shadow System: O1 (index 0) <= 1 AND O2 (index 1) <= 2
+    var o1 = answersB[0] ? answersB[0].score : 0;
+    var o2 = answersB[1] ? answersB[1].score : 0;
+    if (o1 <= 1 && o2 <= 2) {
+      hasFlags = true;
+      appendFlag(flagsListB, 'Pattern Worth Examining: Shadow System',
+        'People are using AI outside sanctioned channels and would change behavior if tracked. Your organization has a visibility problem. When what people do and what leadership sees are different stories, both risk management and organizational learning break down.');
+    }
+
+    // Leadership Disconnect: O4 (index 3) <= 2 AND O7/Expectation-Reality (index 6) <= 2
+    var o4 = answersB[3] ? answersB[3].score : 0;
+    var o7 = answersB[6] ? answersB[6].score : 0;
+    if (o4 <= 2 && o7 <= 2) {
+      hasFlags = true;
+      appendFlag(flagsListB, 'Pattern Worth Examining: Leadership Disconnect',
+        'Leadership is either absent or mandating without supporting. In 300+ organizational diagnostics, this is the most common pattern in stalled AI programs. Enthusiasm without investment is not leadership. It\'s aspiration.');
+    }
+
+    if (hasFlags) flagsContainerB.style.display = 'block';
+
+    // Closing question (from weakest dimension)
+    var closingB = B_CLOSINGS[dimOrder[0].dim] || '';
+    document.getElementById('dx-closing-b').textContent = closingB;
+
+    // Store in localStorage
+    var dxOrg = {
+      tier: tierKey,
+      posture: posture.label,
+      permission: dimScores.permission,
+      infrastructure: dimScores.infrastructure,
+      culture: dimScores.culture,
+      score: total,
+      signals: topSignalsB.map(function(s) { return s.signal; }),
+      timestamp: new Date().toISOString()
+    };
+    localStorage.setItem('dx-org', JSON.stringify(dxOrg));
+
+    trackEvent('org_completed', {
+      score: total,
+      tier: tierKey,
+      posture: posture.label,
+      permission: dimScores.permission,
+      infrastructure: dimScores.infrastructure,
+      culture: dimScores.culture,
+      signals: topSignalsB.map(function(s) { return s.signal; }),
+      email: localStorage.getItem('dx-email') || ''
+    });
+  }
+
+  // ===== HELPERS =====
+
+  function colorBar(id, avg) {
+    var bar = document.getElementById(id);
+    if (avg <= 1.5) bar.className = 'dx-dim-fill dx-fill-low';
+    else if (avg <= 2.5) bar.className = 'dx-dim-fill dx-fill-mid';
+    else if (avg <= 3.2) bar.className = 'dx-dim-fill dx-fill-good';
+    else bar.className = 'dx-dim-fill dx-fill-high';
+  }
+
+  function appendFlag(container, label, desc) {
+    var div = document.createElement('div');
+    div.className = 'dx-flag';
+    div.innerHTML = '<span class="dx-flag-label">' + label + '</span>' +
+      '<p class="dx-flag-desc">' + desc + '</p>';
+    container.appendChild(div);
+  }
+
+  // ===== SHARE =====
+
+  document.getElementById('dx-share-a').addEventListener('click', function() {
+    var total = 0;
+    A_SCORED_INDICES.forEach(function(i) { total += answersA[i] ? answersA[i].score : 0; });
+    total += answersA[A_CALIBRATION_OBJ] ? answersA[A_CALIBRATION_OBJ].score : 0;
+    total += answersA[A_CALIBRATION_SELF] ? Math.min(answersA[A_CALIBRATION_SELF].score, 4) : 0;
+    var tierKey;
+    if (total <= 14) tierKey = 'exposed';
+    else if (total <= 20) tierKey = 'aware';
+    else if (total <= 26) tierKey = 'moving';
+    else tierKey = 'steering';
+
+    var subject = encodeURIComponent('My Human Readiness Profile: ' + A_POSTURES[tierKey].label);
+    var body = encodeURIComponent(
+      'I took the Human Readiness Profile \u2014 Personal.\n\n' +
+      'My posture: ' + A_POSTURES[tierKey].label + '\n' +
+      A_POSTURES[tierKey].oneliner + '\n\n' +
+      'Take it yourself: https://humanreadiness.org/diagnostic/\n\n' +
+      'Chris Perry \u00B7 Andus Labs\nhumanreadiness.org'
+    );
+    window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
+    trackEvent('personal_shared', { tier: tierKey, posture: A_POSTURES[tierKey].label });
+  });
+
+  document.getElementById('dx-share-b').addEventListener('click', function() {
+    var total = 0;
+    for (var i = 0; i < TOTAL_B; i++) total += answersB[i] ? answersB[i].score : 0;
+    var tierKey;
+    if (total <= 20) tierKey = 'exposed';
+    else if (total <= 30) tierKey = 'aware';
+    else if (total <= 39) tierKey = 'moving';
+    else tierKey = 'steering';
+
+    var subject = encodeURIComponent('Organizational Readiness Profile: ' + B_POSTURES[tierKey].label);
+    var body = encodeURIComponent(
+      'Our organization\'s readiness posture: ' + B_POSTURES[tierKey].label + '\n' +
+      B_POSTURES[tierKey].oneliner + '\n\n' +
+      'Take the Human Readiness Profile: https://humanreadiness.org/diagnostic/\n\n' +
+      'Chris Perry \u00B7 Andus Labs\nhumanreadiness.org'
+    );
+    window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
+    trackEvent('org_shared', { tier: tierKey, posture: B_POSTURES[tierKey].label });
+  });
+
+  // ===== TRACKING =====
+
+  function trackEvent(type, data) {
+    var payload = { event: 'dx_' + type, timestamp: new Date().toISOString() };
+    if (data) Object.keys(data).forEach(function(k) { payload[k] = data[k]; });
+    try {
+      fetch('https://cperry-reader.netlify.app/api/intel-event', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+    } catch(e) {}
+    console.log('[dx]', type, data);
+  }
+
+})();
+</script>
+
+{{- end }}

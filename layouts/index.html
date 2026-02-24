@@ -1,120 +1,84 @@
 {{- define "main" }}
 
-<!-- ===== ABOVE FOLD: Three-column grid ===== -->
-<div class="v2-hero">
+<div class="hp2">
 
-  <!-- LEFT: The Writer -->
-  <div class="v2-left">
-    <p class="v2-author-name">Chris Perry</p>
-    <p class="v2-author-role"><a href="https://www.anduslabs.com" target="_blank">Andus Labs</a></p>
-
-    <p class="v2-bio">Thirty years in the room where new technology meets unready people. The technology works. The people aren't ready. Nobody budgets for that.</p>
-
-    <div class="v2-book">
-      <a href="https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821" target="_blank">
-        <img src="/images/perspective-agents-book.png" alt="Perspective Agents book cover" class="v2-book-cover">
-      </a>
-      <p class="v2-book-label">Author, <a href="https://www.amazon.com/Perspective-Agents-Human-Guide-Autonomous/dp/1639080821" target="_blank">Perspective Agents</a></p>
-      <p class="v2-book-desc">A Human Guide to the Autonomous Age. Fast Company Press, 2024. Written pre-ChatGPT.</p>
-    </div>
-
-    <div class="v2-contact-list">
-      <a href="mailto:cperry@anduslabs.com" class="v2-contact-item">cperry@anduslabs.com</a>
-      <a href="mailto:press@anduslabs.com" class="v2-contact-item">press@anduslabs.com</a>
-      <a href="mailto:speaking@anduslabs.com" class="v2-contact-item">speaking@anduslabs.com</a>
-    </div>
-  </div>
-
-  <!-- CENTER: The Essays -->
-  <div class="v2-center">
-    <p class="v2-frame-line">A trilogy of stories</p>
-
-    <a href="/human-element/" class="v2-essay-card">
-      <span class="v2-essay-number">01.</span>
-      <h3 class="v2-essay-title">Authorship Watch</h3>
-      <p class="v2-essay-desc">Somewhere around draft three, I stopped being the person writing this. Two archetypes emerge from what happened next. One outsources thinking. The other uses the machine to see what he couldn't see alone.</p>
-    </a>
-
-    <a href="/renaissance/" class="v2-essay-card">
-      <span class="v2-essay-number">02.</span>
-      <h3 class="v2-essay-title">Our Third Option</h3>
-      <p class="v2-essay-desc">Doom says give up. Utopia says sit back. A father used AI to open 10 research labs for his dying son. The third option changes the person who chooses it.</p>
-    </a>
-
-    <a href="/manifesto/" class="v2-essay-card">
-      <span class="v2-essay-number">03.</span>
-      <h3 class="v2-essay-title">Human OS for AI</h3>
-      <p class="v2-essay-desc">$300 billion spent on AI. 75% of programs fail. The bottleneck isn't technology. It's the people who have to use it.</p>
-    </a>
-
-    <div class="v2-field-notes">
-      <p class="v2-field-notes-intro">Patterns observed, shorter form (2023–2026)</p>
-      <div class="v2-notes-columns">
-        <div class="v2-notes-list">
-          <a href="https://cperry248.substack.com/p/borrowed-time-part-1" class="v2-note-link" target="_blank">Borrowed Time, Part 1</a>
-          <a href="https://cperry248.substack.com/p/borrowed-time-part-2" class="v2-note-link" target="_blank">Borrowed Time, Part 2</a>
-          <a href="https://cperry248.substack.com/p/the-prediction-economy" class="v2-note-link" target="_blank">The Prediction Economy</a>
-          <a href="https://cperry248.substack.com/p/generative-as-the-way-forward" class="v2-note-link" target="_blank">Generative as the Way Forward</a>
-          <a href="https://cperry248.substack.com/p/tools-for-thinking" class="v2-note-link" target="_blank">Tools for Thinking</a>
-        </div>
-        <div class="v2-notes-list">
-          <a href="https://cperry248.substack.com/p/chatgpt-is-quietly-rewiring-your" class="v2-note-link" target="_blank">ChatGPT is Quietly Rewiring Your Brain</a>
-          <a href="https://cperry248.substack.com/p/the-ai-supernova" class="v2-note-link" target="_blank">The AI Supernova</a>
-          <a href="https://cperry248.substack.com/p/expensive-shelfware" class="v2-note-link" target="_blank">Expensive Shelfware</a>
-          <a href="https://cperry248.substack.com/p/the-uncanny-valley-of-brand-trust" class="v2-note-link" target="_blank">The Uncanny Valley of Brand Trust</a>
-          <a href="https://cperry248.substack.com/p/the-meaning-of-photoshop" class="v2-note-link" target="_blank">The Meaning of Photoshop</a>
-        </div>
+  <!-- ===== HERO ===== -->
+  <section class="hp2-hero">
+    <div class="hp2-hero-text">
+      <h1 class="hp2-headline">AI works.<br>Now what?</h1>
+      <p class="hp2-subhead">The intelligence source for leaders who know AI is a force and realize human readiness is the hard part.</p>
+      <div class="hp2-byline">
+        <span>Edited by Chris Perry</span>
+        <span class="hp2-dot"></span>
+        <span>Andus Labs</span>
       </div>
-      <a href="https://cperry248.substack.com" class="v2-all-notes" target="_blank">All notes →</a>
     </div>
-  </div>
-
-  <!-- RIGHT: The Intelligence -->
-  <div class="v2-right">
-    <div class="v2-label-clean">Your Personalized Briefing +</div>
-    <div class="v2-intel-entry v2-intel-entry-top">
-      <p class="v2-intel-entry-text">People I trust regularly ask me what to read on AI. Tell me what you work on. <strong>I'll direct you to the place.</strong></p>
-      <a href="/intel/" class="v2-intel-entry-link">Get your briefing →</a>
-      {{ $d1 := time (index (index .Site.Data.intel.regulation 1) "addedAt") }}{{ $d2 := time (index (index .Site.Data.intel.analysis 2) "addedAt") }}{{ $d3 := time (index (index .Site.Data.intel.analysis 0) "addedAt") }}{{ $latest := $d1 }}{{ if gt $d2.Unix $latest.Unix }}{{ $latest = $d2 }}{{ end }}{{ if gt $d3.Unix $latest.Unix }}{{ $latest = $d3 }}{{ end }}
-      <p class="v2-intel-entry-date">Last update {{ $latest.Format "01/02/2006 3:04 pm" }}</p>
+    <div class="hp2-hero-img">
+      <img src="/images/hero-collage.png" alt="Building blocks and code" class="hp2-hero-photo">
     </div>
+  </section>
 
-    {{ with .Site.Data.signal }}
-    <div class="v2-label-clean v2-label-spaced">Signal Pick</div>
-    <a href="{{ .url }}" class="v2-signal-link" target="_blank">
-      <h3 class="v2-signal-headline">{{ .title }}</h3>
-      <span class="v2-signal-source">{{ .source }}</span>
-    </a>
-    {{ with .annotation }}
-    <p class="v2-signal-annotation">{{ . }}</p>
-    {{ end }}
-    {{ end }}
+  <!-- ===== OVERVIEW ===== -->
+  <section class="hp2-overview">
+    <div class="hp2-overview-inner">
+      <h2 class="hp2-overview-headline">Why readiness matters more than you think</h2>
+      <p class="hp2-overview-body">Every organization has an AI strategy. Almost none have a people strategy for AI. That's the gap. $300 billion deployed. 75% of programs failing. Not because the technology doesn't work. Because the people running it, resisting it, or trying to figure out what it means for their identity and their work were never part of the plan.</p>
+      <p class="hp2-overview-credential">Built on 300+ organizational diagnostics, 339 sources, and 30 years in the room where new technology meets unready people.</p>
+    </div>
+  </section>
 
-    <div class="v2-label-clean v2-label-spaced">More in the Field</div>
+  <!-- ===== THREE QUESTIONS ===== -->
+  <section class="hp2-questions">
+    <div class="hp2-questions-inner">
 
-    <div class="v2-intel-preview">
-      <a href="{{ (index (index .Site.Data.intel.regulation 1) "url") }}" class="v2-intel-item" target="_blank">
-        <span class="v2-intel-headline">{{ (index (index .Site.Data.intel.regulation 1) "title") }}</span>
-        <span class="v2-intel-source">{{ (index (index .Site.Data.intel.regulation 1) "source") }}</span>
-      </a>
-      <a href="{{ (index (index .Site.Data.intel.analysis 2) "url") }}" class="v2-intel-item" target="_blank">
-        <span class="v2-intel-headline">{{ (index (index .Site.Data.intel.analysis 2) "title") }}</span>
-        <span class="v2-intel-source">{{ (index (index .Site.Data.intel.analysis 2) "source") }}</span>
-      </a>
-      <a href="{{ (index (index .Site.Data.intel.analysis 0) "url") }}" class="v2-intel-item" target="_blank">
-        <span class="v2-intel-headline">{{ (index (index .Site.Data.intel.analysis 0) "title") }}</span>
-        <span class="v2-intel-source">{{ (index (index .Site.Data.intel.analysis 0) "source") }}</span>
+      <div class="hp2-q-row">
+        <div class="hp2-q-counter">01</div>
+        <div class="hp2-q-content">
+          <h3 class="hp2-q-text">What should I read?</h3>
+          <p class="hp2-q-source">Strong Signals. Nine headlines across tech, people, and the hybrid space between them. Curated weekly from 339 sources.</p>
+        </div>
+        <a href="/intel/" class="hp2-arrow-link">Scan &rarr;</a>
+      </div>
+
+      <div class="hp2-q-row">
+        <div class="hp2-q-counter">02</div>
+        <div class="hp2-q-content">
+          <h3 class="hp2-q-text">What should I do?</h3>
+          <p class="hp2-q-source">Human Readiness Profile. Two tracks. One personal, one organizational. Both show you where the gaps are.</p>
+        </div>
+        <a href="/diagnostic/" class="hp2-arrow-link">Diagnostic &rarr;</a>
+      </div>
+
+      <div class="hp2-q-row">
+        <div class="hp2-q-counter">03</div>
+        <div class="hp2-q-content">
+          <h3 class="hp2-q-text">How do I see around corners?</h3>
+          <p class="hp2-q-source">Field Notes. Perspectives from the room where new technology meets unready people. Three essays and counting.</p>
+        </div>
+        <a href="/essays/" class="hp2-arrow-link">Field Notes &rarr;</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="hp2-cta">
+    <div class="hp2-cta-inner">
+      <h2 class="hp2-cta-headline">One curated source. Signals, profiles, and perspectives.<br>Every Saturday in your inbox.</h2>
+      <a href="https://cperry248.substack.com/subscribe" class="hp2-cta-btn" target="_blank">Subscribe</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="hp2-foot">
+    <div class="hp2-foot-inner">
+      <span class="hp2-foot-copy">&copy; 2026 Andus Labs</span>
+      <a href="https://www.anduslabs.com" class="hp2-foot-logo" target="_blank">
+        <img src="/images/andus-labs-wordmark-neg.png" alt="Andus Labs" class="hp2-foot-logo-img">
       </a>
     </div>
+  </footer>
 
-  </div>
-
-</div>
-
-<!-- ===== CLOSE ===== -->
-<div class="v2-close">
-  <p class="v2-close-text">This page changes. Subscribe to know when.</p>
-  <a href="https://cperry248.substack.com/subscribe" class="v2-close-link" target="_blank">Subscribe →</a>
 </div>
 
 {{- end }}

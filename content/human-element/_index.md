@@ -68,6 +68,12 @@ What we're working on isn't an essay. It's a mirror.
 
 <div class="essay-break">·  ·  ·</div>
 
-<p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/manifesto/">Human OS for AI</a> — The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
-
-<p class="essay-meta" style="margin-top: 1rem;"><a href="mailto:?subject=Worth%20reading%3A%20The%20Authorship%20Watch&body=The%20Authorship%20Watch%20%E2%80%94%20What%20AI%20does%20to%20the%20person%20holding%20the%20pen.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fhuman-element%2F%0A%0ABy%20Chris%20Perry">Share this essay via email →</a></p>
+<div class="essay-cta-block">
+<p class="essay-cta-series">Part 2 of "Three Essays on AI and People" · <a href="/essays/">Read all three →</a></p>
+<p class="essay-cta-next">Next: <a href="/manifesto/">Human OS for AI</a> — The overlooked bottleneck in AI isn't technology. It's the people who have to use it.</p>
+<hr style="border: none; height: 1px; background: #E5E5E5; margin: 1.5rem 0;">
+<p class="essay-cta-diagnostic">Where does your organization stand? <a href="/diagnostic/">Take the Human Readiness Assessment →</a></p>
+<p class="essay-cta-subscribe"><a href="https://cperry248.substack.com/subscribe" target="_blank">Subscribe</a> for weekly intelligence on AI and human readiness.</p>
+<p class="essay-cta-share"><a href="mailto:?subject=Worth%20reading%3A%20Authorship%20Watch&body=Authorship%20Watch%20%E2%80%94%20What%20AI%20does%20to%20the%20person%20holding%20the%20pen.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Fhuman-element%2F%0A%0ABy%20Chris%20Perry%20%C2%B7%20Andus%20Labs%20">Share this essay →</a></p>
+</div>
+<p class="essay-cta-credential">Chris Perry · Andus Labs · 339 sources · 300+ diagnostics · 30 years in the field</p>

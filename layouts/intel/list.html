@@ -1,216 +1,322 @@
 {{- define "main" }}
+{{ $signal := site.Data.signal }}
 
-<div class="iv2-page">
+<div class="week-page">
 
-  <!-- ===== PROFILE SELECTOR ===== -->
-  <div id="iv2-profile" class="iv2-profile">
+  <!-- ===== SECTION 1: STRONG SIGNALS ===== -->
+  <section class="ss-section">
 
-    <div class="iv2-header">
-      <h1 class="iv2-title">Intel from the Field</h1>
-      <p class="iv2-subtitle">AI readiness intelligence. Curated by hand, filtered to you.</p>
-    </div>
-
-    <!-- Step 1: Fluency -->
-    <div id="step-1" class="iv2-step iv2-step-active">
-      <div class="iv2-step-meta">
-        <span class="iv2-step-count">1 of 3</span>
-        <span class="iv2-step-label">Where are you with AI?</span>
-      </div>
-      <div class="iv2-cards">
-        <button class="iv2-card" data-axis="fluency" data-value="aware">
-          <span class="iv2-card-title">Watching</span>
-          <span class="iv2-card-desc">Paying attention. Want to know what matters and what's noise.</span>
-        </button>
-        <button class="iv2-card" data-axis="fluency" data-value="practicing">
-          <span class="iv2-card-title">Using</span>
-          <span class="iv2-card-desc">Hands on the tools. Building instincts for what works.</span>
-        </button>
-        <button class="iv2-card" data-axis="fluency" data-value="building">
-          <span class="iv2-card-title">Building</span>
-          <span class="iv2-card-desc">Designing systems. Leading implementation. Need evidence.</span>
-        </button>
-        <button class="iv2-card" data-axis="fluency" data-value="shaping">
-          <span class="iv2-card-title">Advising</span>
-          <span class="iv2-card-desc">Researching impact. Counseling others. Shaping what comes next.</span>
-        </button>
+    <!-- Dark band: masthead -->
+    <div class="ss-header-band">
+      <div class="ss-masthead">
+        <div class="ss-masthead-left">
+          <span class="ss-badge"><img src="/images/andus-star.png" alt="" class="ss-badge-star">READINESS <strong>SCAN</strong></span>
+          <span class="ss-issue">{{ $signal.issue }} &middot; Week of {{ $signal.weekOf }}</span>
+        </div>
+        <a href="https://cperry248.substack.com/subscribe" class="ss-subscribe" target="_blank">Subscribe &rarr;</a>
       </div>
     </div>
 
-    <!-- Step 2: Position -->
-    <div id="step-2" class="iv2-step">
-      <div class="iv2-step-meta">
-        <span class="iv2-step-count">2 of 3</span>
-        <span class="iv2-step-label">What's your role?</span>
+    <!-- Brief + Rail: two-column layout -->
+    <div class="ss-content">
+
+      <!-- Left: editorial brief -->
+      <div class="ss-brief">
+
+        {{ with $signal.image }}
+        <div class="ss-image">
+          <img src="{{ . }}" alt="{{ $signal.imageCaption }}">
+          {{ with $signal.imageCaption }}<span class="ss-image-caption">{{ . }}</span>{{ end }}
+          {{ with $signal.imageCredit }}<span class="ss-image-credit">{{ . }}</span>{{ end }}
+        </div>
+        {{ end }}
+
+        <p class="ss-brief-greeting">{{ $signal.greeting | safeHTML }}</p>
+
+        <!-- Lead story -->
+        <div class="ss-lead">
+          {{ range $signal.lead }}
+          <p class="ss-lead-text">{{ . | safeHTML }}</p>
+          {{ end }}
+        </div>
+
+        <!-- Supporting blocks -->
+        {{ range $i, $block := $signal.blocks }}
+        <div class="ss-block">
+          <div class="ss-block-num">{{ printf "%02d" (add $i 1) }}</div>
+          <p class="ss-block-head"><strong>{{ $block.headline | safeHTML }}</strong> {{ $block.text | safeHTML }}</p>
+        </div>
+        {{ end }}
+
+        <span class="ss-brief-attr">Chris Perry &middot; Andus Labs</span>
       </div>
-      <div class="iv2-cards">
-        <button class="iv2-card" data-axis="position" data-value="leader">
-          <span class="iv2-card-title">Leader</span>
-          <span class="iv2-card-desc">Making strategic calls. What to fund, what to kill, who to hire.</span>
-        </button>
-        <button class="iv2-card" data-axis="position" data-value="practitioner">
-          <span class="iv2-card-title">Practitioner</span>
-          <span class="iv2-card-desc">Doing the work. Changing workflows. Need to know what shifts Monday.</span>
-        </button>
-        <button class="iv2-card" data-axis="position" data-value="educator">
-          <span class="iv2-card-title">Educator</span>
-          <span class="iv2-card-desc">Teaching or training. Student readiness. Curriculum at stake.</span>
-        </button>
-        <button class="iv2-card" data-axis="position" data-value="citizen">
-          <span class="iv2-card-title">Citizen</span>
-          <span class="iv2-card-desc">Personal impact. Family. Community. Want to know what's coming.</span>
-        </button>
+
+      <!-- Right: signal rail -->
+      <div class="ss-rail">
+        <div class="ss-segment">
+          <span class="ss-segment-label">Tech Signals</span>
+          <div id="ss-tech-links"></div>
+        </div>
+
+        <div class="ss-segment">
+          <span class="ss-segment-label">Human Signals</span>
+          <div id="ss-human-links"></div>
+        </div>
+
+        <div class="ss-segment">
+          <span class="ss-segment-label">Hybrid Signals</span>
+          <div id="ss-hybrid-links"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Prompt of the Week -->
+    <div class="ss-quote-block">
+      <span class="ss-quote-label">Prompt of the Week</span>
+      <p class="ss-quote">&ldquo;{{ $signal.prompt }}&rdquo;</p>
+      <span class="ss-quote-attr">{{ $signal.promptAttr }}</span>
+    </div>
+
+    </div><!-- end ss-body -->
+
+  </section>
+
+  <!-- ===== SECTION 2: YOUR WIRE ===== -->
+  <section class="yw-section">
+
+    <div class="yw-header">
+      <div class="yw-masthead">
+        <span class="yw-badge">Your Wire</span>
+        <p class="yw-dateline">Refreshed {{ now.Format "3:04 PM · Jan 2" }}</p>
+      </div>
+      <p class="yw-intro">Everyone sees the same week differently. Three questions. Your read.</p>
+      <div class="yw-meta-strip">
+        <span class="yw-meta-item"><strong>339</strong> sources monitored</span>
+        <span class="yw-meta-dot"></span>
+        <span class="yw-meta-item">Updated daily</span>
+        <span class="yw-meta-dot"></span>
+        <span class="yw-meta-item">Selection is human. Sorting is machine.</span>
       </div>
     </div>
 
-    <!-- Step 3: Domain -->
-    <div id="step-3" class="iv2-step">
-      <div class="iv2-step-meta">
-        <span class="iv2-step-count">3 of 3</span>
-        <span class="iv2-step-label">What's your field?</span>
+    <!-- Profile Selector -->
+    <div id="iv2-profile" class="iv2-profile">
+
+        <!-- Step 1: Fluency -->
+        <div id="step-1" class="iv2-step iv2-step-active">
+          <div class="iv2-step-meta">
+            <span class="iv2-step-count">1 of 3</span>
+            <span class="iv2-step-label">Where are you with AI?</span>
+          </div>
+          <div class="iv2-cards">
+            <button class="iv2-card" data-axis="fluency" data-value="aware">
+              <span class="iv2-card-title">Watching</span>
+              <span class="iv2-card-desc">Paying attention. Want to know what matters and what's noise.</span>
+            </button>
+            <button class="iv2-card" data-axis="fluency" data-value="practicing">
+              <span class="iv2-card-title">Using</span>
+              <span class="iv2-card-desc">Hands on the tools. Building instincts for what works.</span>
+            </button>
+            <button class="iv2-card" data-axis="fluency" data-value="building">
+              <span class="iv2-card-title">Building</span>
+              <span class="iv2-card-desc">Designing systems. Leading implementation. Need evidence.</span>
+            </button>
+            <button class="iv2-card" data-axis="fluency" data-value="shaping">
+              <span class="iv2-card-title">Advising</span>
+              <span class="iv2-card-desc">Researching impact. Counseling others. Shaping what comes next.</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Position -->
+        <div id="step-2" class="iv2-step">
+          <div class="iv2-step-meta">
+            <span class="iv2-step-count">2 of 3</span>
+            <span class="iv2-step-label">What's your role?</span>
+          </div>
+          <div class="iv2-cards">
+            <button class="iv2-card" data-axis="position" data-value="leader">
+              <span class="iv2-card-title">Leader</span>
+              <span class="iv2-card-desc">Making strategic calls. What to fund, what to kill, who to hire.</span>
+            </button>
+            <button class="iv2-card" data-axis="position" data-value="practitioner">
+              <span class="iv2-card-title">Practitioner</span>
+              <span class="iv2-card-desc">Doing the work. Changing workflows. Need to know what shifts Monday.</span>
+            </button>
+            <button class="iv2-card" data-axis="position" data-value="educator">
+              <span class="iv2-card-title">Educator</span>
+              <span class="iv2-card-desc">Teaching or training. Student readiness. Curriculum at stake.</span>
+            </button>
+            <button class="iv2-card" data-axis="position" data-value="citizen">
+              <span class="iv2-card-title">Citizen</span>
+              <span class="iv2-card-desc">Personal impact. Family. Community. Want to know what's coming.</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Domain -->
+        <div id="step-3" class="iv2-step">
+          <div class="iv2-step-meta">
+            <span class="iv2-step-count">3 of 3</span>
+            <span class="iv2-step-label">What's your field?</span>
+          </div>
+          <div class="iv2-cards">
+            <button class="iv2-card" data-axis="domain" data-value="business">
+              <span class="iv2-card-title">Business</span>
+              <span class="iv2-card-desc">Enterprise, startups, markets, corporate strategy.</span>
+            </button>
+            <button class="iv2-card" data-axis="domain" data-value="technology">
+              <span class="iv2-card-title">Technology</span>
+              <span class="iv2-card-desc">Engineering, product, AI infrastructure, technical leadership.</span>
+            </button>
+            <button class="iv2-card" data-axis="domain" data-value="education">
+              <span class="iv2-card-title">Education</span>
+              <span class="iv2-card-desc">K-12, higher ed, workforce development, L&D.</span>
+            </button>
+            <button class="iv2-card" data-axis="domain" data-value="healthcare">
+              <span class="iv2-card-title">Healthcare</span>
+              <span class="iv2-card-desc">Clinical, health systems, biotech, patient experience.</span>
+            </button>
+          </div>
+        </div>
+
       </div>
-      <div class="iv2-cards">
-        <button class="iv2-card" data-axis="domain" data-value="business">
-          <span class="iv2-card-title">Business</span>
-          <span class="iv2-card-desc">Enterprise, startups, markets, corporate strategy.</span>
-        </button>
-        <button class="iv2-card" data-axis="domain" data-value="education">
-          <span class="iv2-card-title">Education</span>
-          <span class="iv2-card-desc">K-12, higher ed, workforce development, training.</span>
-        </button>
-        <button class="iv2-card" data-axis="domain" data-value="policy">
-          <span class="iv2-card-title">Policy</span>
-          <span class="iv2-card-desc">Regulation, governance, public infrastructure.</span>
-        </button>
-        <button class="iv2-card" data-axis="domain" data-value="culture">
-          <span class="iv2-card-title">Culture</span>
-          <span class="iv2-card-desc">Media, arts, society, how we live now.</span>
-        </button>
+
+    <!-- Filtered Feed (hidden until profile complete) -->
+    <div id="iv2-feed" class="iv2-feed" style="display:none;">
+
+      <div class="iv2-feed-header">
+        <div class="iv2-feed-top">
+          <h2 class="brief-title">Your Briefing</h2>
+          <button id="iv2-change" class="iv2-change">Change</button>
+        </div>
+        <div id="iv2-badge" class="iv2-badge"></div>
+        <p class="iv2-feed-count">Your perspective agent surfaced <span id="iv2-count">0</span> items to watch.</p>
+
+        <div class="iv2-action-bar">
+          <button id="iv2-share" class="iv2-action-btn">Share this page</button>
+          <button id="iv2-rate-trigger" class="iv2-action-btn">Rate your agent</button>
+          <a href="https://cperry248.substack.com/subscribe" class="iv2-action-btn iv2-action-primary" target="_blank">Stay close</a>
+        </div>
       </div>
-    </div>
 
-  </div>
-
-  <!-- ===== FILTERED FEED ===== -->
-  <div id="iv2-feed" class="iv2-feed" style="display:none;">
-
-    <div class="iv2-feed-header">
-      <div class="iv2-feed-top">
-        <h1 class="iv2-title">Intel from the Field</h1>
-        <button id="iv2-change" class="iv2-change">Change</button>
+      <div id="iv2-rate" class="iv2-rate" style="display:none;">
+        <span class="iv2-rate-prompt">Was this useful?</span>
+        <button class="iv2-rate-btn" data-rating="yes">Yes</button>
+        <button class="iv2-rate-btn" data-rating="no">Not quite</button>
       </div>
-      <div id="iv2-badge" class="iv2-badge"></div>
-      <p class="iv2-feed-count">Your perspective agent surfaced <span id="iv2-count">0</span> items to watch.</p>
-
-      <!-- Action bar -->
-      <div class="iv2-action-bar">
-        <button id="iv2-share" class="iv2-action-btn">Share this page</button>
-        <button id="iv2-rate-trigger" class="iv2-action-btn">Rate your agent</button>
-        <a href="https://cperry248.substack.com/subscribe" class="iv2-action-btn iv2-action-primary" target="_blank">Stay close</a>
+      <div id="iv2-rate-followup" class="iv2-rate-followup" style="display:none;">
+        <input type="text" id="iv2-rate-input" class="iv2-rate-input" placeholder="What did we miss?" maxlength="200">
       </div>
+      <div id="iv2-rate-thanks" class="iv2-rate-thanks" style="display:none;">Noted. Your agent gets smarter.</div>
+
+      <div id="iv2-top-items" class="iv2-feed-section">
+        <div class="iv2-section-label">Top matches</div>
+        <div id="iv2-top-list" class="iv2-feed-list"></div>
+      </div>
+
+      <div id="iv2-more-items" class="iv2-feed-section">
+        <div class="iv2-section-label">Also worth knowing</div>
+        <div id="iv2-more-list" class="iv2-feed-list"></div>
+        <button id="iv2-show-all" class="iv2-show-all" style="display:none;">Show all &rarr;</button>
+      </div>
+
+      <div class="iv2-feed-footer">
+        <a href="/" class="iv2-back">&larr; Back to Human Readiness</a>
+      </div>
+
     </div>
 
-    <!-- Rating inline (hidden until triggered) -->
-    <div id="iv2-rate" class="iv2-rate" style="display:none;">
-      <span class="iv2-rate-prompt">Was this useful?</span>
-      <button class="iv2-rate-btn" data-rating="yes">Yes</button>
-      <button class="iv2-rate-btn" data-rating="no">Not quite</button>
-    </div>
-    <div id="iv2-rate-followup" class="iv2-rate-followup" style="display:none;">
-      <input type="text" id="iv2-rate-input" class="iv2-rate-input" placeholder="What did we miss?" maxlength="200">
-    </div>
-    <div id="iv2-rate-thanks" class="iv2-rate-thanks" style="display:none;">Noted. Your agent gets smarter.</div>
-
-    <div id="iv2-top-items" class="iv2-feed-section">
-      <div class="iv2-section-label">Top matches</div>
-      <div id="iv2-top-list" class="iv2-feed-list"></div>
-    </div>
-
-    <div id="iv2-more-items" class="iv2-feed-section">
-      <div class="iv2-section-label">Also worth knowing</div>
-      <div id="iv2-more-list" class="iv2-feed-list"></div>
-      <button id="iv2-show-all" class="iv2-show-all" style="display:none;">Show all →</button>
-    </div>
-
-    <div class="iv2-feed-footer">
-      <a href="/" class="iv2-back">← Back to Human Readiness</a>
-    </div>
-
-  </div>
+  </section>
 
 </div>
 
 <script>
 (function() {
-  // Category-to-scoring defaults: maps reader categories to personalization tags
-  const categoryDefaults = {
-    // New reader categories
-    briefing:   { fluency: ['aware','practicing'], position: ['leader','practitioner'], domain: ['business'] },
-    analysis:   { fluency: ['practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
-    ideas:      { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
-    data:       { fluency: ['building','shaping'], position: ['leader','practitioner'], domain: ['business'] },
-    moves:      { fluency: ['aware','practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
-    regulation: { fluency: ['aware','practicing','building'], position: ['leader','educator','citizen'], domain: ['business','policy'] },
-    outlook:    { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
-    // Legacy categories (for items published under old names)
-    news:       { fluency: ['aware','practicing'], position: ['leader','practitioner'], domain: ['business'] },
-    signals:    { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','policy'] },
-    trends:     { fluency: ['aware','practicing','building'], position: ['leader','practitioner','citizen'], domain: ['business','culture'] },
-    research:   { fluency: ['building','shaping'], position: ['practitioner','leader'], domain: ['business'] },
-    policy:     { fluency: ['aware','practicing','building'], position: ['leader','educator','citizen'], domain: ['business','policy'] },
-    industry:   { fluency: ['aware','practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
-    workforce:  { fluency: ['practicing','building'], position: ['leader','practitioner'], domain: ['business'] },
-  };
-
-  // Display name mapping (normalize to title case for display)
-  const topicLabel = {
-    briefing: 'Briefing', analysis: 'Analysis', ideas: 'Ideas', data: 'Data',
-    moves: 'Moves', regulation: 'Regulation', outlook: 'Outlook',
-    news: 'Briefing', signals: 'Outlook', trends: 'Outlook',
-    research: 'Data', policy: 'Regulation', industry: 'Moves', workforce: 'Moves',
-  };
-
-  // Build items from Hugo data (intel.json), injected at build time
   const rawData = {{ site.Data.intel | jsonify | safeJS }};
+  const READER_BASE = 'https://cperry-reader.netlify.app';
+
+  // ===== STRONG SIGNALS: auto-populate from intel.json =====
+  const columnMap = {
+    tech:   ['tech', 'research'],
+    human:  ['work', 'society'],
+    hybrid: ['strategy', 'analysis']
+  };
+
+  const LINK_COUNT = 5;
+  const globalSeen = new Set();
+
+  function getColumnArticles(categories) {
+    const articles = [];
+    for (const cat of categories) {
+      const items = rawData[cat] || [];
+      for (const item of items) {
+        if (!item.url || globalSeen.has(item.url)) continue;
+        globalSeen.add(item.url);
+        articles.push(item);
+      }
+    }
+    articles.sort((a, b) => new Date(b.addedAt) - new Date(a.addedAt));
+    return articles;
+  }
+
+  function renderLinks(container, articles) {
+    articles.forEach(a => {
+      const link = document.createElement('a');
+      link.href = a.url;
+      link.target = '_blank';
+      link.textContent = a.title.replace(/\s+/g, ' ').trim();
+      container.appendChild(link);
+    });
+  }
+
+  for (const [col, cats] of Object.entries(columnMap)) {
+    const articles = getColumnArticles(cats);
+    renderLinks(document.getElementById('ss-' + col + '-links'), articles.slice(0, LINK_COUNT));
+  }
+
+  // ===== YOUR WIRE: profile-based filtering =====
+  const categoryDefaults = {
+    tech:     { fluency: ['aware','practicing','building'], position: ['leader','practitioner'], domain: ['business','technology'] },
+    research: { fluency: ['building','shaping'], position: ['leader','practitioner'], domain: ['business','technology'] },
+    work:     { fluency: ['aware','practicing','building'], position: ['leader','practitioner','educator'], domain: ['business','education'] },
+    society:  { fluency: ['aware','practicing','shaping'], position: ['leader','educator','citizen'], domain: ['business','education','healthcare'] },
+    strategy: { fluency: ['practicing','building'], position: ['leader','practitioner'], domain: ['business','technology'] },
+    analysis: { fluency: ['practicing','building','shaping'], position: ['leader','practitioner','citizen'], domain: ['business','technology'] },
+  };
+
+  const topicLabel = {
+    tech: 'Tech', research: 'Research', work: 'Work',
+    society: 'Society', strategy: 'Strategy', analysis: 'Analysis',
+  };
+
   const TWO_WEEKS = 14 * 24 * 60 * 60 * 1000;
   const now = Date.now();
 
   const items = [];
-  const seen = new Set();
+  const wireSeen = new Set();
   for (const [category, articles] of Object.entries(rawData)) {
     if (!Array.isArray(articles)) continue;
     for (const a of articles) {
-      // 14-day expiry
       const age = now - new Date(a.addedAt).getTime();
       if (age > TWO_WEEKS) continue;
-      // Dedupe by URL
-      if (seen.has(a.url)) continue;
-      seen.add(a.url);
-
+      if (!a.url || wireSeen.has(a.url)) continue;
+      wireSeen.add(a.url);
       const defaults = categoryDefaults[category] || categoryDefaults.briefing;
       const topic = topicLabel[category] || category;
       items.push({
-        title: a.title,
-        url: a.url,
-        source: a.source,
-        topic: topic,
-        fluency: defaults.fluency,
-        position: defaults.position,
-        domain: defaults.domain,
+        title: a.title, url: a.url, source: a.source, topic: topic,
+        fluency: defaults.fluency, position: defaults.position, domain: defaults.domain,
       });
     }
   }
 
-  // Topic colors for left borders
   const topicColors = {
-    'Briefing': '#6B6B6B', 'Analysis': '#1A064B', 'Ideas': '#7B5EA7',
-    'Data': '#4A7C59', 'Moves': '#E85D3B', 'Regulation': '#8B4049',
-    'Outlook': '#C45B28',
+    'Tech': '#6B6B6B', 'Research': '#6B6B6B',
+    'Work': '#1A064B', 'Society': '#1A064B',
+    'Strategy': '#C45A1C', 'Analysis': '#C45A1C',
   };
-
-  const READER_BASE = 'https://cperry-reader.netlify.app';
-  const validFluency = ['aware','practicing','building','shaping'];
-  const validPosition = ['leader','practitioner','educator','citizen'];
-  const validDomain = ['business','education','policy','culture'];
 
   const MAX_TOP = 8;
   const MAX_MORE = 5;
@@ -218,13 +324,10 @@
   const profile = {};
   let currentStep = 1;
 
-  // Check URL params first (shared lens), then localStorage
   const params = new URLSearchParams(window.location.search);
   const pf = params.get('f'), pp = params.get('p'), pd = params.get('d');
-  if (pf && pp && pd && validFluency.includes(pf) && validPosition.includes(pp) && validDomain.includes(pd)) {
-    profile.fluency = pf;
-    profile.position = pp;
-    profile.domain = pd;
+  if (pf && pp && pd) {
+    profile.fluency = pf; profile.position = pp; profile.domain = pd;
     localStorage.setItem('iv2-profile', JSON.stringify(profile));
     trackEvent('profile_shared', profile);
     showFeed();
@@ -236,29 +339,49 @@
       profile.position = parsed.position;
       profile.domain = parsed.domain;
       showFeed();
+    } else {
+      // Check for diagnostic profile auto-population
+      const dxPersonal = localStorage.getItem('dx-personal');
+      if (dxPersonal) {
+        try {
+          const dx = JSON.parse(dxPersonal);
+          if (dx.fluencyMapping) {
+            profile.fluency = dx.fluencyMapping;
+            // Show step 1 as pre-filled, skip to step 2
+            const fluencyCard = document.querySelector('.iv2-card[data-axis="fluency"][data-value="' + dx.fluencyMapping + '"]');
+            if (fluencyCard) fluencyCard.classList.add('iv2-card-selected');
+            // Auto-advance to step 2 (position)
+            document.getElementById('step-1').classList.remove('iv2-step-active');
+            currentStep = 2;
+            document.getElementById('step-2').classList.add('iv2-step-active');
+            // Add diagnostic badge
+            const profileEl = document.getElementById('iv2-profile');
+            if (profileEl) {
+              const badge = document.createElement('div');
+              badge.className = 'iv2-dx-badge';
+              badge.innerHTML = '<span class="iv2-dx-badge-text">Profile from your readiness assessment (' + dx.tier.toUpperCase() + ')</span>';
+              profileEl.insertBefore(badge, profileEl.firstChild);
+            }
+            trackEvent('dx_profile_ingested', { tier: dx.tier, fluency: dx.fluencyMapping });
+          }
+        } catch(e) {}
+      }
     }
   }
 
-  // Card click handlers
   document.querySelectorAll('.iv2-card').forEach(card => {
     card.addEventListener('click', function() {
       const axis = this.dataset.axis;
       const value = this.dataset.value;
       profile[axis] = value;
-
-      // Highlight selected
       this.closest('.iv2-cards').querySelectorAll('.iv2-card').forEach(c => c.classList.remove('iv2-card-selected'));
       this.classList.add('iv2-card-selected');
-
-      // Advance after brief delay
       setTimeout(() => {
-
         if (currentStep < 3) {
           document.getElementById('step-' + currentStep).classList.remove('iv2-step-active');
           currentStep++;
           document.getElementById('step-' + currentStep).classList.add('iv2-step-active');
         } else {
-          // Save and show feed
           localStorage.setItem('iv2-profile', JSON.stringify(profile));
           trackEvent('profile_set', profile);
           showFeed();
@@ -267,32 +390,25 @@
     });
   });
 
-  // Share this lens via email
   document.getElementById('iv2-share').addEventListener('click', function() {
     const lensUrl = window.location.origin + window.location.pathname +
       '?f=' + profile.fluency + '&p=' + profile.position + '&d=' + profile.domain;
     const today = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
     const subject = encodeURIComponent('AI Readiness Intel — Filtered to You');
-    const body = encodeURIComponent(
-      lensUrl + '\n\n' +
-      'Readiness curation from Chris Perry, Andus Labs (https://www.anduslabs.com)\n' +
-      today
-    );
+    const body = encodeURIComponent(lensUrl + '\n\nReadiness curation from Chris Perry, Andus Labs (https://www.anduslabs.com)\n' + today);
     window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
     trackEvent('share_lens', profile);
   });
 
-  // Rate trigger
   document.getElementById('iv2-rate-trigger').addEventListener('click', function() {
     const rateEl = document.getElementById('iv2-rate');
     rateEl.style.display = rateEl.style.display === 'none' ? 'flex' : 'none';
   });
 
-  // Rate buttons
   document.querySelectorAll('.iv2-rate-btn').forEach(btn => {
     btn.addEventListener('click', function() {
       const rating = this.dataset.rating;
-      trackEvent('rating', { ...profile, rating: rating });
+      trackEvent('rating', { ...profile, rating });
       if (rating === 'no') {
         document.getElementById('iv2-rate').style.display = 'none';
         document.getElementById('iv2-rate-followup').style.display = 'block';
@@ -305,7 +421,6 @@
     });
   });
 
-  // Follow-up input
   document.getElementById('iv2-rate-input').addEventListener('keydown', function(e) {
     if (e.key === 'Enter' && this.value.trim()) {
       trackEvent('feedback', { ...profile, text: this.value.trim() });
@@ -315,29 +430,21 @@
     }
   });
 
-  // Change profile
   document.getElementById('iv2-change').addEventListener('click', function() {
     localStorage.removeItem('iv2-profile');
-    delete profile.fluency;
-    delete profile.position;
-    delete profile.domain;
+    delete profile.fluency; delete profile.position; delete profile.domain;
     currentStep = 1;
-
     document.querySelectorAll('.iv2-step').forEach(s => s.classList.remove('iv2-step-active'));
     document.querySelectorAll('.iv2-card').forEach(c => c.classList.remove('iv2-card-selected'));
     document.getElementById('step-1').classList.add('iv2-step-active');
-
     document.getElementById('iv2-feed').style.display = 'none';
     document.getElementById('iv2-profile').style.display = 'block';
   });
 
   function scoreItem(item) {
     let score = 0;
-    // Fluency match (weighted 3x)
     if (item.fluency.includes(profile.fluency)) score += 3;
-    // Position match (weighted 2x)
     if (item.position.includes(profile.position)) score += 2;
-    // Domain match (weighted 1x)
     if (item.domain.includes(profile.domain)) score += 1;
     return score;
   }
@@ -345,44 +452,32 @@
   function showFeed() {
     document.getElementById('iv2-profile').style.display = 'none';
     document.getElementById('iv2-feed').style.display = 'block';
-
     const labels = {
       aware: 'Watching', practicing: 'Using', building: 'Building', shaping: 'Advising',
       leader: 'Leader', practitioner: 'Practitioner', educator: 'Educator', citizen: 'Citizen',
-      business: 'Business', education: 'Education', policy: 'Policy', culture: 'Culture'
+      business: 'Business', technology: 'Technology', education: 'Education', healthcare: 'Healthcare'
     };
     document.getElementById('iv2-badge').innerHTML =
       '<span class="iv2-badge-item">' + labels[profile.fluency] + '</span>' +
       '<span class="iv2-badge-item">' + labels[profile.position] + '</span>' +
       '<span class="iv2-badge-item">' + labels[profile.domain] + '</span>';
-
-    // Score and sort
     const scored = items.map(item => ({ ...item, score: scoreItem(item) }));
     scored.sort((a, b) => b.score - a.score);
-
     const top = scored.filter(i => i.score >= 4);
     const more = scored.filter(i => i.score >= 1 && i.score < 4);
-
     document.getElementById('iv2-count').textContent = top.length + more.length;
-
-    // Render top matches (capped at MAX_TOP)
     const topList = document.getElementById('iv2-top-list');
     topList.innerHTML = '';
     if (top.length === 0) {
       topList.innerHTML = '<p class="iv2-empty">No strong matches yet. As the intel library grows, your top matches will appear here.</p>';
     } else {
-      const topVisible = top.slice(0, MAX_TOP);
-      topVisible.forEach((item, i) => { topList.appendChild(renderItem(item, i === 0)); });
+      top.slice(0, MAX_TOP).forEach((item, i) => { topList.appendChild(renderItem(item, i === 0)); });
     }
-
-    // Render more (capped at MAX_MORE, with show-all)
     const moreList = document.getElementById('iv2-more-list');
     const showAllBtn = document.getElementById('iv2-show-all');
     moreList.innerHTML = '';
     if (more.length > 0) {
-      const moreVisible = more.slice(0, MAX_MORE);
-      moreVisible.forEach(item => { moreList.appendChild(renderItem(item, false)); });
-
+      more.slice(0, MAX_MORE).forEach(item => { moreList.appendChild(renderItem(item, false)); });
       if (more.length > MAX_MORE) {
         showAllBtn.style.display = 'block';
         showAllBtn.textContent = 'Show all ' + more.length + ' →';
@@ -401,69 +496,42 @@
   function renderItem(item, featured) {
     const div = document.createElement('div');
     div.className = featured ? 'iv2-item iv2-item-featured' : 'iv2-item';
-
     const color = topicColors[item.topic] || '#6B6B6B';
     div.style.borderLeftColor = color;
-
-    // Dots
     const filled = '<span class="iv2-dot-filled">●</span>';
     const empty = '<span class="iv2-dot-empty">○</span>';
     const dots = filled.repeat(item.score) + empty.repeat(6 - item.score);
-
     div.innerHTML =
       '<div class="iv2-item-row">' +
-        '<a href="' + item.url + '" target="_blank" class="iv2-item-link" data-url="' + item.url + '" data-title="' + item.title.replace(/"/g, '&quot;') + '" data-topic="' + item.topic + '" data-score="' + item.score + '">' +
+        '<a href="' + item.url + '" target="_blank" class="iv2-item-link">' +
           '<span class="iv2-item-dots">' + dots + '</span>' +
           '<span class="iv2-item-title">' + item.title + '</span>' +
         '</a>' +
-        '<button class="iv2-item-share" title="Share this article">Share →</button>' +
+        '<button class="iv2-item-share" title="Share this article">Share &rarr;</button>' +
       '</div>' +
       '<div class="iv2-item-meta">' +
         '<span class="iv2-item-source">' + item.source + '</span>' +
-        '<span class="iv2-item-topic" style="color:' + color + '"> · ' + item.topic + '</span>' +
+        '<span class="iv2-item-topic" style="color:' + color + '"> &middot; ' + item.topic + '</span>' +
       '</div>';
-
-    // Track click
     div.querySelector('.iv2-item-link').addEventListener('click', function() {
       trackEvent('click', { ...profile, url: item.url, title: item.title, topic: item.topic, score: item.score });
     });
-
-    // Per-item share via email
     div.querySelector('.iv2-item-share').addEventListener('click', function(e) {
       e.stopPropagation();
       const today = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
       const subject = encodeURIComponent(item.title + ' — ' + item.source);
-      const body = encodeURIComponent(
-        item.title + '\n' +
-        item.source + '\n\n' +
-        item.url + '\n\n' +
-        '—\n' +
-        'Chris Perry · Andus Labs\n' +
-        'humanreadiness.org\n' +
-        today
-      );
+      const body = encodeURIComponent(item.title + '\n' + item.source + '\n\n' + item.url + '\n\n—\nChris Perry · Andus Labs\nhumanreadiness.org\n' + today);
       window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
       trackEvent('share_item', { ...profile, url: item.url, title: item.title, topic: item.topic, score: item.score });
     });
-
     return div;
   }
 
-  // Send events to reader app
   function trackEvent(type, data) {
     const payload = { event: type, timestamp: new Date().toISOString(), ...data };
-    // Fire-and-forget to reader API
-    try {
-      fetch(READER_BASE + '/api/intel-event', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-    } catch(e) {}
-    // Also log locally for development
+    try { fetch(READER_BASE + '/api/intel-event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }); } catch(e) {}
     console.log('[intel]', type, data);
   }
-
 })();
 </script>
 

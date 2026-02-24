@@ -1,7 +1,39 @@
 {
-  "title": "What Counts As A Mind?",
-  "source": "Noema Magazine",
-  "url": "https://www.noemamag.com/what-counts-as-a-mind/",
-  "category": "Thinking",
-  "annotation": "Before we decide what AI can do, we need to settle what a mind actually is. Nobody has."
+  "issue": "No. 2",
+  "weekOf": "February 23, 2026",
+  "image": "",
+  "imageCaption": "",
+  "imageCredit": "",
+  "greeting": "<strong>Good morning. Chris here.</strong> Anthropic published research this week that should change how every leader in your organization thinks about AI adoption. We lead with that, then the news.",
+  "lead": [
+    "Anthropic's new <a href=\"https://www.anthropic.com/research/AI-fluency-index\">AI Fluency Index</a> analyzed 9,830 conversations with Claude, tracking 11 behaviors that constitute AI fluency. The central finding is a paradox. People who treat the model as a thought partner, not a vending machine, get dramatically better at critical thinking. 5.6 times more likely to question the AI's reasoning, 4 times more likely to catch missing context. But when the same tool produces a polished artifact, critical discernment collapses. Users become 5.2 points less likely to spot gaps, 3.7 points less likely to check facts. The work looks finished, so the human stops thinking.",
+    "As the machine's ability to generate flawless output increases, human critical evaluation becomes our most vital and most threatened skill. Anthropic just quantified the gap between using AI and being ready for it."
+  ],
+  "blocks": [
+    {
+      "headline": "The robots need handlers, and the companies aren't saying so.",
+      "text": "<a href=\"https://www.technologyreview.com/2026/02/23/1133508/the-human-work-behind-humanoid-robots-is-being-hidden/\">MIT Technology Review investigated</a> humanoid robot companies and found systematic concealment of the human operators running the machines. The demos look autonomous. They require constant human intervention. This is the artifact paradox made physical: the more impressive the output looks, the less anyone questions what's actually producing it."
+    },
+    {
+      "headline": "Writing code is cheap now. That's the problem.",
+      "text": "Developer Simon Willison <a href=\"https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/#atom-everything\">published a guide</a> arguing that code generation has become nearly free. Within days, Forrester analyst Sandy Carielli warned that Claude's expanding capability is <a href=\"https://www.forrester.com/blogs/claude-code-security-causes-a-saas-pocalypse-in-cybersecurity/\">triggering a \"SaaS-pocalypse\" in cybersecurity</a>. More code generated faster means more attack surface generated faster. Every CTO celebrating lower development costs should be asking what their security team thinks about the volume."
+    },
+    {
+      "headline": "OpenAI brought in the consultants.",
+      "text": "OpenAI <a href=\"https://techcrunch.com/2026/02/23/openai-calls-in-the-consultants-for-its-enterprise-push/\">hired McKinsey to help land its enterprise push</a>. The most valuable startup on earth built a model that can write strategy decks, then hired a firm that writes strategy decks to help sell it. Meanwhile, Newark public schools <a href=\"https://www.nytimes.com/2026/02/23/technology/ai-literacy-newark-school-chatbots.html\">started teaching AI literacy to students</a>. A public school system in New Jersey is moving faster on readiness than most Fortune 500 companies."
+    },
+    {
+      "headline": "The backlash isn't what you think it is.",
+      "text": "The New York Times reported that <a href=\"https://www.nytimes.com/2026/02/21/technology/ai-boom-backlash.html\">Americans aren't excited about AI the way they were about the dot-com boom</a>. But the more interesting data came from MetLife's workforce study, via <a href=\"https://www.hrdive.com/news/job-hugging-isnt-great-for-work-outcomes-metlife-says/812818/\">HR Dive</a>: employees who cling to their existing roles rather than adapting are producing measurably worse outcomes than those who don't. The resistance isn't protecting anyone. It's accelerating the displacement it's trying to prevent."
+    },
+    {
+      "headline": "The signal to watch.",
+      "text": "<a href=\"https://www.nytimes.com/2026/02/23/technology/ai-pac-ad-blitz.html\">Anthropic is funding a Super PAC for AI regulation.</a> The company that just published research showing people can't evaluate its own tool's output is now spending money to regulate it. When the builder funds the guardrails, the timeline is shorter than the market is pricing in."
+    }
+  ],
+  "techTake": "Cheap code is producing more attack surface. Robot demos are hiding human operators. The tools work. The disclosure doesn't.",
+  "humanTake": "Anthropic's fluency research shows the readiness gap is quantifiable. People stop checking polished outputs. Schools are moving faster than enterprises. The backlash is about agency, not fear.",
+  "hybridTake": "OpenAI hired McKinsey. Job huggers are underperforming. The organizations resisting adaptation are producing the outcomes they're afraid of.",
+  "prompt": "The human work behind humanoid robots is being hidden.",
+  "promptAttr": "MIT Technology Review, February 23, 2026"
 }
