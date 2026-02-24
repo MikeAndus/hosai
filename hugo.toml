@@ -1,4 +1,4 @@
-baseURL = 'https://humanreadiness.org/'
+baseURL = '/'
 languageCode = 'en-us'
 title = 'Human Readiness'
 theme = 'PaperMod'
