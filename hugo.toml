@@ -1,4 +1,4 @@
-baseURL = '/'
+baseURL = 'https://staging--ornate-starship-cd7d00.netlify.app/'
 languageCode = 'en-us'
 title = 'Human Readiness'
 theme = 'PaperMod'
