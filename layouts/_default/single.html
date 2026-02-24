@@ -1,7 +1,6 @@
 {{- define "main" }}
 
 <div class="essay-layout">
-  {{- if ne (.Param "ShowToc") false }}
   <aside class="essay-toc">
     <div class="toc-label">CONTENTS</div>
     <nav class="toc-nav">
@@ -14,7 +13,6 @@
       </ol>
     </nav>
   </aside>
-  {{- end }}
 
   <article class="post-single">
     <header class="post-header">

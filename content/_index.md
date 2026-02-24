@@ -1,6 +1,6 @@
 ---
 title: "Human Readiness"
-description: "How AI changes people. Essays, intelligence and field notes."
+description: "Field notes from the edge of AI. Where work, culture, and human judgment collide."
 date: 2026-02-06
 draft: false
 ShowReadingTime: false

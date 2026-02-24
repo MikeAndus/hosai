@@ -75,12 +75,8 @@ Wagner continues to move. Will you?
 
 <div class="essay-break">·  ·  ·</div>
 
-<div class="essay-cta-block">
-<p class="essay-cta-series">Part 1 of "Three Essays on AI and People" · <a href="/essays/">Read all three →</a></p>
-<p class="essay-cta-next">Next: <a href="/human-element/">Authorship Watch</a> — What AI does to the person holding the pen.</p>
-<hr style="border: none; height: 1px; background: #E5E5E5; margin: 1.5rem 0;">
-<p class="essay-cta-diagnostic">Where does your organization stand? <a href="/diagnostic/">Take the Human Readiness Assessment →</a></p>
-<p class="essay-cta-subscribe"><a href="https://cperry248.substack.com/subscribe" target="_blank">Subscribe</a> for weekly intelligence on AI and human readiness.</p>
-<p class="essay-cta-share"><a href="mailto:?subject=Worth%20reading%3A%20Our%20Third%20Option&body=Our%20Third%20Option%20%E2%80%94%20The%20frame%20that%20both%20doom%20and%20utopia%20miss.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Frenaissance%2F%0A%0ABy%20Chris%20Perry%20%C2%B7%20Andus%20Labs%20">Share this essay →</a></p>
-</div>
-<p class="essay-cta-credential">Chris Perry · Andus Labs · 339 sources · 300+ diagnostics · 30 years in the field</p>
+<p class="essay-meta" style="margin-top: 2rem;">Next in the series: <a href="/human-element/">Authorship Watch</a> — What AI does to the person holding the pen. And what it takes to keep steering.</p>
+
+<p class="essay-meta" style="margin-top: 1rem;"><em>If this story connected with you, consider sharing it with others.</em></p>
+
+<p class="essay-meta" style="margin-top: 0.5rem;"><a href="mailto:?subject=Worth%20reading%3A%20Our%20Third%20Option&body=Our%20Third%20Option%20%E2%80%94%20The%20frame%20that%20both%20doom%20and%20utopia%20miss.%0A%0Ahttps%3A%2F%2Fhumanreadiness.org%2Frenaissance%2F%0A%0ABy%20Chris%20Perry">Share this story →</a></p>
