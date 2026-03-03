@@ -150,6 +150,92 @@
       "url": "https://www.technologyreview.com/2026/03/02/1133811/the-download-protesting-ai-and-whats-floating-in-space/",
       "source": "MIT Tech Review",
       "addedAt": "2026-03-02T13:51:16.663Z"
+    },
+    {
+      "title": "GPT‑5.3 Instant",
+      "url": "https://openai.com/index/gpt-5-3-instant/",
+      "source": "Hacker News",
+      "addedAt": "2026-03-03T20:45:44.510Z"
+    },
+    {
+      "title": "How AI fakes are turning satellite images into war misinformation",
+      "url": "https://www.ft.com/content/0badb6c5-bce2-4948-9d3b-164bdb55ecf4",
+      "source": "FT Tech",
+      "addedAt": "2026-03-03T20:46:16.877Z"
+    }
+  ],
+  "tech-org-fit": [
+    {
+      "title": "Anthropic adding voice mode to Claude Code in gradual rollout",
+      "url": "https://9to5mac.com/2026/03/03/anthropic-adding-voice-mode-to-claude-code-in-gradual-rollout/",
+      "source": "9to5Mac",
+      "addedAt": "2026-03-03T20:41:17.584Z"
+    },
+    {
+      "title": "OpenAI releases GPT-5.3 Instant for smoother everyday conversations and better search",
+      "url": "https://the-decoder.com/openai-releases-gpt-5-3-instant-for-smoother-everyday-conversations-and-better-search/",
+      "source": "The Decoder",
+      "addedAt": "2026-03-03T20:44:09.485Z"
+    },
+    {
+      "title": "7 Essential OpenClaw Skills You Need Right Now",
+      "url": "https://www.kdnuggets.com/7-essential-openclaw-skills-you-need-right-now",
+      "source": "KDnuggets",
+      "addedAt": "2026-03-03T20:47:30.739Z"
+    }
+  ],
+  "leadership-decision": [
+    {
+      "title": "AI could prevent construction delays before they happen",
+      "url": "https://techxplore.com/news/2026-03-ai-delays.html",
+      "source": "TechXplore AI",
+      "addedAt": "2026-03-03T20:42:59.869Z"
+    },
+    {
+      "title": "How AI fakes are turning satellite images into war misinformation",
+      "url": "https://www.ft.com/content/0badb6c5-bce2-4948-9d3b-164bdb55ecf4",
+      "source": "FT Tech",
+      "addedAt": "2026-03-03T20:46:16.877Z"
+    }
+  ],
+  "behavior-trust": [
+    {
+      "title": "I Built a Spy Satellite Simulator in a Browser. Here's What I Learned",
+      "url": "https://www.spatialintelligence.ai/p/i-built-a-spy-satellite-simulator",
+      "source": "Hacker News",
+      "addedAt": "2026-03-03T20:44:37.678Z"
+    },
+    {
+      "title": "GPT‑5.3 Instant",
+      "url": "https://openai.com/index/gpt-5-3-instant/",
+      "source": "Hacker News",
+      "addedAt": "2026-03-03T20:45:44.510Z"
+    },
+    {
+      "title": "How AI fakes are turning satellite images into war misinformation",
+      "url": "https://www.ft.com/content/0badb6c5-bce2-4948-9d3b-164bdb55ecf4",
+      "source": "FT Tech",
+      "addedAt": "2026-03-03T20:46:16.877Z"
+    },
+    {
+      "title": "Harvard Professor Says AI Users Are Losing Cognitive Abilities",
+      "url": "https://futurism.com/artificial-intelligence/harvard-avi-loeb-ai",
+      "source": "Futurism",
+      "addedAt": "2026-03-03T20:46:40.766Z"
+    }
+  ],
+  "capability-gap": [
+    {
+      "title": "Vibe Coding Was Just the Beginning",
+      "url": "https://aibusiness.com/generative-ai/vibe-coding-was-just-the-beginning",
+      "source": "AI Business",
+      "addedAt": "2026-03-03T20:45:07.384Z"
+    },
+    {
+      "title": "Leaders say AI skills now are as fundamental as the ability to write",
+      "url": "https://www.hrdive.com/news/ai-skills-as-fundamental-as-the-ability-to-write/813516/",
+      "source": "HR Dive",
+      "addedAt": "2026-03-03T20:47:04.044Z"
     }
   ]
 }
