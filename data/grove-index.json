@@ -1,0 +1,236 @@
+{
+  "grove_index": {
+    "version": "1.0",
+    "generated_from": "grove-data.json (285 entries, 204 Grove 2 patterns)",
+    "methodology": "Network centrality + co-occurrence density",
+    "dimension_weights": {
+      "Permission": 0.05882352941176471,
+      "Infrastructure": 0.10196078431372549,
+      "Culture": 0.4117647058823529,
+      "External": 0.42745098039215684
+    },
+    "dimension_coupling": {
+      "Permission|Infrastructure": 0.021153846153846155,
+      "Permission|Culture": 0.01929824561403509,
+      "Permission|External": 0.021025641025641025,
+      "Infrastructure|Culture": 0.02564102564102564,
+      "Infrastructure|External": 0.026627218934911243,
+      "Culture|External": 0.031309041835357626
+    },
+    "leading_indicators": [
+      {
+        "pattern": "Agentic Foundations",
+        "pillar": "P5. Technology-Organization Fit",
+        "composite_centrality": 0.9418
+      },
+      {
+        "pattern": "Cognitive Athlete",
+        "pillar": "P1. Capability Gap",
+        "composite_centrality": 0.9085
+      },
+      {
+        "pattern": "Institutional Breakpoint",
+        "pillar": "P3. Institutional Coherence",
+        "composite_centrality": 0.8912
+      },
+      {
+        "pattern": "Genius Supply Shock",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.8841
+      },
+      {
+        "pattern": "Blueprint for Common Good",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.8554
+      },
+      {
+        "pattern": "Judgement Moats",
+        "pillar": "P4. Leadership & Decision",
+        "composite_centrality": 0.7719
+      },
+      {
+        "pattern": "Epistemic Compression",
+        "pillar": "P2. Behavior & Trust",
+        "composite_centrality": 0.7381
+      },
+      {
+        "pattern": "San Francisco Consensus",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.7246
+      },
+      {
+        "pattern": "Wellbeing Recession",
+        "pillar": "P2. Behavior & Trust",
+        "composite_centrality": 0.7193
+      },
+      {
+        "pattern": "Step Change Autonomy",
+        "pillar": "P5. Technology-Organization Fit",
+        "composite_centrality": 0.7152
+      },
+      {
+        "pattern": "Intelligence Divide",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.6802
+      },
+      {
+        "pattern": "Credential Snap",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.6709
+      },
+      {
+        "pattern": "Exponential Blindness",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.587
+      },
+      {
+        "pattern": "Vertical Acceleration",
+        "pillar": "P6. External Forces",
+        "composite_centrality": 0.5802
+      },
+      {
+        "pattern": "Translation Collapse",
+        "pillar": "P3. Institutional Coherence",
+        "composite_centrality": 0.5686
+      }
+    ],
+    "p6_bridge_patterns": [
+      {
+        "pattern": "Exponential Blindness",
+        "internal_reach": 5,
+        "target_pillars": [
+          "P3. Institutional Coherence",
+          "P4. Leadership & Decision",
+          "P2. Behavior & Trust",
+          "P1. Capability Gap",
+          "P5. Technology-Organization Fit"
+        ]
+      },
+      {
+        "pattern": "Credential Snap",
+        "internal_reach": 5,
+        "target_pillars": [
+          "P3. Institutional Coherence",
+          "P1. Capability Gap",
+          "P5. Technology-Organization Fit",
+          "P2. Behavior & Trust",
+          "P4. Leadership & Decision"
+        ]
+      },
+      {
+        "pattern": "Manufactured Futures",
+        "internal_reach": 5,
+        "target_pillars": [
+          "P1. Capability Gap",
+          "P3. Institutional Coherence",
+          "P4. Leadership & Decision",
+          "P5. Technology-Organization Fit",
+          "P2. Behavior & Trust"
+        ]
+      },
+      {
+        "pattern": "Blueprint for Common Good",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P2. Behavior & Trust",
+          "P5. Technology-Organization Fit",
+          "P4. Leadership & Decision",
+          "P1. Capability Gap"
+        ]
+      },
+      {
+        "pattern": "Post Factory School",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P1. Capability Gap",
+          "P5. Technology-Organization Fit",
+          "P4. Leadership & Decision",
+          "P2. Behavior & Trust"
+        ]
+      },
+      {
+        "pattern": "San Francisco Consensus",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P5. Technology-Organization Fit",
+          "P3. Institutional Coherence",
+          "P1. Capability Gap",
+          "P4. Leadership & Decision"
+        ]
+      },
+      {
+        "pattern": "Intelligence Divide",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P4. Leadership & Decision",
+          "P1. Capability Gap",
+          "P2. Behavior & Trust",
+          "P5. Technology-Organization Fit"
+        ]
+      },
+      {
+        "pattern": "Infrastructure Shock",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P1. Capability Gap",
+          "P5. Technology-Organization Fit",
+          "P3. Institutional Coherence",
+          "P2. Behavior & Trust"
+        ]
+      },
+      {
+        "pattern": "Clock Speed Imperative",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P1. Capability Gap",
+          "P4. Leadership & Decision",
+          "P3. Institutional Coherence",
+          "P5. Technology-Organization Fit"
+        ]
+      },
+      {
+        "pattern": "Generative Wildfires",
+        "internal_reach": 4,
+        "target_pillars": [
+          "P3. Institutional Coherence",
+          "P5. Technology-Organization Fit",
+          "P1. Capability Gap",
+          "P4. Leadership & Decision"
+        ]
+      }
+    ],
+    "co_occurrence_matrix": {
+      "Permission|Infrastructure": 33,
+      "Permission|Culture": 33,
+      "Permission|External": 41,
+      "Infrastructure|Permission": 33,
+      "Infrastructure|Culture": 76,
+      "Infrastructure|External": 90,
+      "Culture|Permission": 33,
+      "Culture|Infrastructure": 76,
+      "Culture|External": 116,
+      "External|Permission": 41,
+      "External|Infrastructure": 90,
+      "External|Culture": 116
+    },
+    "diagnostic_weights": {
+      "internal_coupling_weights": {
+        "Permission": 0.3060234813680449,
+        "Infrastructure": 0.354007146503318,
+        "Culture": 0.33996937212863704
+      },
+      "co_degradation_multipliers": {
+        "Permission+Infrastructure": 1.5,
+        "Permission+Culture": 1.5,
+        "Infrastructure+Culture": 2.0,
+        "all_three": 3.0
+      },
+      "external_pressure_distribution": {
+        "Culture": 0.46963562753036436,
+        "Infrastructure": 0.3643724696356275,
+        "Permission": 0.1659919028340081
+      },
+      "note": "Internal weights exclude P6 External Forces. External pressure flows through dimensions asymmetrically. Culture receives 47% of external force."
+    }
+  }
+}

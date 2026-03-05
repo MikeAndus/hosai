@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" fill="none">
+  <g stroke="#fff" stroke-width="1.5" opacity=".15">
+    <!-- Left col top: small rect flush top-left -->
+    <rect x="-30" y="14" width="270" height="110" rx="20"/>
+    <!-- Left col middle -->
+    <rect x="-30" y="136" width="270" height="224" rx="20"/>
+    <!-- Left col bottom -->
+    <rect x="-30" y="372" width="270" height="140" rx="20"/>
+    <!-- Center-left tall rect -->
+    <rect x="254" y="14" width="330" height="476" rx="20"/>
+    <!-- Center-right wide rect -->
+    <rect x="596" y="14" width="490" height="476" rx="20"/>
+    <!-- Right of CTA: small rect -->
+    <rect x="1098" y="14" width="220" height="246" rx="20"/>
+    <!-- Upper right: quarter circle from top-right corner -->
+    <circle cx="1600" cy="0" r="260" />
+    <!-- Lower right rects -->
+    <rect x="1098" y="272" width="220" height="218" rx="20"/>
+    <rect x="1330" y="272" width="300" height="218" rx="20"/>
+    <!-- Right tall rect, clips right edge -->
+    <rect x="1330" y="14" width="300" height="246" rx="20"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" fill="none">
+  <g stroke="#fff" stroke-width="1.5" opacity=".15">
+    <!-- Row 2 -->
+    <rect x="16" y="90" width="460" height="320" rx="20"/>
+    <rect x="490" y="90" width="640" height="140" rx="20"/>
+    <rect x="1144" y="90" width="160" height="320" rx="20"/>
+    <rect x="1318" y="90" width="282" height="140" rx="20"/>
+
+    <!-- Row 3 -->
+    <rect x="490" y="244" width="300" height="166" rx="20"/>
+    <rect x="804" y="244" width="326" height="166" rx="20"/>
+    <rect x="1318" y="244" width="282" height="166" rx="20"/>
+
+    <!-- Row 4 -->
+    <rect x="16" y="424" width="220" height="220" rx="20"/>
+    <ellipse cx="348" cy="534" rx="110" ry="110"/>
+    <rect x="490" y="424" width="460" height="220" rx="20"/>
+    <rect x="964" y="424" width="180" height="220" rx="20"/>
+    <rect x="1158" y="424" width="146" height="220" rx="20"/>
+    <rect x="1318" y="424" width="282" height="220" rx="20"/>
+
+    <!-- Row 5 -->
+    <rect x="16" y="658" width="220" height="140" rx="20"/>
+    <rect x="250" y="658" width="226" height="140" rx="20"/>
+    <rect x="490" y="658" width="300" height="230" rx="20"/>
+    <rect x="804" y="658" width="340" height="230" rx="20"/>
+    <rect x="1158" y="658" width="200" height="230" rx="20"/>
+    <rect x="1372" y="658" width="228" height="230" rx="20"/>
+  </g>
+</svg>

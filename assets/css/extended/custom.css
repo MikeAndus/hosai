@@ -12,18 +12,40 @@ body {
 /* ===== SHARED HEADER — all pages ===== */
 .site-header {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.25rem 2.5rem;
-  background: #FFFFFF;
+  align-items: stretch;
+  gap: 10px;
+  padding: 14px;
+  background: #0C1D98;
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
 }
 
-.site-wordmark {
-  height: 28px;
-  width: auto;
+.nav-cell {
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-cell:first-child {
+  flex: 1;
+}
+
+.nav-cell:last-child {
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.site-masthead {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #FAF5EA !important;
+  text-decoration: none !important;
 }
 
 .site-nav ul {
@@ -35,18 +57,32 @@ body {
 }
 
 .site-nav ul li a {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.15em;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #1A064B;
-  text-decoration: none;
-  transition: color 0.15s;
+  color: #FAF5EA !important;
+  text-decoration: none !important;
+  transition: opacity 0.15s;
 }
 
 .site-nav ul li a:hover {
-  color: #C45A1C;
+  opacity: 0.7;
+}
+
+.site-subscribe {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #FAF5EA !important;
+  text-decoration: none !important;
+}
+
+.site-subscribe:hover {
+  opacity: 0.7;
 }
 
 /* Hide old PaperMod header/nav if still rendered */
@@ -54,26 +90,21 @@ body {
   display: none !important;
 }
 
-/* Homepage: header overlays the poster */
-body:has(.flow-home) .site-header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
-  background: transparent;
-}
-
 /* Tablet */
 @media (max-width: 1100px) {
   .site-header {
-    padding: 1rem 1.5rem;
+    padding: 10px;
+    gap: 8px;
+  }
+  .nav-cell {
+    padding: 8px 14px;
+    border-radius: 14px;
   }
   .site-nav ul {
     gap: 1.25rem;
   }
   .site-nav ul li a {
-    font-size: 9px;
+    font-size: 10px;
   }
 }
 
@@ -81,17 +112,27 @@ body:has(.flow-home) .site-header {
 @media (max-width: 640px) {
   .site-header {
     flex-wrap: wrap;
-    padding: 1rem;
-    gap: 0.75rem;
+    padding: 8px;
+    gap: 6px;
   }
-  .site-wordmark {
-    height: 22px;
+  .nav-cell {
+    padding: 6px 10px;
+    border-radius: 10px;
+  }
+  .nav-cell:first-child {
+    flex: 1 1 100%;
+  }
+  .site-masthead {
+    font-size: 11px;
   }
   .site-nav ul {
-    gap: 1rem;
+    gap: 0.6rem;
   }
   .site-nav ul li a {
-    font-size: 8px;
+    font-size: 9px;
+  }
+  .site-subscribe {
+    font-size: 9px;
   }
 }
 

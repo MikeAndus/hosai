@@ -1,0 +1,320 @@
+{{- define "main" }}
+
+<div class="wl-page">
+
+  <!-- ===== HERO ===== -->
+  <div class="wl-hero">
+    <div class="wl-hero-text">
+      <span class="wl-label">INTELLIGENCE</span>
+      <h1 class="wl-headline">The Warning List</h1>
+      <p class="wl-tagline">350 diagnostic readiness patterns ranked and scanned against tens of thousands of signals from research labs, think tanks, builders, journalists, and domain experts.</p>
+      <p class="wl-tagline">Scored across seven dimensions&mdash;type, proximity, progression, scale probability, gravity, velocity, and convergence&mdash;by five independent agents: a risk strategist, a field practitioner, a technologist, a cultural analyst, and an organizational theorist.</p>
+      <p class="wl-tagline">Scored 0 to 100.</p>
+      <p class="wl-tagline"><strong>Above 65 means act now. Below 55 means watch.</strong></p>
+      <div class="wl-meta">
+        <span>Andus Labs</span>
+        <span class="wl-dot"></span>
+        <span>February 2026</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===== TREEMAP ===== -->
+  <div class="wl-map-wrap">
+    <div class="wl-map-legend">
+      <span class="wl-legend-item"><span class="wl-legend-swatch wl-swatch-critical"></span>Critical</span>
+      <span class="wl-legend-item"><span class="wl-legend-swatch wl-swatch-active"></span>Active</span>
+      <span class="wl-legend-item"><span class="wl-legend-swatch wl-swatch-emerging"></span>Emerging</span>
+      <span class="wl-legend-item"><span class="wl-legend-swatch wl-swatch-watch"></span>Contested</span>
+      <span class="wl-legend-hint">Click any tile for the full intelligence.</span>
+    </div>
+    <div class="wl-map" id="warning-map"></div>
+  </div>
+
+  <!-- ===== DETAIL OVERLAY ===== -->
+  <div class="wl-overlay" id="wl-overlay">
+    <div class="wl-overlay-inner" id="wl-overlay-inner">
+      <button class="wl-overlay-close" id="wl-overlay-close">&times;</button>
+      <div id="wl-overlay-content"></div>
+    </div>
+  </div>
+
+  <!-- ===== PILLAR FINDING ===== -->
+  <div class="wl-finding">
+    <div class="wl-contain">
+      <p class="wl-finding-text">15 of 25 patterns on this list map to a single pillar: <strong>Coherence Crash.</strong> Enterprise AI is not failing at technology. It is failing at institutional coherence.</p>
+      <p class="wl-finding-sub">The organizations hitting walls are not under-tooled. They are under-coordinated.</p>
+    </div>
+  </div>
+
+  <!-- ===== METHODOLOGY ===== -->
+  <div class="wl-method" id="methodology">
+    <div class="wl-contain">
+      <span class="wl-label">METHODOLOGY</span>
+      <h2 class="wl-section-head">How This Ranking Was Built</h2>
+      <div class="wl-prose">
+        <p>Each pattern is scored across seven proprietary dimensions that measure type, proximity, progression, likelihood, impact, speed, and systemic reach. Five independent analytical lenses scored all 26 patterns without seeing each other&rsquo;s work. The ranking reflects the median position across all five. Where they split, the disagreement is the intelligence.</p>
+        <p>17 entries describing internal methodology were excluded before scoring. This ranking is built from the same intelligence architecture that produces the <a href="/research/borrowed-time/">Borrowed Time</a> assessment and the <a href="/diagnostic/">Human Readiness Diagnostic</a>. Updated quarterly as new patterns emerge and existing patterns are rescored.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CTA ===== -->
+  <div class="wl-cta">
+    <div class="wl-contain">
+      <span class="wl-cta-label">FROM ANDUS LABS</span>
+      <p class="wl-cta-headline">Find out which of these 25 patterns are active in your organization.</p>
+      <div class="wl-cta-links">
+        <a href="/diagnostic/" class="wl-cta-btn">Take the Diagnostic &rarr;</a>
+        <a href="/research/borrowed-time/" class="wl-cta-btn-outline">Read Borrowed Time &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function() {
+  var DATA = [
+    {rank:1, name:"Readiness Gap", tier:"critical", pillar:"Coherence Crash", sublane:"Judgment Architecture", composite:53.5, ts:{type:3,proximity:5,progression:4,scale:6,gravity:5,velocity:4,convergence:4}, concept:"Recognition is passive. Readiness is active. Most firms are recognizing AI, not preparing for it.", scenario:"Q4 2026. A firm has adopted AI licenses across all employees. Internal dashboards show a 400% increase in document production. Win rate on new proposals has plummeted. Clients complain the advice feels \u201chollow\u201d and \u201cgeneric.\u201d The organization optimized for velocity while judgment atrophied.", evidence:"57% of people are hiding AI use. Productivity data is fiction without amnesty. The \u201cworkslop\u201d epidemic is the direct result of machine speed applied to human tasks without upgrading discernment.", consequence:"When the cost of production drops to zero, value is no longer in the existence of the work. It is in the intent and judgment behind it."},
+    {rank:2, name:"Capital-Capability Conflict", tier:"critical", pillar:"Coherence Crash", sublane:"Strategy-Execution Misalignment", composite:52.0, ts:{type:4,proximity:5,progression:4,scale:6,gravity:5,velocity:4,convergence:3}, concept:"The roadmap is a hallucination without capital. You cannot run a 2026 engine on a 1990s chassis.", scenario:"A senior communications leader at a Fortune 500 delivers a Three-Year AI Roadmap to the CEO. On paper it looks transformative. In reality it is a stranded asset. The plan demands AI outputs without investing in the infrastructure to generate them. Data architecture, agentic stacks, talent reskilling. None funded.", evidence:"Competitors who invested drove the cost of translation to near zero. The client still pays the translation tax: $15M in annual margin loss due to inefficiency they chose not to fix.", consequence:"Renting capability is a liquidation strategy. Owning capability is a growth strategy."},
+    {rank:3, name:"Technical-Business Chasm", tier:"critical", pillar:"Coherence Crash", sublane:"Implementation-Reality Divergence", composite:50.0, ts:{type:2,proximity:5,progression:4,scale:6,gravity:5,velocity:4,convergence:3}, concept:"Infrastructure is not implementation. If the plumbing is perfect but the soul of the work is missing, you have built a high-tech dead end.", scenario:"The board demands to know where the 2025 AI investment went. The CTO points to a pristine enterprise deployment. Analytics points to a massive data lake. Front-line business leaders hit a wall. The tools are over-governed, generic, disconnected from actual work.", evidence:"2024-2025 enterprise Copilot rollouts were throttled so severely for security that they lost frontier model capability. Business units reverted to personal devices and shadow IT.", consequence:"A 10-person boutique using verified agentic stacks now out-executes a 400-person enterprise ops team on the same tasks."},
+    {rank:4, name:"Tempo Shock", tier:"critical", pillar:"Coherence Crash", sublane:"Institutional-Clock Desync", composite:48.5, ts:{type:2,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:4}, concept:"Advantage used to be scale. Now it is speed. Disruption is a mismatch of clocks.", scenario:"Q3 2026. A finance team uses an autonomous agent to produce a board-ready audit in 30 minutes. The same work previously took 120 man-hours. Legal and compliance review still takes 14 business days.", evidence:"Employee engagement is at a decade-low 31%. The bottleneck is not technical. It is the structural drag of a 20th-century approval hierarchy governing 21st-century machine velocity.", consequence:"Fix the clock, or the machine will sprint without you."},
+    {rank:5, name:"Day Job Overload", tier:"critical", pillar:"Human Augmentation", sublane:"Capacity & Leadership Bottlenecks", composite:47.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"You cannot fix a capacity gap by adding more work.", scenario:"The AI Champions are drowning. Appointed to accelerate the future, they remain buried under regular duties while refereeing a hundred unsanctioned experiments. A competitor freed 50% of champions\u2019 administrative load with AI agents. Their leaders orchestrate. Yours still wait.", evidence:"35% of employees report stress from uneven workload distribution during AI transitions.", consequence:"You cannot add without subtracting."},
+    {rank:6, name:"Confusion Boom", tier:"critical", pillar:"Coherence Crash", sublane:"Narrative Warfare & Info Defense", composite:52.5, ts:{type:2,proximity:5,progression:4,scale:6,gravity:5,velocity:4,convergence:4}, concept:"Tools do what you ask. They do not ask what you missed. 92% of enterprises engaged with AI. 13% of leaders equipped.", scenario:"Q1 2026. Procurement signed $5M for efficiency agents. Meanwhile, a coordinated narrative attack fueled by synthetic media is dismantling brand reputation across two continents. Automated systems report record productivity. Stock is cratering. No sensemaking capability existed to detect the threat.", evidence:"Only 13% of leaders feel equipped to transform. 76% unprepared to reskill. Misinformation is #1 global risk, yet only 1% of leaders think it will impact them.", consequence:"Spending on AI currently buys productivity in a box but leaves a strategic void."},
+    {rank:7, name:"Institutional Drag", tier:"critical", pillar:"Contested Power", sublane:"Organizational Authority Collapse", composite:47.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"Frozen at the top. Frustrated at the front. The bottleneck is the manager.", scenario:"The organization runs at two speeds. Frontline employees see the pivot as immediate necessity. The executive layer is frozen in the evaluation phase of a 2025 roadmap, refusing to commit capital or define strategy. Employees feel the fear of falling behind while their own company remains an anchor.", evidence:"Individual initiative and personal R&D are now more valuable than corporate training departments.", consequence:"The two-speed organization is driving the best people out the door."},
+    {rank:8, name:"Entropy Gardens", tier:"active", pillar:"Coherence Crash", sublane:"Organizational Entropy", composite:45.0, ts:{type:1,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"A thousand pilots. Zero scalable capability. Millions spent to learn nothing transferable.", scenario:"The organization followed \u201clet a thousand flowers bloom.\u201d Result: 40 different agents doing the same task, none talking to each other, all consuming shadow budget. Leadership skipped measurement architecture.", evidence:"40 different agents doing the same task redundantly. No measurement architecture. No clear ROI.", consequence:"If a pilot doesn\u2019t measurably reduce translation time, it is not innovation. It is a hobby."},
+    {rank:9, name:"Shadow Agency", tier:"active", pillar:"Contested Power", sublane:"Agency Asymmetry", composite:48.0, ts:{type:2,proximity:5,progression:3,scale:6,gravity:5,velocity:4,convergence:3}, concept:"They feel like cheaters. They are the first to adapt.", scenario:"People on the team are living in an underground of efficiency. They bring an agentic stack to work, collapsing 40-hour weeks into 4-hour sprints. Because the organization still values grind, they hide their leverage. Independent operators inside a hierarchy that does not know the gears have changed.", evidence:"When marginal cost of production hits zero, hard work is no longer about sweat. It is about judgment and taste.", consequence:"The people hiding their AI use are the most productive people on the team."},
+    {rank:10, name:"Verification Stand-Off", tier:"active", pillar:"Coherence Crash", sublane:"Verification Architecture", composite:47.0, ts:{type:1,proximity:5,progression:3,scale:6,gravity:5,velocity:4,convergence:3}, concept:"Paralysis is not a safety strategy. It is a slow exit.", scenario:"Legal, HR, and Finance blocked AI integration because they do not trust the outputs. A 400-person ops team drowns in manual work while a 10-person boutique out-executes them on the same tasks.", evidence:"Leadership treats manual labor as inherently trustworthy despite significant human error rates. It treats AI as inherently deceptive.", consequence:"The double standard is freezing operations while competitors ship."},
+    {rank:11, name:"Silo Busts", tier:"active", pillar:"Coherence Crash", sublane:"Organizational Physics", composite:46.0, ts:{type:2,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"AI exposes silo rifts. You cannot automate a mess.", scenario:"Attempted to overlay an agentic workflow across a division. System collapsed on contact with reality. Three departments performing the same task four different ways. Data siloed in personal spreadsheets. Handoffs relying on tribal knowledge.", evidence:"AI did not create the misalignment. It made it audible.", consequence:"You do not have a data problem. You have an incoherent work process."},
+    {rank:12, name:"Implementation Trap", tier:"active", pillar:"Coherence Crash", sublane:"Process-Architecture Misalignment", composite:47.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"There is nothing so useless as doing efficiently that which should not be done at all.", scenario:"A major company\u2019s HR team has 147 different applications. Thousands of employees finished training. The board asks \u201cSo what?\u201d Translation tax: 90 days to produce a simple data report.", evidence:"The organization runs a 2026 AI strategy through a 2014 middle-management layer.", consequence:"Thousands of trained employees trapped in dinosaur-age workflows using 2026 tools for 2014 tasks."},
+    {rank:13, name:"Technical Debt Trap", tier:"active", pillar:"Contested Power", sublane:"Architecture Fragmentation", composite:40.5, ts:{type:1,proximity:5,progression:3,scale:6,gravity:3,velocity:4,convergence:2}, concept:"The vendor wants to be your brain. Ensure they are only your hands.", scenario:"In the rush of 2024, the organization signed twelve different enterprise contracts for AI platforms. None talk to each other. Data trapped in proprietary black boxes. Logic library is rented, not owned.", evidence:"Cost to switch now exceeds cost of inefficiency.", consequence:"If your workflows are locked into a specific vendor\u2019s interface, you are building dependency, not capability."},
+    {rank:14, name:"Foundational Needs", tier:"active", pillar:"Human Augmentation", sublane:"Capability Architecture", composite:40.5, ts:{type:1,proximity:5,progression:3,scale:6,gravity:3,velocity:4,convergence:2}, concept:"When the client asks \u201cHow,\u201d stop selling \u201cWhy.\u201d Build the engine.", scenario:"A strategy leader at a blue-chip firm is tasked with accelerating AI across the company. Instead of a vague 18-month roadmap, a gap assessment defines people structures, technology architecture, and defense frameworks.", evidence:"Three slots: People (skills assessment), Technology (specialized agents, not general LLMs), Frameworks (machine readability and brand defense). Most organizations have funded one of three.", consequence:"Infrastructure converts ephemeral hype into permanent assets."},
+    {rank:15, name:"Magic Bullet Mirage", tier:"emerging", pillar:"Coherence Crash", sublane:"Expectation Architecture Failure", composite:46.0, ts:{type:2,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"You cannot automate your way out of a design problem.", scenario:"A CMO mandated \u201cautomate production, cut 30%.\u201d The vendor promised total brand alignment. Reality: the system hallucinates brand guidelines, fails security audits, consumers reject AI slop.", evidence:"Every AI initiative requires capital, training, and testing. Magic bullets fail because executives fund only the software.", consequence:"Executives who buy magic bullets become prey. Executives who build capability become hunters."},
+    {rank:16, name:"AI Exhaustion", tier:"emerging", pillar:"Coherence Crash", sublane:"Change Fatigue", composite:47.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"Hype drains team energy before the engine starts.", scenario:"For two years, teams have been beaten with messages of disruption and job loss while daily work remains buried in administrative drudgery. Not exhausted by the technology. Exhausted by the discourse.", evidence:"Teams using AI report 45% burnout. Those who haven\u2019t started suffer from technostress: anxiety about a shift they don\u2019t yet control.", consequence:"Abstract anxiety thrives on tool-first messaging. Outcome-based messaging resolves it."},
+    {rank:17, name:"Set Up Tax", tier:"emerging", pillar:"Coherence Crash", sublane:"Team Topology Risk", composite:49.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:5,velocity:4,convergence:3}, concept:"Skeleton crews do not transform giants. They sink under them.", scenario:"A 2-3 person team is assigned to lead AI transformation for a global company. Leader is either internal but wrong for the role, or external and disconnected. Understaffed, under-resourced, isolated.", evidence:"20% of a division\u2019s future revenue sitting on the shoulders of 2 people is structural insolvency.", consequence:"The pivot is dead on arrival. Not because of strategy. Because of setup."},
+    {rank:18, name:"Model Underwhelm", tier:"emerging", pillar:"Coherence Crash", sublane:"Enterprise Integration Failure", composite:43.5, ts:{type:1,proximity:4,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"The tools did not deliver what the demos promised.", scenario:"Enterprise deployments underperforming sales pitches. Multiple analytical lenses flag this as a symptom of deeper problems: the Technical-Business Chasm and the Magic Bullet Mirage explain most cases.", evidence:"When you use 2023 tools on 2026 problems, the tools look broken. The tools aren\u2019t broken. The implementation is.", consequence:"A symptom, not a root cause."},
+    {rank:19, name:"Fear of the Log", tier:"emerging", pillar:"Contested Power", sublane:"Surveillance & Worker Agency", composite:45.5, ts:{type:3,proximity:4,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"Workers will not use AI if they think their prompts are monitored.", scenario:"Surveillance anxiety drives shadow usage. The people most capable of leveraging AI are the same people most aware of what their prompts reveal about how they think.", evidence:"The imposter syndrome is cognitive dissonance caused by leadership misdirection. They measure hours of labor while the work has moved to judgment and taste.", consequence:"Fix the trust architecture or the best work stays hidden."},
+    {rank:20, name:"Novelty Tsunami", tier:"emerging", pillar:"Coherence Crash", sublane:"Architecture Fragmentation", composite:42.5, ts:{type:1,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:2}, concept:"New models every week. New tools every day. The pace itself is the problem.", scenario:"No one can tell signal from noise when the release cycle outpaces the evaluation cycle.", evidence:"The organizations succeeding stopped tracking tools and started tracking capabilities.", consequence:"Stop counting tools. Start counting capabilities."},
+    {rank:21, name:"Devaluation Anxiety", tier:"watch", pillar:"Human Augmentation", sublane:"Adaptive Capacity Under Stress", composite:49.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:5,velocity:4,convergence:3}, concept:"Workers fear their skills are becoming worthless. The anxiety is real. Most lenses classify it as psychological, not structural.", scenario:"", evidence:"", consequence:"The fear resolves through action, not reassurance."},
+    {rank:22, name:"Pedagogical Mirage", tier:"watch", pillar:"Human Augmentation", sublane:"AI-Mediated Learning Transfer", composite:47.0, ts:{type:3,proximity:5,progression:3,scale:6,gravity:4,velocity:4,convergence:3}, concept:"Product education friction. All five lenses classified this as a vendor-side problem.", scenario:"", evidence:"", consequence:"Solved by better UX, not enterprise strategy."},
+    {rank:23, name:"Demonstrated Capability", tier:"watch", pillar:"Human Augmentation", sublane:"Career Resilience & Agency", composite:50.0, ts:{type:5,proximity:5,progression:3,scale:5,gravity:4,velocity:4,convergence:4}, concept:"Credential collapse. A degree is a claim. A build is the evidence.", scenario:"The market shifted from valuing institutional proxies to valuing demonstrated agency. Founders getting funded aren\u2019t the ones with the best diplomas\u2014they\u2019re the ones who used AI as silent co-founder to build something people actually use.", evidence:"A 4-week project with measurable outcomes is worth more than a 6-month certification.", consequence:"Your position depends on your planning horizon."},
+    {rank:24, name:"Seeing Around Corners", tier:"watch", pillar:"Coherence Crash", sublane:"Organizational Lag Under Acceleration", composite:43.0, ts:{type:2,proximity:4,progression:3,scale:5,gravity:4,velocity:4,convergence:3}, concept:"Technologies move through four evolutionary gates. A logistics company that ignored NLG inception in 2022 now faces collapse.", scenario:"Competitors moved into full deployment\u2014autonomous agents negotiating port fees and rerouting fleets on real-time weather data. Risk analysts ranked this #6. Practitioners ranked it #25.", evidence:"Four gates: inception, use case expansion, financial events, full deployment.", consequence:"Existential for some. Abstract for others."},
+    {rank:25, name:"Intelligence Singularity", tier:"watch", pillar:"Human Augmentation", sublane:"Cognitive Labor Displacement", composite:47.0, ts:{type:4,proximity:4,progression:3,scale:5,gravity:5,velocity:4,convergence:3}, concept:"The most polarized pattern in this study. Risk analysts ranked it #1. Everyone else ranked it last.", scenario:"A 20-month countdown to superintelligence. Corporations hitting \u201ctime dilation\u201d events where competitors compress three years of R&D into six months. 38% of the workforce reports chronic stress.", evidence:"Either the most important signal on this list or the least relevant.", consequence:"Your answer reveals your planning horizon more than it reveals the pattern\u2019s importance."}
+  ];
+
+  var COLORS = {
+    critical: {bg:"#1A064B", text:"#FFFFFF", sub:"rgba(255,255,255,0.7)"},
+    active:   {bg:"#B84A10", text:"#FFFFFF", sub:"rgba(255,255,255,0.7)"},
+    emerging: {bg:"#1B6B5A", text:"#FFFFFF", sub:"rgba(255,255,255,0.65)"},
+    watch:    {bg:"#6B6B6B", text:"rgba(255,255,255,0.9)", sub:"rgba(255,255,255,0.55)"}
+  };
+
+  // Evidence from reader (fetched async from GitHub)
+  var EVIDENCE = {};
+
+  function loadEvidence() {
+    fetch("https://raw.githubusercontent.com/cperry248-hash/hosai/staging/data/warning-evidence.json")
+      .then(function(r) { return r.ok ? r.json() : {}; })
+      .then(function(data) {
+        if (data && Object.keys(data).length > 0) EVIDENCE = data;
+      })
+      .catch(function() {});
+  }
+  loadEvidence();
+
+  function weight(rank) {
+    return 8 + Math.pow(27 - rank, 1.4);
+  }
+
+  // Binary split treemap
+  function treemap(items, x, y, w, h) {
+    if (items.length === 0) return;
+    if (items.length === 1) {
+      items[0].x = x; items[0].y = y; items[0].w = w; items[0].h = h;
+      return;
+    }
+    var total = items.reduce(function(s,d){return s+d.value;},0);
+    var half = 0, splitIdx = 0, best = Infinity;
+    for (var i = 0; i < items.length - 1; i++) {
+      half += items[i].value;
+      var score = Math.abs(half / total - 0.5);
+      if (score < best) { best = score; splitIdx = i + 1; }
+    }
+    var left = items.slice(0, splitIdx);
+    var right = items.slice(splitIdx);
+    var leftVal = left.reduce(function(s,d){return s+d.value;},0);
+    var r = leftVal / total;
+
+    if (w >= h) {
+      treemap(left, x, y, w * r, h);
+      treemap(right, x + w * r, y, w * (1 - r), h);
+    } else {
+      treemap(left, x, y, w, h * r);
+      treemap(right, x, y + h * r, w, h * (1 - r));
+    }
+  }
+
+  function render() {
+    var container = document.getElementById("warning-map");
+    var rect = container.getBoundingClientRect();
+    var W = rect.width;
+    var H = Math.max(520, Math.min(W * 0.62, 720));
+    container.style.height = H + "px";
+
+    var items = DATA.map(function(d) {
+      return Object.assign({}, d, {value: weight(d.rank)});
+    });
+    items.sort(function(a,b){return b.value - a.value;});
+
+    treemap(items, 0, 0, W, H);
+
+    var html = "";
+    items.forEach(function(d) {
+      var c = COLORS[d.tier];
+      var px = Math.floor(d.x); var py = Math.floor(d.y);
+      var pw = Math.floor(d.w) - 1; var ph = Math.floor(d.h) - 1;
+      var isLarge = pw > 140 && ph > 100;
+      var isMedium = pw > 100 && ph > 70;
+      var isTiny = pw < 100 && ph < 100;
+      var nameSize = isLarge ? "15px" : (isMedium ? "13px" : (isTiny ? "9px" : "11px"));
+      var rankSize = isLarge ? "28px" : (isMedium ? "20px" : (isTiny ? "10px" : "14px"));
+      var showConcept = isLarge && pw > 160 && ph > 120;
+      var displayName = d.name;
+      if (isTiny && pw < 90) {
+        var maxChars = Math.floor(pw / 5);
+        if (displayName.length > maxChars) displayName = displayName.substring(0, maxChars - 1) + "\u2026";
+      }
+
+      html += '<div class="wl-tile" data-rank="' + d.rank + '" style="' +
+        "left:" + px + "px;top:" + py + "px;width:" + pw + "px;height:" + ph + "px;" +
+        "background:" + c.bg + ";color:" + c.text + ";" +
+        '">' +
+        '<span class="wl-tile-rank" style="font-size:' + rankSize + ';opacity:0.25;">#' + d.rank + '</span>' +
+        '<span class="wl-tile-name" style="font-size:' + nameSize + ';">' + displayName + '</span>' +
+        (showConcept ? '<span class="wl-tile-concept" style="color:' + c.sub + ';">' + d.concept.substring(0, 90) + (d.concept.length > 90 ? "\u2026" : "") + '</span>' : '') +
+        '</div>';
+    });
+    container.innerHTML = html;
+
+    // Click handlers
+    container.querySelectorAll(".wl-tile").forEach(function(tile) {
+      tile.addEventListener("click", function() {
+        var rank = parseInt(this.getAttribute("data-rank"));
+        var d = DATA.find(function(x){return x.rank === rank;});
+        if (d) showDetail(d);
+      });
+    });
+  }
+
+  var PILLAR_COLORS = {
+    "Coherence Crash": "#8B4513",
+    "Human Augmentation": "#1A064B",
+    "Contested Power": "#6B0000",
+    "Splintered Public": "#2E4057"
+  };
+
+  var DIM_LABELS = {
+    type:"Type", proximity:"Proximity", progression:"Progression",
+    scale:"Scale Prob.", gravity:"Gravity", velocity:"Velocity", convergence:"Convergence"
+  };
+  var DIM_MAX = {type:5, proximity:5, progression:5, scale:8, gravity:6, velocity:5, convergence:5};
+
+  function showDetail(d) {
+    var c = COLORS[d.tier];
+    var tierLabel = d.tier.charAt(0).toUpperCase() + d.tier.slice(1);
+    var pillarColor = PILLAR_COLORS[d.pillar] || "#6B6B6B";
+
+    var html = '<div class="wl-detail-header" style="border-left:4px solid ' + c.bg + ';">' +
+      '<span class="wl-detail-badge" style="background:' + c.bg + ';color:' + c.text + ';">' + tierLabel.toUpperCase() + '</span>' +
+      '<span class="wl-detail-rank">#' + d.rank + '</span>' +
+      '<h2>' + d.name + '</h2>' +
+      '<p class="wl-detail-concept">' + d.concept + '</p>' +
+      '</div>';
+
+    // Thinkable Score strip: composite + pillar + top dimensions
+    if (d.ts) {
+      // Find top 2 scoring dimensions (by % of max)
+      var dimPcts = Object.keys(DIM_LABELS).map(function(key) {
+        return {key:key, val:d.ts[key]||0, max:DIM_MAX[key], pct:Math.round(((d.ts[key]||0)/DIM_MAX[key])*100)};
+      }).sort(function(a,b){return b.pct - a.pct;});
+      var top2 = dimPcts.slice(0,2);
+
+      html += '<div class="wl-score-strip">' +
+        '<div class="wl-score-strip-left">' +
+        '<span class="wl-strip-composite">' + Math.round((d.composite / 76) * 100) + '</span>' +
+        '<span class="wl-strip-label">THINKABLE<br>SCORE</span>' +
+        '</div>' +
+        '<div class="wl-score-strip-mid">' +
+        '<span class="wl-detail-pillar" style="border-color:' + pillarColor + ';color:' + pillarColor + ';">' + d.pillar + '</span>' +
+        '<span class="wl-detail-sublane">' + d.sublane + '</span>' +
+        '</div>' +
+        '<div class="wl-score-strip-dims">';
+      top2.forEach(function(dim) {
+        html += '<span class="wl-strip-dim"><span class="wl-strip-dim-val">' + dim.val + '/' + dim.max + '</span> ' + DIM_LABELS[dim.key] + '</span>';
+      });
+      html += '</div>' +
+        '</div>';
+      html += '<a class="wl-score-gate" href="/diagnostic/">See which patterns are active in your organization &rarr;</a>';
+    }
+
+    if (d.scenario) {
+      html += '<div class="wl-detail-section">' +
+        '<span class="wl-detail-label">THE SCENARIO</span>' +
+        '<p>' + d.scenario + '</p>' +
+        '</div>';
+    }
+    if (d.evidence) {
+      html += '<div class="wl-detail-section">' +
+        '<span class="wl-detail-label">THE EVIDENCE</span>' +
+        '<p>' + d.evidence + '</p>' +
+        '</div>';
+    }
+    if (d.consequence) {
+      html += '<div class="wl-detail-section wl-detail-consequence">' +
+        '<p>' + d.consequence + '</p>' +
+        '</div>';
+    }
+
+    // Supporting evidence from reader
+    var articles = EVIDENCE[d.name] || [];
+    if (articles.length > 0) {
+      html += '<div class="wl-detail-section wl-detail-sources">' +
+        '<span class="wl-detail-label">SUPPORTING EVIDENCE</span>';
+      articles.forEach(function(a) {
+        var date = a.addedAt ? new Date(a.addedAt).toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'}) : '';
+        html += '<a class="wl-source-link" href="' + a.url + '" target="_blank" rel="noopener">' +
+          '<span class="wl-source-title">' + a.title + '</span>' +
+          '<span class="wl-source-meta">' + (a.source || '') + (date ? ' · ' + date : '') + '</span>' +
+          '</a>';
+      });
+      html += '</div>';
+    }
+
+    document.getElementById("wl-overlay-content").innerHTML = html;
+    document.getElementById("wl-overlay").classList.add("wl-overlay-open");
+    document.body.style.overflow = "hidden";
+  }
+
+  document.getElementById("wl-overlay-close").addEventListener("click", function() {
+    document.getElementById("wl-overlay").classList.remove("wl-overlay-open");
+    document.body.style.overflow = "";
+  });
+  document.getElementById("wl-overlay").addEventListener("click", function(e) {
+    if (e.target === this) {
+      this.classList.remove("wl-overlay-open");
+      document.body.style.overflow = "";
+    }
+  });
+
+  render();
+  var resizeTimer;
+  window.addEventListener("resize", function() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(render, 200);
+  });
+})();
+</script>
+
+{{- end }}
